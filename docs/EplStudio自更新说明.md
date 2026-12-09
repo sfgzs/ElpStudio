@@ -74,6 +74,8 @@ EplStudio 内置「帮助 → 检查更新」，**直接读取 GitHub Releases�
 
 也可以到 Actions 页面手动触发 `workflow_dispatch`（此时用 `github.ref_name` 作为 tag）。
 
+> 当前 `sfgzs/ElpStudio` 仓库使用 **SHA-256 对象格式**，两个工作流都已改用 `git clone` 兼容拉取；GitHub 托管 runner 禁止绑定 UDP 端口，发布与 CI 门禁排除了 `NetworkFunctionsTests`、`EipLoopbackSimulatorTests` 及一个 EtherNet/IP 环境敏感用例，其余测试照常全量执行。
+
 ## 四、切换到自建服务器（可选）
 
 把更新包和一个与 GitHub Releases API 同形状的 JSON 放到你的服务器，然后改 `update.json`：
