@@ -1,9 +1,0 @@
-{
-  "Name": "C# 相机视觉通信实训",
-  "Version": "1.0.0",
-  "OutputType": "console",
-  "Language": "csharp",
-  "TargetFramework": "net8.0",
-  "EntryFile": "Program.cs",
-  "FormNames": []
-}

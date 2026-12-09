@@ -1,9 +1,0 @@
-{
-  "Name": "车间巡检计划排程教学案例",
-  "Version": "1.0.1",
-  "OutputType": "window",
-  "Language": "epl",
-  "EntryFile": "main.e",
-  "FormNames": ["MainForm"],
-  "MainFormName": "MainForm"
-}

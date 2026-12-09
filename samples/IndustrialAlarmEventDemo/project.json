@@ -1,9 +1,0 @@
-{
-  "Name": "工业报警管理与事件追溯实训",
-  "Version": "1.0.2",
-  "OutputType": "window",
-  "Language": "epl",
-  "EntryFile": "main.e",
-  "FormNames": ["MainForm"],
-  "MainFormName": "MainForm"
-}

@@ -1,8 +1,0 @@
-{
-  "Name": "C# 安全编码：参数化查询、口令哈希与路径防护",
-  "Version": "1.0.0",
-  "OutputType": "console",
-  "Language": "csharp",
-  "TargetFramework": "net8.0",
-  "EntryFile": "Program.cs"
-}

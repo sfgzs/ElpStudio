@@ -1,8 +1,0 @@
-{
-  "Name": "C# 诊断与性能：结构化日志、脱敏与测量",
-  "Version": "1.0.0",
-  "OutputType": "console",
-  "Language": "csharp",
-  "TargetFramework": "net8.0",
-  "EntryFile": "Program.cs"
-}

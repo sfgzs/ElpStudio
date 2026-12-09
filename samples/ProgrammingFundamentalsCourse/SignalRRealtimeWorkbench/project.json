@@ -1,8 +1,0 @@
-{
-  "Name": "C# 实时推送：Channel 广播回环（对应 SignalR 概念）",
-  "Version": "1.0.0",
-  "OutputType": "console",
-  "Language": "csharp",
-  "TargetFramework": "net8.0",
-  "EntryFile": "Program.cs"
-}

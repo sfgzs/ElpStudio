@@ -1,8 +1,0 @@
-{
-  "Name": "C# 发布与 CI 门禁：清单校验演练",
-  "Version": "1.0.0",
-  "OutputType": "console",
-  "Language": "csharp",
-  "TargetFramework": "net8.0",
-  "EntryFile": "Program.cs"
-}

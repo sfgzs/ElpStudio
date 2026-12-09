@@ -1,9 +1,0 @@
-{
-  "Name": "星际词汇记忆闯关",
-  "Version": "1.0.0",
-  "OutputType": "window",
-  "Language": "epl",
-  "EntryFile": "main.e",
-  "FormNames": ["MainForm"],
-  "MainFormName": "MainForm"
-}

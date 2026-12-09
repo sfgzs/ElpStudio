@@ -1,8 +1,0 @@
-{
-  "Name": "C# 单元测试入门：规则、边界与自测",
-  "Version": "1.0.0",
-  "OutputType": "console",
-  "Language": "csharp",
-  "TargetFramework": "net8.0",
-  "EntryFile": "Program.cs"
-}

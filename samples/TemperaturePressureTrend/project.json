@@ -1,9 +1,0 @@
-{
-  "Name": "温度与压力实时曲线仿真实验",
-  "Version": "1.3.1",
-  "OutputType": "window",
-  "Language": "epl",
-  "EntryFile": "main.e",
-  "FormNames": ["MainForm"],
-  "MainFormName": "MainForm"
-}

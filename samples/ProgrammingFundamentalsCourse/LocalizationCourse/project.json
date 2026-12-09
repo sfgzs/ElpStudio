@@ -1,9 +1,0 @@
-{
-  "Name": "C# 多语言与本地化六节实训",
-  "Version": "1.0.0",
-  "OutputType": "console",
-  "Language": "csharp",
-  "TargetFramework": "net8.0",
-  "EntryFile": "Program.cs",
-  "FormNames": []
-}

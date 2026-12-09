@@ -1,8 +1,0 @@
-{
-  "Name": "C# 现代语法：record、模式匹配、迭代器与 Span",
-  "Version": "1.0.0",
-  "OutputType": "console",
-  "Language": "csharp",
-  "TargetFramework": "net8.0",
-  "EntryFile": "Program.cs"
-}

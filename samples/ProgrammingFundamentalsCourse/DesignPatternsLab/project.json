@@ -1,8 +1,0 @@
-{
-  "Name": "C# 设计模式入门：策略、工厂、仓储与装饰器",
-  "Version": "1.0.0",
-  "OutputType": "console",
-  "Language": "csharp",
-  "TargetFramework": "net8.0",
-  "EntryFile": "Program.cs"
-}

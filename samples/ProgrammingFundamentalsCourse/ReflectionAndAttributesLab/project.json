@@ -1,8 +1,0 @@
-{
-  "Name": "C# 特性、反射校验与插件发现",
-  "Version": "1.0.0",
-  "OutputType": "console",
-  "Language": "csharp",
-  "TargetFramework": "net8.0",
-  "EntryFile": "Program.cs"
-}

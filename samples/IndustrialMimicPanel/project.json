@@ -1,9 +1,0 @@
-{
-  "Name": "工业设备图形状态指示教学案例",
-  "Version": "1.1.1",
-  "OutputType": "window",
-  "Language": "epl",
-  "EntryFile": "main.e",
-  "FormNames": ["MainForm"],
-  "MainFormName": "MainForm"
-}

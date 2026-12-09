@@ -1,9 +1,0 @@
-{
-  "Name": "火星迷宫寻水挑战",
-  "Version": "1.0.1",
-  "OutputType": "window",
-  "Language": "epl",
-  "EntryFile": "main.e",
-  "FormNames": ["MainForm"],
-  "MainFormName": "MainForm"
-}

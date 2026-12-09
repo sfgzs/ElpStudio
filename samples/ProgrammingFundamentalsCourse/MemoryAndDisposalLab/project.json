@@ -1,8 +1,0 @@
-{
-  "Name": "C# 资源释放、值类型与分配观测",
-  "Version": "1.0.0",
-  "OutputType": "console",
-  "Language": "csharp",
-  "TargetFramework": "net8.0",
-  "EntryFile": "Program.cs"
-}

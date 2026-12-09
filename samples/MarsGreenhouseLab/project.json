@@ -1,9 +1,0 @@
-{
-  "Name": "火星温室生态实验室",
-  "Version": "1.0.0",
-  "OutputType": "window",
-  "Language": "epl",
-  "EntryFile": "main.e",
-  "FormNames": ["MainForm"],
-  "MainFormName": "MainForm"
-}
