@@ -2,12 +2,12 @@ $ErrorActionPreference = 'Continue'
 [Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12
 $token = $env:EPL_TOKEN
 $h = @{ Authorization = "Bearer $token"; Accept = 'application/vnd.github+json'; 'User-Agent' = 'EplStudio-AutoPublish' }
-$runId = '48213654757'
+$runId = '48213939654'
 $deadline = [DateTime]::Now.AddMinutes(20)
 $last = ''
 while ([DateTime]::Now -lt $deadline) {
     try {
-        $rel = Invoke-RestMethod -Uri 'https://api.github.com/repos/sfgzs/ElpStudio/releases/tags/v0.1.1' -Headers $h -UseBasicParsing
+        $rel = Invoke-RestMethod -Uri 'https://api.github.com/repos/sfgzs/ElpStudio/releases/tags/v0.1.2' -Headers $h -UseBasicParsing
         if ($rel) {
             "RELEASE_OK url=$($rel.html_url) assets=$($rel.assets.Count)"
             foreach ($a in $rel.assets) { "ASSET name=$($a.name) size=$($a.size) digest=$($a.digest)" }
