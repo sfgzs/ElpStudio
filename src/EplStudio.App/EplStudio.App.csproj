@@ -11,7 +11,7 @@
     <AssemblyName>EplStudio.App</AssemblyName>
     <ApplicationIcon>Assets\EplStudio.ico</ApplicationIcon>
     <LangVersion>12</LangVersion>
-    <Version>0.1.0</Version>
+    <Version>0.1.1</Version>
     <!-- NetSparkle 从这些属性读取软件名与当前版本，用于和 appcast 比较。 -->
     <Company>EplStudio</Company>
     <Product>EplStudio</Product>
