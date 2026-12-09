@@ -1,0 +1,9 @@
+{
+  "Name": "工业配方与批次追溯实训",
+  "Version": "1.0.2",
+  "OutputType": "window",
+  "Language": "epl",
+  "EntryFile": "main.e",
+  "FormNames": ["MainForm"],
+  "MainFormName": "MainForm"
+}

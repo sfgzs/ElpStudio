@@ -1,0 +1,8 @@
+{
+  "Name": "C# 测试进阶：替身、依赖注入与集成断言",
+  "Version": "1.0.0",
+  "OutputType": "console",
+  "Language": "csharp",
+  "TargetFramework": "net8.0",
+  "EntryFile": "Program.cs"
+}

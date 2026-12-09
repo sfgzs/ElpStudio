@@ -1,0 +1,354 @@
+{
+  "Name": "MainForm",
+  "Title": "SQLite 设备台账 · 参数化 CRUD 教学",
+  "Width": 1040,
+  "Height": 760,
+  "MinWidth": 960,
+  "MinHeight": 700,
+  "Background": "#FFF3F6FA",
+  "LoadedHandler": "初始化",
+  "Controls": [
+    {
+      "Type": "Label",
+      "Name": "标题",
+      "Text": "SQLite 设备台账",
+      "X": 28,
+      "Y": 20,
+      "Width": 620,
+      "Height": 42,
+      "FontSize": 27,
+      "FontWeight": "Bold",
+      "Foreground": "#FF182B45"
+    },
+    {
+      "Type": "TextBlock",
+      "Name": "说明",
+      "Text": "本地 SQLite 文件数据库 · 参数化增删改查 · 无需安装数据库服务",
+      "X": 32,
+      "Y": 66,
+      "Width": 900,
+      "Height": 28,
+      "FontSize": 14,
+      "Foreground": "#FF596579"
+    },
+    {
+      "Type": "Label",
+      "Name": "名称标签",
+      "Text": "设备名称",
+      "X": 32,
+      "Y": 116,
+      "Width": 200,
+      "Height": 26
+    },
+    {
+      "Type": "TextBox",
+      "Name": "设备名称",
+      "Text": "温度传感器 A",
+      "X": 32,
+      "Y": 146,
+      "Width": 300,
+      "Height": 36
+    },
+    {
+      "Type": "Label",
+      "Name": "分类标签",
+      "Text": "设备分类",
+      "X": 360,
+      "Y": 116,
+      "Width": 200,
+      "Height": 26
+    },
+    {
+      "Type": "TextBox",
+      "Name": "设备分类",
+      "Text": "传感器",
+      "X": 360,
+      "Y": 146,
+      "Width": 250,
+      "Height": 36
+    },
+    {
+      "Type": "Label",
+      "Name": "编号标签",
+      "Text": "修改 / 删除时填写记录编号",
+      "X": 640,
+      "Y": 116,
+      "Width": 350,
+      "Height": 26
+    },
+    {
+      "Type": "TextBox",
+      "Name": "记录编号",
+      "Text": "1",
+      "X": 640,
+      "Y": 146,
+      "Width": 160,
+      "Height": 36
+    },
+    {
+      "Type": "Button",
+      "Name": "新增按钮",
+      "Text": "新增记录",
+      "ClickHandler": "新增设备",
+      "X": 32,
+      "Y": 210,
+      "Width": 140,
+      "Height": 40,
+      "Background": "#FF175CD3",
+      "Foreground": "#FFFFFFFF"
+    },
+    {
+      "Type": "Button",
+      "Name": "修改按钮",
+      "Text": "修改记录",
+      "ClickHandler": "修改设备",
+      "X": 190,
+      "Y": 210,
+      "Width": 140,
+      "Height": 40
+    },
+    {
+      "Type": "Button",
+      "Name": "删除按钮",
+      "Text": "删除记录",
+      "ClickHandler": "删除设备",
+      "X": 348,
+      "Y": 210,
+      "Width": 140,
+      "Height": 40
+    },
+    {
+      "Type": "Button",
+      "Name": "统计按钮",
+      "Text": "统计当前分类",
+      "ClickHandler": "统计分类",
+      "X": 506,
+      "Y": 210,
+      "Width": 170,
+      "Height": 40
+    },
+    {
+      "Type": "Button",
+      "Name": "刷新按钮",
+      "Text": "刷新台账",
+      "ClickHandler": "刷新台账",
+      "X": 694,
+      "Y": 210,
+      "Width": 140,
+      "Height": 40
+    },
+    {
+      "Type": "Button",
+      "Name": "事务演示按钮",
+      "Text": "批量事务演示",
+      "ClickHandler": "批量事务演示",
+      "X": 850,
+      "Y": 210,
+      "Width": 142,
+      "Height": 40,
+      "Background": "#FF145C47",
+      "Foreground": "#FFFFFFFF"
+    },
+    {
+      "Type": "TextBlock",
+      "Name": "操作状态",
+      "Text": "等待初始化…",
+      "X": 32,
+      "Y": 264,
+      "Width": 960,
+      "Height": 48,
+      "FontSize": 14,
+      "Foreground": "#FF175CD3",
+      "Background": "#FFEAF2FF",
+      "Padding": 9,
+      "TextWrapping": "Wrap"
+    },
+    {
+      "Type": "TextBlock",
+      "Name": "记录数量",
+      "Text": "台账记录数：0",
+      "X": 32,
+      "Y": 316,
+      "Width": 420,
+      "Height": 22,
+      "FontSize": 16,
+      "FontWeight": "SemiBold"
+    },
+    {
+      "Type": "Button",
+      "Name": "编辑表格按钮",
+      "Text": "启用表格编辑",
+      "ClickHandler": "启用台账编辑",
+      "X": 32,
+      "Y": 342,
+      "Width": 132,
+      "Height": 36
+    },
+    {
+      "Type": "Button",
+      "Name": "提交表格按钮",
+      "Text": "提交修改",
+      "ClickHandler": "提交台账修改",
+      "X": 176,
+      "Y": 342,
+      "Width": 132,
+      "Height": 36
+    },
+    {
+      "Type": "Button",
+      "Name": "撤销表格按钮",
+      "Text": "撤销修改",
+      "ClickHandler": "撤销台账修改",
+      "X": 320,
+      "Y": 342,
+      "Width": 132,
+      "Height": 36
+    },
+    {
+      "Type": "Button",
+      "Name": "备份数据库按钮",
+      "Text": "备份数据库",
+      "ClickHandler": "备份台账数据库",
+      "X": 398,
+      "Y": 342,
+      "Width": 105,
+      "Height": 36
+    },
+    {
+      "Type": "Button",
+      "Name": "恢复数据库按钮",
+      "Text": "校验恢复副本",
+      "ClickHandler": "校验恢复台账副本",
+      "X": 515,
+      "Y": 342,
+      "Width": 118,
+      "Height": 36
+    },
+    {
+      "Type": "Button",
+      "Name": "确认恢复数据库按钮",
+      "Text": "确认恢复副本",
+      "ClickHandler": "确认恢复台账副本",
+      "X": 645,
+      "Y": 342,
+      "Width": 118,
+      "Height": 36,
+      "Background": "#FFB54708",
+      "Foreground": "#FFFFFFFF"
+    },
+    {
+      "Type": "Button",
+      "Name": "导出CSV按钮",
+      "Text": "导出 CSV",
+      "ClickHandler": "导出台账CSV",
+      "X": 775,
+      "Y": 342,
+      "Width": 105,
+      "Height": 36
+    },
+    {
+      "Type": "Button",
+      "Name": "导入CSV按钮",
+      "Text": "导入 CSV",
+      "ClickHandler": "导入台账CSV",
+      "X": 892,
+      "Y": 342,
+      "Width": 100,
+      "Height": 36
+    },
+    {
+      "Type": "Button",
+      "Name": "上一页按钮",
+      "Text": "上一页",
+      "ClickHandler": "上一页",
+      "X": 32,
+      "Y": 390,
+      "Width": 110,
+      "Height": 32
+    },
+    {
+      "Type": "Button",
+      "Name": "下一页按钮",
+      "Text": "下一页",
+      "ClickHandler": "下一页",
+      "X": 154,
+      "Y": 390,
+      "Width": 110,
+      "Height": 32
+    },
+    {
+      "Type": "TextBox",
+      "Name": "名称筛选输入",
+      "Text": "",
+      "X": 286,
+      "Y": 390,
+      "Width": 180,
+      "Height": 32
+    },
+    {
+      "Type": "Button",
+      "Name": "应用筛选按钮",
+      "Text": "按名称筛选",
+      "ClickHandler": "应用名称筛选",
+      "X": 478,
+      "Y": 390,
+      "Width": 125,
+      "Height": 32
+    },
+    {
+      "Type": "Button",
+      "Name": "清除筛选按钮",
+      "Text": "清除筛选",
+      "ClickHandler": "清除名称筛选",
+      "X": 615,
+      "Y": 390,
+      "Width": 110,
+      "Height": 32
+    },
+    {
+      "Type": "Button",
+      "Name": "名称升序按钮",
+      "Text": "名称升序",
+      "ClickHandler": "按名称升序",
+      "X": 737,
+      "Y": 390,
+      "Width": 110,
+      "Height": 32
+    },
+    {
+      "Type": "Button",
+      "Name": "编号降序按钮",
+      "Text": "编号降序",
+      "ClickHandler": "按编号降序",
+      "X": 859,
+      "Y": 390,
+      "Width": 110,
+      "Height": 32
+    },
+    {
+      "Type": "DataGrid",
+      "Name": "台账表格",
+      "X": 32,
+      "Y": 430,
+      "Width": 960,
+      "Height": 212
+    },
+    {
+      "Type": "TextBlock",
+      "Name": "安全说明",
+      "Text": "示例将写入程序目录 SqliteLedgerData/assets.db。所有用户提供的字段值均使用 $p0、$p1 等参数绑定；数据库路径和 SQL 结构由案例固定。",
+      "X": 32,
+      "Y": 670,
+      "Width": 960,
+      "Height": 42,
+      "FontSize": 12,
+      "Foreground": "#FF667085",
+      "TextWrapping": "Wrap"
+    },
+    {
+      "Type": "FileManager",
+      "Name": "工作区",
+      "FileManagerRootDirectory": "SqliteLedgerData"
+    }
+  ]
+}

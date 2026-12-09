@@ -1,0 +1,9 @@
+{
+  "Name": "原创管理后台与控件交互实训",
+  "Version": "1.7.0",
+  "OutputType": "window",
+  "Language": "epl",
+  "EntryFile": "main.e",
+  "FormNames": ["MainForm"],
+  "MainFormName": "MainForm"
+}

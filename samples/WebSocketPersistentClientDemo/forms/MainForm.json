@@ -1,0 +1,24 @@
+{
+  "Name": "MainForm",
+  "Title": "WebSocket 长连接客户端实训",
+  "Width": 920,
+  "Height": 650,
+  "LoadedHandler": "初始化",
+  "Controls": [
+    { "Type": "Label", "Name": "标题", "Text": "WebSocket 长连接客户端", "X": 28, "Y": 18, "Width": 720, "Height": 42, "FontSize": 26, "FontWeight": "SemiBold", "Foreground": "#FF17324D" },
+    { "Type": "TextBlock", "Name": "提示", "Text": "与上阶段一次性请求/响应不同，此客户端允许多次发送和接收。仅点击连接后才发起网络操作；默认配置为本机回环服务端，部署时可改成获授权的 ws/wss 端点。", "X": 32, "Y": 68, "Width": 850, "Height": 58, "TextWrapping": "Wrap", "Foreground": "#FF526477" },
+    { "Type": "GroupBox", "Name": "连接区", "Text": "01 · 连接状态", "X": 24, "Y": 142, "Width": 860, "Height": 112 },
+    { "Type": "TextBlock", "Name": "连接说明", "Text": "连接地址与超时在窗体设计器中选择 WebSocket 客户端组件后配置。ws:// 不加密；wss:// 使用系统信任的 TLS 证书。", "X": 44, "Y": 182, "Width": 600, "Height": 52, "TextWrapping": "Wrap" },
+    { "Type": "Button", "Name": "连接按钮", "Text": "连接", "ClickHandler": "连接服务器", "X": 666, "Y": 178, "Width": 88, "Height": 38, "Background": "#FF176B87", "Foreground": "#FFFFFFFF" },
+    { "Type": "Button", "Name": "断开按钮", "Text": "断开", "ClickHandler": "断开服务器", "X": 768, "Y": 178, "Width": 88, "Height": 38 },
+    { "Type": "GroupBox", "Name": "消息区", "Text": "02 · 收发文本", "X": 24, "Y": 270, "Width": 860, "Height": 200 },
+    { "Type": "Label", "Name": "发送标签", "Text": "发送消息", "X": 44, "Y": 310, "Width": 130, "Height": 28 },
+    { "Type": "MultilineTextBox", "Name": "发送消息", "Text": "{\"event\":\"status\",\"value\":\"ready\"}", "X": 184, "Y": 306, "Width": 670, "Height": 70, "TextWrapping": "Wrap" },
+    { "Type": "Button", "Name": "发送按钮", "Text": "发送文本", "ClickHandler": "发送文本", "X": 184, "Y": 390, "Width": 140, "Height": 38 },
+    { "Type": "Button", "Name": "接收按钮", "Text": "等待并接收", "ClickHandler": "接收文本", "X": 338, "Y": 390, "Width": 150, "Height": 38 },
+    { "Type": "TextBlock", "Name": "消息限制", "Text": "收发均为同步调用，会阻塞当前界面直到完成或超时。接收等待受组件 TimeoutMs 限制；消息最大 1 MiB。", "X": 510, "Y": 386, "Width": 344, "Height": 48, "TextWrapping": "Wrap", "Foreground": "#FF8A341A" },
+    { "Type": "GroupBox", "Name": "控制台区", "Text": "03 · 运行日志", "X": 24, "Y": 486, "Width": 860, "Height": 132 },
+    { "Type": "MultilineTextBox", "Name": "运行日志", "Text": "未连接。", "X": 44, "Y": 524, "Width": 810, "Height": 76, "IsReadOnly": true, "TextWrapping": "Wrap" },
+    { "Type": "WebSocketClient", "Name": "长连接", "WebSocketUrl": "ws://127.0.0.1:19093/", "WebSocketTimeoutMs": 5000 }
+  ]
+}

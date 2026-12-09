@@ -1,0 +1,10 @@
+{
+  "Name": "C# 设计器案例：code-behind 与 MVVM 对照",
+  "Version": "1.0.0",
+  "OutputType": "window",
+  "Language": "csharp",
+  "TargetFramework": "net8.0",
+  "EntryFile": "Program.cs",
+  "FormNames": ["MvvmForm", "CodeBehindForm"],
+  "MainFormName": "MvvmForm"
+}

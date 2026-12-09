@@ -1,0 +1,16 @@
+{
+  "Name": "EplNetworkSuiteWorkbench",
+  "Version": "1.0.0",
+  "OutputType": "window",
+  "Language": "epl",
+  "EntryFile": "main.e",
+  "FormNames": [
+    "MainForm",
+    "FrameLab",
+    "RetryLab",
+    "WsLab",
+    "HttpLab",
+    "TransferLab"
+  ],
+  "MainFormName": "MainForm"
+}

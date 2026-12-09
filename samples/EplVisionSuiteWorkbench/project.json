@@ -1,0 +1,16 @@
+{
+  "Name": "EplVisionSuiteWorkbench",
+  "Version": "1.0.0",
+  "OutputType": "window",
+  "Language": "epl",
+  "EntryFile": "main.e",
+  "FormNames": [
+    "MainForm",
+    "触发配置Lab",
+    "帧预览Lab",
+    "结果判定Lab",
+    "阈值与重试Lab",
+    "硬件边界Lab"
+  ],
+  "MainFormName": "MainForm"
+}

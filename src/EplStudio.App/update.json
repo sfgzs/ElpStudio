@@ -1,0 +1,19 @@
+{
+  "$comment": "EplStudio 更新源配置。github 模式直接读 Releases API（无需自建服务器）；发布流程只需把 zip 上传到 Release。",
+  "updateSource": "github",
+  "checkOnStartup": true,
+  "allowManualCheck": true,
+  "askBeforeClosing": true,
+  "ed25519PublicKey": "",
+  "github": {
+    "$comment": "发布前把 owner 改成你的 GitHub 用户名/组织名。repo 为仓库名。assetPrefix 用于在多个附件中定位更新包。",
+    "owner": "sfgzs",
+    "repo": "ElpStudio",
+    "assetPrefix": "EplStudio",
+    "includePrerelease": false
+  },
+  "custom": {
+    "$comment": "updateSource=custom 时生效：latestJsonUrl 指向一个与 GitHub Releases API 兼容的 JSON 地址。",
+    "latestJsonUrl": "https://your-server.com/releases/latest"
+  }
+}

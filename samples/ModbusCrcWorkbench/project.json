@@ -1,0 +1,7 @@
+{
+  "Name": "Modbus CRC16 离线报文校验教学案例",
+  "Version": "1.0.0",
+  "OutputType": "console",
+  "Language": "epl",
+  "EntryFile": "main.e"
+}

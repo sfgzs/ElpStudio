@@ -1,0 +1,51 @@
+{
+  "Name": "Help",
+  "Title": "窗口导航说明",
+  "Width": 600,
+  "Height": 380,
+  "WindowStartupLocation": "CenterOwner",
+  "ShowInTaskbar": false,
+  "Controls": [
+    {
+      "Type": "Label",
+      "Name": "标题",
+      "Text": "窗口导航说明",
+      "X": 30,
+      "Y": 24,
+      "Width": 480,
+      "Height": 40,
+      "FontSize": 22,
+      "FontWeight": "SemiBold"
+    },
+    {
+      "Type": "TextBlock",
+      "Name": "说明内容",
+      "Text": "窗体.窗口打开：显示并激活，重复打开复用实例。\n窗体.窗口隐藏：保留实例和未保存草稿。\n窗体.销毁：释放实例，下次打开会重建。\n新窗口以当前活动窗体为 Owner，避免跳转后被父窗口遮挡。\n窗体名.控件名.内容：跨窗体读写；本窗体代码可省略窗体名。\n帮助关闭后返回打开它的窗体；关闭主窗体会退出程序。\n点击“演示返回多个值”可查看子程序返回并输出的整数部分和小数部分。",
+      "X": 34,
+      "Y": 92,
+      "Width": 520,
+      "Height": 170,
+      "TextWrapping": "Wrap"
+    },
+    {
+      "Type": "Button",
+      "Name": "演示多值返回按钮",
+      "Text": "演示返回多个值",
+      "ClickHandler": "演示多值返回",
+      "X": 34,
+      "Y": 280,
+      "Width": 190,
+      "Height": 42
+    },
+    {
+      "Type": "Button",
+      "Name": "关闭说明按钮",
+      "Text": "返回并关闭说明",
+      "ClickHandler": "关闭说明",
+      "X": 254,
+      "Y": 280,
+      "Width": 190,
+      "Height": 42
+    }
+  ]
+}

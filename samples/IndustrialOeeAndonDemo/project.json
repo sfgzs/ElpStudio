@@ -1,0 +1,9 @@
+{
+  "Name": "产线 OEE 与 Andon 看板实训",
+  "Version": "1.0.2",
+  "OutputType": "window",
+  "Language": "epl",
+  "EntryFile": "main.e",
+  "FormNames": ["MainForm"],
+  "MainFormName": "MainForm"
+}

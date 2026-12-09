@@ -1,0 +1,9 @@
+{
+  "Name": "工业能源监测与能耗分析实训",
+  "Version": "1.0.1",
+  "OutputType": "window",
+  "Language": "epl",
+  "EntryFile": "main.e",
+  "FormNames": ["MainForm"],
+  "MainFormName": "MainForm"
+}

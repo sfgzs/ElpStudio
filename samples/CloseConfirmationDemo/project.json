@@ -1,0 +1,11 @@
+{
+  "Name": "CloseConfirmationDemo",
+  "Version": "1.0.1",
+  "OutputType": "window",
+  "Language": "epl",
+  "EntryFile": "main.e",
+  "FormNames": [
+    "MainForm"
+  ],
+  "MainFormName": "MainForm"
+}

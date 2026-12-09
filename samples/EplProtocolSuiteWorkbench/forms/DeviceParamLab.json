@@ -1,0 +1,200 @@
+{
+  "Name": "DeviceParamLab",
+  "Title": "设备参数模板与差异比对",
+  "Width": 1000,
+  "Height": 720,
+  "Background": "#FFF7F9FC",
+  "Controls": [
+    {
+      "Type": "Label",
+      "Name": "参标题",
+      "X": 28,
+      "Y": 16,
+      "Width": 940,
+      "Height": 42,
+      "Text": "设备参数模板与差异比对",
+      "FontSize": 25,
+      "FontWeight": "Bold",
+      "Foreground": "#FF172B45"
+    },
+    {
+      "Type": "TextBlock",
+      "Name": "参说明",
+      "X": 32,
+      "Y": 64,
+      "Width": 930,
+      "Height": 40,
+      "Text": "把参数模板、当前值与基准值按分号拆分，逐项计算差值并按阈值判定偏离；整合原设备参数助手的离线组织与比对流程。",
+      "FontSize": 13,
+      "Foreground": "#FF596579",
+      "TextWrapping": "Wrap"
+    },
+    {
+      "Type": "Label",
+      "Name": "参签0",
+      "X": 32,
+      "Y": 118,
+      "Width": 150,
+      "Height": 30,
+      "Text": "参数模板"
+    },
+    {
+      "Type": "TextBox",
+      "Name": "参入0",
+      "X": 188,
+      "Y": 114,
+      "Width": 330,
+      "Height": 34,
+      "Text": "速率;温度;压力",
+      "InputMaxLength": 200
+    },
+    {
+      "Type": "Label",
+      "Name": "参签1",
+      "X": 32,
+      "Y": 164,
+      "Width": 150,
+      "Height": 30,
+      "Text": "当前值"
+    },
+    {
+      "Type": "TextBox",
+      "Name": "参入1",
+      "X": 188,
+      "Y": 160,
+      "Width": 330,
+      "Height": 34,
+      "Text": "120;23.5;1.2",
+      "InputMaxLength": 200
+    },
+    {
+      "Type": "Label",
+      "Name": "参签2",
+      "X": 32,
+      "Y": 210,
+      "Width": 150,
+      "Height": 30,
+      "Text": "基准值"
+    },
+    {
+      "Type": "TextBox",
+      "Name": "参入2",
+      "X": 188,
+      "Y": 206,
+      "Width": 330,
+      "Height": 34,
+      "Text": "100;22;1.0",
+      "InputMaxLength": 200
+    },
+    {
+      "Type": "Label",
+      "Name": "参签3",
+      "X": 32,
+      "Y": 256,
+      "Width": 150,
+      "Height": 30,
+      "Text": "告警阈值"
+    },
+    {
+      "Type": "TextBox",
+      "Name": "参入3",
+      "X": 188,
+      "Y": 252,
+      "Width": 330,
+      "Height": 34,
+      "Text": "10",
+      "InputMaxLength": 200
+    },
+    {
+      "Type": "Label",
+      "Name": "参结果签",
+      "X": 32,
+      "Y": 308,
+      "Width": 150,
+      "Height": 30,
+      "Text": "运行结果"
+    },
+    {
+      "Type": "MultilineTextBox",
+      "Name": "参输出",
+      "X": 32,
+      "Y": 340,
+      "Width": 928,
+      "Height": 190,
+      "Text": "",
+      "IsReadOnly": true
+    },
+    {
+      "Type": "Button",
+      "Name": "参键0",
+      "X": 32,
+      "Y": 544,
+      "Width": 168,
+      "Height": 40,
+      "Text": "解析模板",
+      "ClickHandler": "参解析模板",
+      "Background": "#FF145DA0",
+      "Foreground": "#FFFFFFFF"
+    },
+    {
+      "Type": "Button",
+      "Name": "参键1",
+      "X": 210,
+      "Y": 544,
+      "Width": 168,
+      "Height": 40,
+      "Text": "比对差异",
+      "ClickHandler": "参比对差异",
+      "Background": "#FF145DA0",
+      "Foreground": "#FFFFFFFF"
+    },
+    {
+      "Type": "Button",
+      "Name": "参键2",
+      "X": 388,
+      "Y": 544,
+      "Width": 168,
+      "Height": 40,
+      "Text": "生成清单",
+      "ClickHandler": "参生成清单",
+      "Background": "#FF145DA0",
+      "Foreground": "#FFFFFFFF"
+    },
+    {
+      "Type": "Button",
+      "Name": "参键3",
+      "X": 566,
+      "Y": 544,
+      "Width": 168,
+      "Height": 40,
+      "Text": "清空",
+      "ClickHandler": "参清空",
+      "Background": "#FF145DA0",
+      "Foreground": "#FFFFFFFF"
+    },
+    {
+      "Type": "TextBlock",
+      "Name": "参状态",
+      "X": 32,
+      "Y": 660,
+      "Width": 930,
+      "Height": 30,
+      "Text": "就绪",
+      "FontSize": 13,
+      "Foreground": "#FF145DA0",
+      "TextWrapping": "Wrap"
+    },
+    {
+      "Type": "Button",
+      "Name": "参键返",
+      "X": 32,
+      "Y": 620,
+      "Width": 168,
+      "Height": 40,
+      "Text": "返回总览",
+      "ClickHandler": "参返回总览",
+      "Background": "#FF475467",
+      "Foreground": "#FFFFFFFF"
+    }
+  ]
+}

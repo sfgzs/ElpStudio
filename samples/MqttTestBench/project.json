@@ -1,0 +1,15 @@
+{
+  "Name": "MQTT 工业消息工作台（Broker / Client / RPC / File）",
+  "Version": "2.0.2",
+  "OutputType": "window",
+  "Language": "epl",
+  "EntryFile": "main.e",
+  "FormNames": [
+    "MainForm",
+    "发布订阅窗",
+    "Rpc调用窗",
+    "文件传输窗",
+    "日志统计窗"
+  ],
+  "MainFormName": "MainForm"
+}

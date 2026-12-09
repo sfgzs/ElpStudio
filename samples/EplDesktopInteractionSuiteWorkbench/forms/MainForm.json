@@ -1,0 +1,138 @@
+{
+  "Name": "MainForm",
+  "Title": "EPL 桌面交互多窗口实训台 · 总览",
+  "Width": 1000,
+  "Height": 720,
+  "Background": "#FFF7F9FC",
+  "Controls": [
+    {
+      "Type": "Label",
+      "Name": "桌总标题",
+      "X": 28,
+      "Y": 16,
+      "Width": 940,
+      "Height": 42,
+      "Text": "EPL 桌面交互多窗口实训台",
+      "FontSize": 26,
+      "Foreground": "#FF172B45",
+      "FontWeight": "Bold"
+    },
+    {
+      "Type": "TextBlock",
+      "Name": "桌总说明",
+      "X": 32,
+      "Y": 64,
+      "Width": 930,
+      "Height": 40,
+      "Text": "阶段 35：把控制台版 EplDesktopInteractionLessons 的 6 课升级为 6 窗口工作台。五个子窗覆盖文件选择、拖拽模拟、剪贴板、开机自启、单实例与通知；真实 API 与模拟边界分开标注。",
+      "FontSize": 13,
+      "Foreground": "#FF596579",
+      "TextWrapping": "Wrap"
+    },
+    {
+      "Type": "TextBlock",
+      "Name": "桌总风险",
+      "X": 32,
+      "Y": 104,
+      "Width": 930,
+      "Height": 24,
+      "Text": "需授权项：开机自启真实写入（默认关闭）；托盘演示会创建真实图标；文件选择只读校验，不改文件。",
+      "FontSize": 13,
+      "Foreground": "#FFB54708",
+      "TextWrapping": "Wrap"
+    },
+    {
+      "Type": "Label",
+      "Name": "桌总清单签",
+      "X": 32,
+      "Y": 134,
+      "Width": 400,
+      "Height": 30,
+      "Text": "子窗口导航与能力说明",
+      "FontSize": 13
+    },
+    {
+      "Type": "MultilineTextBox",
+      "Name": "桌总清单",
+      "X": 32,
+      "Y": 166,
+      "Width": 928,
+      "Height": 250,
+      "Text": "",
+      "IsReadOnly": true
+    },
+    {
+      "Type": "Button",
+      "Name": "桌总键0",
+      "X": 32,
+      "Y": 440,
+      "Width": 168,
+      "Height": 40,
+      "Text": "文件选择",
+      "ClickHandler": "桌总打开一",
+      "Background": "#FF145DA0",
+      "Foreground": "#FFFFFFFF"
+    },
+    {
+      "Type": "Button",
+      "Name": "桌总键1",
+      "X": 210,
+      "Y": 440,
+      "Width": 168,
+      "Height": 40,
+      "Text": "拖拽模拟",
+      "ClickHandler": "桌总打开二",
+      "Background": "#FF145DA0",
+      "Foreground": "#FFFFFFFF"
+    },
+    {
+      "Type": "Button",
+      "Name": "桌总键2",
+      "X": 388,
+      "Y": 440,
+      "Width": 168,
+      "Height": 40,
+      "Text": "剪贴板",
+      "ClickHandler": "桌总打开三",
+      "Background": "#FF145DA0",
+      "Foreground": "#FFFFFFFF"
+    },
+    {
+      "Type": "Button",
+      "Name": "桌总键3",
+      "X": 566,
+      "Y": 440,
+      "Width": 168,
+      "Height": 40,
+      "Text": "开机自启",
+      "ClickHandler": "桌总打开四",
+      "Background": "#FF145DA0",
+      "Foreground": "#FFFFFFFF"
+    },
+    {
+      "Type": "Button",
+      "Name": "桌总键4",
+      "X": 744,
+      "Y": 440,
+      "Width": 168,
+      "Height": 40,
+      "Text": "单实例与通知",
+      "ClickHandler": "桌总打开五",
+      "Background": "#FF145DA0",
+      "Foreground": "#FFFFFFFF"
+    },
+    {
+      "Type": "TextBlock",
+      "Name": "桌总状态",
+      "X": 32,
+      "Y": 660,
+      "Width": 930,
+      "Height": 30,
+      "Text": "就绪",
+      "FontSize": 13,
+      "Foreground": "#FF145DA0",
+      "TextWrapping": "Wrap"
+    }
+  ],
+  "LoadedHandler": "MainForm_InitializeWindow"
+}

@@ -1,0 +1,186 @@
+{
+  "Name": "综合练习Lab",
+  "Title": "综合练习：固定题库判题 + 计分",
+  "Width": 1000,
+  "Height": 720,
+  "Background": "#FFF7F9FC",
+  "Controls": [
+    {
+      "Type": "Label",
+      "Name": "语综标题",
+      "X": 28,
+      "Y": 16,
+      "Width": 940,
+      "Height": 42,
+      "Text": "综合练习",
+      "FontSize": 26,
+      "Foreground": "#FF172B45",
+      "FontWeight": "Bold"
+    },
+    {
+      "Type": "TextBlock",
+      "Name": "语综说明",
+      "X": 32,
+      "Y": 64,
+      "Width": 930,
+      "Height": 40,
+      "Text": "固定题库 1～5 题：输入题号与整数答案后判题，累计得分、答对与错题；可切换下一题或重置计分。",
+      "FontSize": 13,
+      "Foreground": "#FF596579",
+      "TextWrapping": "Wrap"
+    },
+    {
+      "Type": "Label",
+      "Name": "语综号签",
+      "X": 32,
+      "Y": 112,
+      "Width": 150,
+      "Height": 30,
+      "Text": "题号（1～5）",
+      "FontSize": 13
+    },
+    {
+      "Type": "TextBox",
+      "Name": "语综入号",
+      "X": 188,
+      "Y": 108,
+      "Width": 200,
+      "Height": 34,
+      "Text": ""
+    },
+    {
+      "Type": "Label",
+      "Name": "语综答签",
+      "X": 32,
+      "Y": 158,
+      "Width": 150,
+      "Height": 30,
+      "Text": "答案（整数）",
+      "FontSize": 13
+    },
+    {
+      "Type": "TextBox",
+      "Name": "语综入答",
+      "X": 188,
+      "Y": 154,
+      "Width": 200,
+      "Height": 34,
+      "Text": ""
+    },
+    {
+      "Type": "Label",
+      "Name": "语综分签",
+      "X": 32,
+      "Y": 204,
+      "Width": 150,
+      "Height": 30,
+      "Text": "计分看板",
+      "FontSize": 13
+    },
+    {
+      "Type": "TextBlock",
+      "Name": "语综分数",
+      "X": 188,
+      "Y": 202,
+      "Width": 730,
+      "Height": 30,
+      "Text": "得分：0  |  答对：0  |  错题：0",
+      "FontSize": 13,
+      "Foreground": "#FF596579",
+      "TextWrapping": "Wrap"
+    },
+    {
+      "Type": "Label",
+      "Name": "语综出签",
+      "X": 32,
+      "Y": 246,
+      "Width": 150,
+      "Height": 30,
+      "Text": "判题结果",
+      "FontSize": 13
+    },
+    {
+      "Type": "MultilineTextBox",
+      "Name": "语综出",
+      "X": 32,
+      "Y": 278,
+      "Width": 928,
+      "Height": 150,
+      "Text": "",
+      "IsReadOnly": true
+    },
+    {
+      "Type": "Button",
+      "Name": "语综键0",
+      "X": 32,
+      "Y": 450,
+      "Width": 168,
+      "Height": 40,
+      "Text": "判题",
+      "ClickHandler": "语综判题",
+      "Background": "#FF145DA0",
+      "Foreground": "#FFFFFFFF"
+    },
+    {
+      "Type": "Button",
+      "Name": "语综键1",
+      "X": 210,
+      "Y": 450,
+      "Width": 168,
+      "Height": 40,
+      "Text": "下一题",
+      "ClickHandler": "语综下一题",
+      "Background": "#FF145DA0",
+      "Foreground": "#FFFFFFFF"
+    },
+    {
+      "Type": "Button",
+      "Name": "语综键2",
+      "X": 388,
+      "Y": 450,
+      "Width": 168,
+      "Height": 40,
+      "Text": "重置计分",
+      "ClickHandler": "语综重置",
+      "Background": "#FF145DA0",
+      "Foreground": "#FFFFFFFF"
+    },
+    {
+      "Type": "Button",
+      "Name": "语综键3",
+      "X": 566,
+      "Y": 450,
+      "Width": 168,
+      "Height": 40,
+      "Text": "边界说明",
+      "ClickHandler": "语综边界",
+      "Background": "#FF145DA0",
+      "Foreground": "#FFFFFFFF"
+    },
+    {
+      "Type": "Button",
+      "Name": "语综键4",
+      "X": 744,
+      "Y": 450,
+      "Width": 168,
+      "Height": 40,
+      "Text": "返回总览",
+      "ClickHandler": "语综返回",
+      "Background": "#FF145DA0",
+      "Foreground": "#FFFFFFFF"
+    },
+    {
+      "Type": "TextBlock",
+      "Name": "语综状态",
+      "X": 32,
+      "Y": 660,
+      "Width": 930,
+      "Height": 30,
+      "Text": "就绪",
+      "FontSize": 13,
+      "Foreground": "#FF145DA0",
+      "TextWrapping": "Wrap"
+    }
+  ],
+  "LoadedHandler": "综合练习Lab_InitializeWindow"
+}

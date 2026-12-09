@@ -1,0 +1,9 @@
+{
+  "Name": "工具箱输入控件与表单校验实训",
+  "Version": "1.0.0",
+  "OutputType": "window",
+  "Language": "epl",
+  "EntryFile": "main.e",
+  "FormNames": ["MainForm"],
+  "MainFormName": "MainForm"
+}

@@ -1,0 +1,12 @@
+{
+  "Name": "DetailForm",
+  "Title": "详情（多窗体案例 3/3）",
+  "Width": 460, "Height": 300, "MinWidth": 420, "MinHeight": 280,
+  "ResizeMode": "NoResize", "WindowStartupLocation": "CenterOwner", "Background": "#FFF8F9FB",
+  "Controls": [
+    { "Type": "Label", "Name": "标题", "Text": "多窗体导航：详情", "X": 24, "Y": 20, "Width": 400, "Height": 36, "FontSize": 20, "IsTabStop": false },
+    { "Type": "TextBlock", "Name": "详情文本", "Text": "尚未选择工单。", "X": 24, "Y": 70, "Width": 400, "Height": 100, "FontSize": 14, "IsTabStop": false },
+    { "Type": "Button", "Name": "关闭按钮", "Text": "返回主窗口", "ClickHandler": "关闭详情", "X": 24, "Y": 190, "Width": 140, "Height": 36, "FontSize": 13 },
+    { "Type": "StatusBar", "Name": "状态栏", "Text": "详情窗口只读，不修改数据。", "X": 0, "Y": 252, "Width": 460, "Height": 28, "FontSize": 12, "IsTabStop": false }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "Name": "C# NuGet 网络调试工作台（EplStudio 窗口）",
+  "Version": "1.0.0",
+  "OutputType": "window",
+  "Language": "csharp",
+  "TargetFramework": "net8.0",
+  "Platform": "x64",
+  "EntryFile": "Program.cs",
+  "NuGetPackages": [
+    {
+      "Id": "System.IO.Pipelines",
+      "Version": "10.0.15"
+    }
+  ]
+}

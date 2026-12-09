@@ -1,0 +1,9 @@
+{
+  "Name": "Frame、Viewbox 与 Canvas 容器实训",
+  "Version": "1.0.0",
+  "OutputType": "window",
+  "Language": "epl",
+  "EntryFile": "main.e",
+  "FormNames": ["MainForm"],
+  "MainFormName": "MainForm"
+}

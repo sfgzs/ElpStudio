@@ -1,0 +1,187 @@
+{
+  "Name": "MainForm",
+  "Title": "三步向导导航",
+  "Width": 720,
+  "Height": 450,
+  "Controls": [
+    {
+      "Type": "Label",
+      "Name": "标题",
+      "Text": "分步操作向导",
+      "X": 30,
+      "Y": 22,
+      "Width": 600,
+      "Height": 38,
+      "FontSize": 24,
+      "FontWeight": "SemiBold"
+    },
+    {
+      "Type": "TextBlock",
+      "Name": "说明",
+      "Text": "使用“下一步”和“上一步”在流程中导航；也可以跳转到指定页并查询当前页码。",
+      "X": 32,
+      "Y": 62,
+      "Width": 650,
+      "Height": 32,
+      "TextWrapping": "Wrap"
+    },
+    {
+      "Type": "TabControl",
+      "Name": "步骤向导",
+      "Items": "准备;执行;完成",
+      "SelectedIndex": 0,
+      "X": 30,
+      "Y": 105,
+      "Width": 660,
+      "Height": 250
+    },
+    {
+      "Type": "TextBlock",
+      "Name": "准备阶段标题",
+      "Text": "开始前准备",
+      "ParentName": "步骤向导",
+      "ParentTabIndex": 0,
+      "X": 24,
+      "Y": 20,
+      "Width": 560,
+      "Height": 34,
+      "FontSize": 20,
+      "FontWeight": "SemiBold"
+    },
+    {
+      "Type": "TextBlock",
+      "Name": "准备阶段说明",
+      "Text": "确认任务目标和开始条件。准备完成后，点击“下一步”进入执行阶段。",
+      "ParentName": "步骤向导",
+      "ParentTabIndex": 0,
+      "X": 26,
+      "Y": 68,
+      "Width": 570,
+      "Height": 48,
+      "TextWrapping": "Wrap"
+    },
+    {
+      "Type": "CheckBox",
+      "Name": "准备条件确认",
+      "Text": "我已确认任务开始条件",
+      "ParentName": "步骤向导",
+      "ParentTabIndex": 0,
+      "X": 26,
+      "Y": 132,
+      "Width": 340,
+      "Height": 32
+    },
+    {
+      "Type": "TextBlock",
+      "Name": "执行阶段标题",
+      "Text": "执行任务",
+      "ParentName": "步骤向导",
+      "ParentTabIndex": 1,
+      "X": 24,
+      "Y": 20,
+      "Width": 560,
+      "Height": 34,
+      "FontSize": 20,
+      "FontWeight": "SemiBold"
+    },
+    {
+      "Type": "TextBlock",
+      "Name": "执行阶段说明",
+      "Text": "填写本次演示任务的名称。此页展示可交互的输入控件。",
+      "ParentName": "步骤向导",
+      "ParentTabIndex": 1,
+      "X": 26,
+      "Y": 68,
+      "Width": 570,
+      "Height": 40,
+      "TextWrapping": "Wrap"
+    },
+    {
+      "Type": "Label",
+      "Name": "任务名称标签",
+      "Text": "任务名称：",
+      "ParentName": "步骤向导",
+      "ParentTabIndex": 1,
+      "X": 26,
+      "Y": 126,
+      "Width": 120,
+      "Height": 32
+    },
+    {
+      "Type": "TextBox",
+      "Name": "任务名称输入",
+      "Text": "向导演示任务",
+      "ParentName": "步骤向导",
+      "ParentTabIndex": 1,
+      "X": 150,
+      "Y": 126,
+      "Width": 380,
+      "Height": 34
+    },
+    {
+      "Type": "TextBlock",
+      "Name": "完成阶段标题",
+      "Text": "流程已完成",
+      "ParentName": "步骤向导",
+      "ParentTabIndex": 2,
+      "X": 24,
+      "Y": 20,
+      "Width": 560,
+      "Height": 34,
+      "FontSize": 20,
+      "FontWeight": "SemiBold"
+    },
+    {
+      "Type": "TextBlock",
+      "Name": "完成阶段说明",
+      "Text": "你已到达最后一步。可以点击“上一步”返回修改，或点击“完成页”按钮再次跳转到此页。",
+      "ParentName": "步骤向导",
+      "ParentTabIndex": 2,
+      "X": 26,
+      "Y": 68,
+      "Width": 570,
+      "Height": 56,
+      "TextWrapping": "Wrap"
+    },
+    {
+      "Type": "Button",
+      "Name": "上一步按钮",
+      "Text": "上一步",
+      "ClickHandler": "上一步",
+      "X": 30,
+      "Y": 370,
+      "Width": 110,
+      "Height": 38
+    },
+    {
+      "Type": "Button",
+      "Name": "完成页按钮",
+      "Text": "跳到完成页",
+      "ClickHandler": "跳到完成页",
+      "X": 470,
+      "Y": 370,
+      "Width": 100,
+      "Height": 38
+    },
+    {
+      "Type": "Button",
+      "Name": "下一步按钮",
+      "Text": "下一步",
+      "ClickHandler": "下一步",
+      "X": 580,
+      "Y": 370,
+      "Width": 110,
+      "Height": 38
+    },
+    {
+      "Type": "TextBlock",
+      "Name": "步骤状态",
+      "Text": "第 1 步，共 3 步。",
+      "X": 160,
+      "Y": 374,
+      "Width": 300,
+      "Height": 30,
+      "TextAlignment": "Center"
+    }
+  ]
+}

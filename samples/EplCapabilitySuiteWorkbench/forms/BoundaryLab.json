@@ -1,0 +1,200 @@
+{
+  "Name": "BoundaryLab",
+  "Title": "能力边界对照与编译错误排查",
+  "Width": 1000,
+  "Height": 720,
+  "Background": "#FFF7F9FC",
+  "Controls": [
+    {
+      "Type": "Label",
+      "Name": "界标题",
+      "X": 28,
+      "Y": 16,
+      "Width": 940,
+      "Height": 42,
+      "Text": "能力边界对照与编译错误排查",
+      "FontSize": 25,
+      "FontWeight": "Bold",
+      "Foreground": "#FF172B45"
+    },
+    {
+      "Type": "TextBlock",
+      "Name": "界说明",
+      "X": 32,
+      "Y": 64,
+      "Width": 930,
+      "Height": 40,
+      "Text": "列出 EPL↔C# 能力对照与六个真实修复过的编译错误；把边界对照与排错案例合并成速查窗口。",
+      "FontSize": 13,
+      "Foreground": "#FF596579",
+      "TextWrapping": "Wrap"
+    },
+    {
+      "Type": "Label",
+      "Name": "界签0",
+      "X": 32,
+      "Y": 118,
+      "Width": 150,
+      "Height": 30,
+      "Text": "特性"
+    },
+    {
+      "Type": "TextBox",
+      "Name": "界入0",
+      "X": 188,
+      "Y": 114,
+      "Width": 330,
+      "Height": 34,
+      "Text": "LINQ",
+      "InputMaxLength": 200
+    },
+    {
+      "Type": "Label",
+      "Name": "界签1",
+      "X": 32,
+      "Y": 164,
+      "Width": 150,
+      "Height": 30,
+      "Text": "错误码"
+    },
+    {
+      "Type": "TextBox",
+      "Name": "界入1",
+      "X": 188,
+      "Y": 160,
+      "Width": 330,
+      "Height": 34,
+      "Text": "CS1061",
+      "InputMaxLength": 200
+    },
+    {
+      "Type": "Label",
+      "Name": "界签2",
+      "X": 32,
+      "Y": 210,
+      "Width": 150,
+      "Height": 30,
+      "Text": "目标语言"
+    },
+    {
+      "Type": "TextBox",
+      "Name": "界入2",
+      "X": 188,
+      "Y": 206,
+      "Width": 330,
+      "Height": 34,
+      "Text": "C#",
+      "InputMaxLength": 200
+    },
+    {
+      "Type": "Label",
+      "Name": "界签3",
+      "X": 32,
+      "Y": 256,
+      "Width": 150,
+      "Height": 30,
+      "Text": "排错项"
+    },
+    {
+      "Type": "TextBox",
+      "Name": "界入3",
+      "X": 188,
+      "Y": 252,
+      "Width": 330,
+      "Height": 34,
+      "Text": "中文标识符",
+      "InputMaxLength": 200
+    },
+    {
+      "Type": "Label",
+      "Name": "界结果签",
+      "X": 32,
+      "Y": 308,
+      "Width": 150,
+      "Height": 30,
+      "Text": "运行结果"
+    },
+    {
+      "Type": "MultilineTextBox",
+      "Name": "界输出",
+      "X": 32,
+      "Y": 340,
+      "Width": 928,
+      "Height": 190,
+      "Text": "",
+      "IsReadOnly": true
+    },
+    {
+      "Type": "Button",
+      "Name": "界键0",
+      "X": 32,
+      "Y": 544,
+      "Width": 168,
+      "Height": 40,
+      "Text": "能力对照表",
+      "ClickHandler": "界能力对照",
+      "Background": "#FF145DA0",
+      "Foreground": "#FFFFFFFF"
+    },
+    {
+      "Type": "Button",
+      "Name": "界键1",
+      "X": 210,
+      "Y": 544,
+      "Width": 168,
+      "Height": 40,
+      "Text": "错误排查",
+      "ClickHandler": "界错误排查",
+      "Background": "#FF145DA0",
+      "Foreground": "#FFFFFFFF"
+    },
+    {
+      "Type": "Button",
+      "Name": "界键2",
+      "X": 388,
+      "Y": 544,
+      "Width": 168,
+      "Height": 40,
+      "Text": "切换建议",
+      "ClickHandler": "界切换建议",
+      "Background": "#FF145DA0",
+      "Foreground": "#FFFFFFFF"
+    },
+    {
+      "Type": "Button",
+      "Name": "界键3",
+      "X": 566,
+      "Y": 544,
+      "Width": 168,
+      "Height": 40,
+      "Text": "清空",
+      "ClickHandler": "界清空",
+      "Background": "#FF145DA0",
+      "Foreground": "#FFFFFFFF"
+    },
+    {
+      "Type": "TextBlock",
+      "Name": "界状态",
+      "X": 32,
+      "Y": 660,
+      "Width": 930,
+      "Height": 30,
+      "Text": "就绪",
+      "FontSize": 13,
+      "Foreground": "#FF145DA0",
+      "TextWrapping": "Wrap"
+    },
+    {
+      "Type": "Button",
+      "Name": "界键返",
+      "X": 32,
+      "Y": 620,
+      "Width": 168,
+      "Height": 40,
+      "Text": "返回总览",
+      "ClickHandler": "界返回总览",
+      "Background": "#FF475467",
+      "Foreground": "#FFFFFFFF"
+    }
+  ]
+}

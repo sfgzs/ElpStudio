@@ -1,0 +1,8 @@
+{
+  "Name": "EPL 与 C# 语法对照：逐条翻译与能力边界",
+  "Version": "1.0.0",
+  "OutputType": "console",
+  "Language": "csharp",
+  "TargetFramework": "net8.0",
+  "EntryFile": "Program.cs"
+}

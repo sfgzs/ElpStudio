@@ -1,0 +1,9 @@
+{
+  "Name": "工业制造执行综合实训（多窗体）",
+  "Version": "1.1.0",
+  "OutputType": "window",
+  "Language": "epl",
+  "EntryFile": "main.e",
+  "FormNames": ["MainForm", "Production", "Quality", "Maintenance", "Traceability"],
+  "MainFormName": "MainForm"
+}

@@ -1,0 +1,48 @@
+name: Windows CI
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: windows-ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build-test-publish:
+    runs-on: windows-latest
+    timeout-minutes: 45
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Install .NET SDKs
+        uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: |
+            8.0.x
+            11.0.x
+
+      - name: Build and test solution
+        run: dotnet test EplStudio.slnx --configuration Release
+
+      - name: Publish self-contained IDE
+        run: dotnet publish src/EplStudio.App/EplStudio.App.csproj --configuration Release --runtime win-x64 --self-contained true -p:PublishSingleFile=false -p:SkipCompilerHostCopy=true --output "${{ runner.temp }}\EplStudio-publish"
+
+      - name: Publish self-contained compiler host
+        run: dotnet publish src/EplStudio.CompilerHost/EplStudio.CompilerHost.csproj --configuration Release --runtime win-x64 --self-contained true --output "${{ runner.temp }}\EplStudio-compilerhost"
+
+      - name: Bundle compiler host and verify clean-profile startup
+        run: '& "$env:GITHUB_WORKSPACE\scripts\prepare-release.ps1" -PublishDirectory "$env:RUNNER_TEMP\EplStudio-publish" -CompilerHostDirectory "$env:RUNNER_TEMP\EplStudio-compilerhost"'
+
+      - name: Upload verified Windows package
+        uses: actions/upload-artifact@v4
+        with:
+          name: EplStudio-win-x64
+          path: ${{ runner.temp }}\EplStudio-publish
+          if-no-files-found: error
+          retention-days: 14

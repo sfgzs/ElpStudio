@@ -1,0 +1,114 @@
+{
+  "Name": "MainForm",
+  "Title": "设计器驱动的 C# 工单登记",
+  "Width": 560,
+  "Height": 400,
+  "MinWidth": 500,
+  "MinHeight": 360,
+  "ResizeMode": "NoResize",
+  "WindowStartupLocation": "CenterScreen",
+  "Background": "#FFF8F9FB",
+  "Controls": [
+    {
+      "Type": "Label",
+      "Name": "标题",
+      "Text": "设计器驱动的 C# 工单登记",
+      "X": 24,
+      "Y": 20,
+      "Width": 480,
+      "Height": 40,
+      "FontSize": 22,
+      "FontWeight": "SemiBold",
+      "IsTabStop": false
+    },
+    {
+      "Type": "TextBlock",
+      "Name": "说明",
+      "Text": "界面来自 forms/MainForm.json（窗口设计器保存）；按钮、输入框和状态栏的 C# 事件代码在 MainForm.cs。",
+      "X": 24,
+      "Y": 62,
+      "Width": 500,
+      "Height": 48,
+      "FontSize": 13,
+      "IsTabStop": false
+    },
+    {
+      "Type": "Label",
+      "Name": "设备标签",
+      "Text": "设备编号",
+      "X": 24,
+      "Y": 120,
+      "Width": 90,
+      "Height": 30,
+      "FontSize": 14,
+      "IsTabStop": false
+    },
+    {
+      "Type": "TextBox",
+      "Name": "设备输入",
+      "Text": "P-101",
+      "X": 120,
+      "Y": 118,
+      "Width": 180,
+      "Height": 32,
+      "FontSize": 14,
+      "TabIndex": 1
+    },
+    {
+      "Type": "Label",
+      "Name": "描述标签",
+      "Text": "工单描述",
+      "X": 24,
+      "Y": 162,
+      "Width": 90,
+      "Height": 30,
+      "FontSize": 14,
+      "IsTabStop": false
+    },
+    {
+      "Type": "TextBox",
+      "Name": "描述输入",
+      "Text": "更换轴承",
+      "X": 120,
+      "Y": 160,
+      "Width": 280,
+      "Height": 32,
+      "FontSize": 14,
+      "TabIndex": 2
+    },
+    {
+      "Type": "Button",
+      "Name": "登记按钮",
+      "Text": "登记工单",
+      "ClickHandler": "登记工单",
+      "X": 24,
+      "Y": 210,
+      "Width": 130,
+      "Height": 38,
+      "FontSize": 14,
+      "TabIndex": 3
+    },
+    {
+      "Type": "TextBlock",
+      "Name": "结果文本",
+      "Text": "尚未登记。输入设备编号和描述后点击按钮。",
+      "X": 24,
+      "Y": 262,
+      "Width": 500,
+      "Height": 60,
+      "FontSize": 14,
+      "IsTabStop": false
+    },
+    {
+      "Type": "StatusBar",
+      "Name": "状态栏",
+      "Text": "就绪：界面由设计器生成，逻辑由 C# 编写。",
+      "X": 0,
+      "Y": 340,
+      "Width": 560,
+      "Height": 28,
+      "FontSize": 12,
+      "IsTabStop": false
+    }
+  ]
+}

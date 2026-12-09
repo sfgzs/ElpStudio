@@ -1,0 +1,163 @@
+{
+  "Name": "编译错误门诊Lab",
+  "Title": "编译错误门诊：6 个真实病例三栏展示",
+  "Width": 1000,
+  "Height": 720,
+  "Background": "#FFF7F9FC",
+  "Controls": [
+    {
+      "Type": "Label",
+      "Name": "界诊标题",
+      "X": 28,
+      "Y": 16,
+      "Width": 940,
+      "Height": 42,
+      "Text": "编译错误门诊（6 个真实病例）",
+      "FontSize": 26,
+      "Foreground": "#FF172B45",
+      "FontWeight": "Bold"
+    },
+    {
+      "Type": "TextBlock",
+      "Name": "界诊说明",
+      "X": 32,
+      "Y": 64,
+      "Width": 930,
+      "Height": 40,
+      "Text": "选择病例，三栏展示「错误代码与症状 / 触发示例与原因 / 修复写法」。触发示例只作文本，不参与编译。",
+      "FontSize": 13,
+      "Foreground": "#FF596579",
+      "TextWrapping": "Wrap"
+    },
+    {
+      "Type": "Label",
+      "Name": "界诊列签",
+      "X": 32,
+      "Y": 114,
+      "Width": 500,
+      "Height": 30,
+      "Text": "病例列表（选中即展示三栏）",
+      "FontSize": 13
+    },
+    {
+      "Type": "ListBox",
+      "Name": "界诊列表",
+      "X": 32,
+      "Y": 146,
+      "Width": 928,
+      "Height": 100,
+      "Items": "C1 CS1061 中文标识符被替换 / 悬空事件;C2 无错误码 按钮点击没反应;C3 ArgumentException 24 不是属性 Left 的有效值;C4 CS0501 索引器 get 必须声明主体;C5 CS0246 未能找到类型 格式异常;C6 CS8632 可空注解上下文错误",
+      "SelectedIndex": 0,
+      "SelectionChangedHandler": "界诊选择"
+    },
+    {
+      "Type": "Label",
+      "Name": "界诊栏一签",
+      "X": 32,
+      "Y": 258,
+      "Width": 296,
+      "Height": 24,
+      "Text": "错误代码与症状",
+      "FontSize": 13
+    },
+    {
+      "Type": "Label",
+      "Name": "界诊栏二签",
+      "X": 344,
+      "Y": 258,
+      "Width": 296,
+      "Height": 24,
+      "Text": "触发示例与原因",
+      "FontSize": 13
+    },
+    {
+      "Type": "Label",
+      "Name": "界诊栏三签",
+      "X": 656,
+      "Y": 258,
+      "Width": 296,
+      "Height": 24,
+      "Text": "修复写法",
+      "FontSize": 13
+    },
+    {
+      "Type": "MultilineTextBox",
+      "Name": "界诊栏一",
+      "X": 32,
+      "Y": 288,
+      "Width": 296,
+      "Height": 170,
+      "Text": "",
+      "IsReadOnly": true
+    },
+    {
+      "Type": "MultilineTextBox",
+      "Name": "界诊栏二",
+      "X": 344,
+      "Y": 288,
+      "Width": 296,
+      "Height": 170,
+      "Text": "",
+      "IsReadOnly": true
+    },
+    {
+      "Type": "MultilineTextBox",
+      "Name": "界诊栏三",
+      "X": 656,
+      "Y": 288,
+      "Width": 296,
+      "Height": 170,
+      "Text": "",
+      "IsReadOnly": true
+    },
+    {
+      "Type": "Button",
+      "Name": "界诊键0",
+      "X": 32,
+      "Y": 470,
+      "Width": 168,
+      "Height": 40,
+      "Text": "查看选中病例",
+      "ClickHandler": "界诊查看",
+      "Background": "#FF145DA0",
+      "Foreground": "#FFFFFFFF"
+    },
+    {
+      "Type": "Button",
+      "Name": "界诊键1",
+      "X": 210,
+      "Y": 470,
+      "Width": 168,
+      "Height": 40,
+      "Text": "边界说明",
+      "ClickHandler": "界诊边界",
+      "Background": "#FF145DA0",
+      "Foreground": "#FFFFFFFF"
+    },
+    {
+      "Type": "Button",
+      "Name": "界诊键2",
+      "X": 388,
+      "Y": 470,
+      "Width": 168,
+      "Height": 40,
+      "Text": "返回总览",
+      "ClickHandler": "界诊返回",
+      "Background": "#FF145DA0",
+      "Foreground": "#FFFFFFFF"
+    },
+    {
+      "Type": "TextBlock",
+      "Name": "界诊状态",
+      "X": 32,
+      "Y": 660,
+      "Width": 930,
+      "Height": 30,
+      "Text": "就绪",
+      "FontSize": 13,
+      "Foreground": "#FF145DA0",
+      "TextWrapping": "Wrap"
+    }
+  ],
+  "LoadedHandler": "编译错误门诊Lab_InitializeWindow"
+}

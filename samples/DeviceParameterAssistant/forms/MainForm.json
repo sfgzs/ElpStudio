@@ -1,0 +1,57 @@
+{
+  "Name": "MainForm",
+  "Title": "离线设备参数助手",
+  "Width": 1180,
+  "Height": 740,
+  "MinWidth": 1100,
+  "MinHeight": 700,
+  "Background": "#FFF3F6FA",
+  "LoadedHandler": "加载参数",
+  "Controls": [
+    { "Type": "Border", "Name": "参数看板卡1", "X": 24, "Y": 92, "Width": 268, "Height": 92, "Background": "#FFFFFFFF", "Foreground": "#FFE4E7EC", "BorderThickness": 1 },
+    { "Type": "Border", "Name": "参数看板卡2", "X": 306, "Y": 92, "Width": 268, "Height": 92, "Background": "#FFFFFFFF", "Foreground": "#FFE4E7EC", "BorderThickness": 1 },
+    { "Type": "Border", "Name": "参数看板卡3", "X": 588, "Y": 92, "Width": 268, "Height": 92, "Background": "#FFFFFFFF", "Foreground": "#FFE4E7EC", "BorderThickness": 1 },
+    { "Type": "Border", "Name": "参数看板卡4", "X": 870, "Y": 92, "Width": 268, "Height": 92, "Background": "#FFFFFFFF", "Foreground": "#FFE4E7EC", "BorderThickness": 1 },
+
+    { "Type": "Label", "Name": "标题", "Text": "设备参数助手（离线配置）", "X": 28, "Y": 14, "Width": 740, "Height": 44, "FontSize": 26, "FontWeight": "Bold", "Foreground": "#FF172B45" },
+    { "Type": "TextBlock", "Name": "安全提示", "Text": "仅编辑本地配置模板；此案例不会连接设备、扫描网络或写入 PLC/控制器。", "X": 32, "Y": 58, "Width": 880, "Height": 26, "FontSize": 13, "Foreground": "#FF8A341A" },
+    { "Type": "Ellipse", "Name": "参数看板状态灯", "X": 1104, "Y": 18, "Width": 24, "Height": 24, "Background": "#FFB54708", "Foreground": "#FF98A2B3", "StrokeThickness": 1, "ToolTip": "看板状态灯：模板加载/保存状态由 EPL 代码写入 Fill" },
+    { "Type": "TextBlock", "Name": "参数看板状态灯文本", "Text": "等待加载模板", "X": 930, "Y": 48, "Width": 198, "Height": 24, "FontSize": 13, "Foreground": "#FF596579", "TextAlignment": "Right" },
+
+    { "Type": "Label", "Name": "参数看板标题1", "Text": "设备地址", "X": 44, "Y": 104, "Width": 228, "Height": 22, "FontSize": 13, "Foreground": "#FF596579" },
+    { "Type": "TextBlock", "Name": "参数看板地址值", "Text": "—", "X": 44, "Y": 126, "Width": 228, "Height": 48, "FontSize": 20, "FontWeight": "Bold", "Foreground": "#FF145DA0" },
+    { "Type": "Label", "Name": "参数看板标题2", "Text": "服务端口", "X": 326, "Y": 104, "Width": 228, "Height": 22, "FontSize": 13, "Foreground": "#FF596579" },
+    { "Type": "TextBlock", "Name": "参数看板端口值", "Text": "—", "X": 326, "Y": 126, "Width": 228, "Height": 48, "FontSize": 30, "FontWeight": "Bold", "Foreground": "#FF1B7F3A" },
+    { "Type": "Label", "Name": "参数看板标题3", "Text": "通信超时（毫秒）", "X": 608, "Y": 104, "Width": 228, "Height": 22, "FontSize": 13, "Foreground": "#FF596579" },
+    { "Type": "TextBlock", "Name": "参数看板超时值", "Text": "—", "X": 608, "Y": 126, "Width": 228, "Height": 48, "FontSize": 30, "FontWeight": "Bold", "Foreground": "#FF6941C6" },
+    { "Type": "Label", "Name": "参数看板标题4", "Text": "报警阈值（示例）", "X": 890, "Y": 104, "Width": 228, "Height": 22, "FontSize": 13, "Foreground": "#FF596579" },
+    { "Type": "TextBlock", "Name": "参数看板阈值值", "Text": "—", "X": 890, "Y": 126, "Width": 228, "Height": 48, "FontSize": 30, "FontWeight": "Bold", "Foreground": "#FFB54708" },
+
+    { "Type": "TabControl", "Name": "参数页", "Items": "连接参数;采集参数;报警参数", "SelectedIndex": 0, "X": 24, "Y": 204, "Width": 760, "Height": 310 },
+    { "Type": "Label", "Name": "地址标签", "Text": "设备地址", "ParentName": "参数页", "ParentTabIndex": 0, "X": 24, "Y": 24, "Width": 140, "Height": 32, "FontSize": 13 },
+    { "Type": "TextBox", "Name": "设备地址输入", "Text": "127.0.0.1", "ParentName": "参数页", "ParentTabIndex": 0, "X": 180, "Y": 24, "Width": 480, "Height": 34 },
+    { "Type": "Label", "Name": "端口标签", "Text": "服务端口", "ParentName": "参数页", "ParentTabIndex": 0, "X": 24, "Y": 78, "Width": 140, "Height": 32, "FontSize": 13 },
+    { "Type": "TextBox", "Name": "服务端口输入", "Text": "502", "ParentName": "参数页", "ParentTabIndex": 0, "X": 180, "Y": 78, "Width": 180, "Height": 34 },
+    { "Type": "Label", "Name": "超时标签", "Text": "通信超时（毫秒）", "ParentName": "参数页", "ParentTabIndex": 1, "X": 24, "Y": 24, "Width": 160, "Height": 32, "FontSize": 13 },
+    { "Type": "TextBox", "Name": "通信超时输入", "Text": "3000", "ParentName": "参数页", "ParentTabIndex": 1, "X": 200, "Y": 24, "Width": 180, "Height": 34 },
+    { "Type": "Label", "Name": "轮询标签", "Text": "采样间隔（毫秒）", "ParentName": "参数页", "ParentTabIndex": 1, "X": 24, "Y": 78, "Width": 160, "Height": 32, "FontSize": 13 },
+    { "Type": "TextBox", "Name": "采样间隔输入", "Text": "1000", "ParentName": "参数页", "ParentTabIndex": 1, "X": 200, "Y": 78, "Width": 180, "Height": 34 },
+    { "Type": "Label", "Name": "阈值标签", "Text": "报警阈值（示例）", "ParentName": "参数页", "ParentTabIndex": 2, "X": 24, "Y": 24, "Width": 160, "Height": 32, "FontSize": 13 },
+    { "Type": "TextBox", "Name": "报警阈值输入", "Text": "80", "ParentName": "参数页", "ParentTabIndex": 2, "X": 200, "Y": 24, "Width": 180, "Height": 34 },
+    { "Type": "TextBlock", "Name": "报警说明", "Text": "阈值仅作为本地模板内容保存，不会触发报警或设备动作。", "ParentName": "参数页", "ParentTabIndex": 2, "X": 24, "Y": 82, "Width": 650, "Height": 50, "FontSize": 12, "TextWrapping": "Wrap" },
+
+    { "Type": "TextBlock", "Name": "参数看板进度标题", "Text": "报警阈值占比（ProgressBar）", "X": 800, "Y": 204, "Width": 356, "Height": 22, "FontSize": 12, "Foreground": "#FF596579" },
+    { "Type": "ProgressBar", "Name": "参数看板阈值进度", "Minimum": 0, "Maximum": 100, "Value": 0, "X": 800, "Y": 230, "Width": 356, "Height": 18, "ToolTip": "报警阈值 / 100（本地模板值）" },
+    { "Type": "TextBlock", "Name": "参数看板列表标题", "Text": "参数摘要（ListView 数据源）", "X": 800, "Y": 258, "Width": 356, "Height": 22, "FontSize": 12, "Foreground": "#FF596579" },
+    { "Type": "ListView", "Name": "参数看板参数列表", "X": 800, "Y": 284, "Width": 356, "Height": 120, "ToolTip": "由 EPL 在加载/保存后构建并写入 数据源" },
+    { "Type": "TextBlock", "Name": "参数看板提示条", "Text": "已读取本地参数模板；当前未连接任何设备。", "IsVisible": false, "X": 800, "Y": 414, "Width": 356, "Height": 86, "FontSize": 12, "Foreground": "#FF145DA0", "Background": "#FFEAF3FB", "Padding": 8, "TextWrapping": "Wrap" },
+
+    { "Type": "Button", "Name": "重新加载按钮", "Text": "重新加载", "ClickHandler": "加载参数", "X": 24, "Y": 526, "Width": 130, "Height": 40 },
+    { "Type": "Button", "Name": "保存按钮", "Text": "保存到本地模板", "ClickHandler": "保存参数", "X": 170, "Y": 526, "Width": 180, "Height": 40 },
+    { "Type": "TextBlock", "Name": "操作状态", "Text": "等待读取本地参数模板。", "X": 24, "Y": 578, "Width": 1132, "Height": 26, "FontSize": 13, "TextWrapping": "Wrap", "Background": "#FFEAF3FB", "Padding": 6 },
+
+    { "Type": "MultilineTextBox", "Name": "参数看板日志", "Text": "看板日志：等待加载本地模板。", "IsReadOnly": true, "X": 24, "Y": 614, "Width": 1132, "Height": 68, "FontSize": 12, "TextWrapping": "Wrap", "Background": "#FF0F1C2E", "Foreground": "#FFD6E2F0" },
+    { "Type": "TextBlock", "Name": "状态栏", "Text": "离线参数助手 · 仅本地 JSON 模板 · 不下发设备", "X": 24, "Y": 692, "Width": 1132, "Height": 20, "FontSize": 12, "Foreground": "#FF596579" },
+    { "Type": "FileManager", "Name": "本地模板", "FileManagerRootDirectory": "DeviceParameterData", "X": 0, "Y": 0, "Width": 1, "Height": 1 }
+  ]
+}

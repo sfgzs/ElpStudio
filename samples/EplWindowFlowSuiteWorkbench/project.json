@@ -1,0 +1,17 @@
+{
+  "Name": "EplWindowFlowSuiteWorkbench",
+  "Version": "1.0.0",
+  "OutputType": "window",
+  "Language": "epl",
+  "EntryFile": "main.e",
+  "FormNames": [
+    "MainForm",
+    "打开关闭Lab",
+    "父传子Lab",
+    "子回传Lab",
+    "消息框Lab",
+    "自定义弹窗Lab",
+    "绑定样式Lab"
+  ],
+  "MainFormName": "MainForm"
+}

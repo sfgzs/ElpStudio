@@ -1,0 +1,14 @@
+{
+  "Name": "EplUnsafeInteropWorkbench",
+  "Version": "1.0.0",
+  "OutputType": "window",
+  "Language": "epl",
+  "EntryFile": "main.e",
+  "FormNames": [
+    "MainForm",
+    "sizeof与typeofLab",
+    "API调用Lab",
+    "指针与固定边界Lab"
+  ],
+  "MainFormName": "MainForm"
+}

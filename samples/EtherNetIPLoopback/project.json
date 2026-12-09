@@ -1,0 +1,11 @@
+{
+  "Name": "EtherNet/IP 外部仿真器读写案例（默认只读）",
+  "Version": "2.6.0",
+  "OutputType": "window",
+  "Language": "epl",
+  "EntryFile": "main.e",
+  "FormNames": [
+    "MainForm"
+  ],
+  "MainFormName": "MainForm"
+}

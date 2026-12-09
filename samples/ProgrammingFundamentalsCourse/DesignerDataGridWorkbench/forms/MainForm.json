@@ -1,0 +1,25 @@
+{
+  "Name": "MainForm",
+  "Title": "设计器案例：DataGrid 与集合绑定",
+  "Width": 720,
+  "Height": 520,
+  "MinWidth": 640,
+  "MinHeight": 460,
+  "ResizeMode": "CanResize",
+  "Background": "#FFF8F9FB",
+  "Controls": [
+    { "Type": "Label", "Name": "标题", "Text": "设计器案例：数据绑定工单表格", "X": 24, "Y": 16, "Width": 480, "Height": 36, "FontSize": 20, "IsTabStop": false },
+    { "Type": "TextBlock", "Name": "说明", "Text": "表格列、下拉框、复选框都由 forms/MainForm.json 描述；数据集合与筛选规则在 C# 里。", "X": 24, "Y": 56, "Width": 650, "Height": 40, "FontSize": 13, "IsTabStop": false },
+    { "Type": "Label", "Name": "设备标签", "Text": "设备编号", "X": 24, "Y": 104, "Width": 80, "Height": 28, "FontSize": 13, "IsTabStop": false },
+    { "Type": "TextBox", "Name": "设备输入", "Text": "P-101", "X": 108, "Y": 102, "Width": 150, "Height": 30, "FontSize": 13, "TabIndex": 1 },
+    { "Type": "Label", "Name": "描述标签", "Text": "工单描述", "X": 272, "Y": 104, "Width": 80, "Height": 28, "FontSize": 13, "IsTabStop": false },
+    { "Type": "TextBox", "Name": "描述输入", "Text": "更换轴承", "X": 356, "Y": 102, "Width": 200, "Height": 30, "FontSize": 13, "TabIndex": 2 },
+    { "Type": "Button", "Name": "添加按钮", "Text": "添加工单", "ClickHandler": "添加工单", "X": 572, "Y": 100, "Width": 110, "Height": 34, "FontSize": 13, "TabIndex": 3 },
+    { "Type": "ComboBox", "Name": "状态筛选", "Text": "", "Items": "全部|待处理|已完成", "SelectionChangedHandler": "筛选变更", "X": 24, "Y": 146, "Width": 150, "Height": 30, "FontSize": 13, "TabIndex": 4 },
+    { "Type": "CheckBox", "Name": "仅显示未完成", "Text": "仅显示未完成", "ChangedHandler": "过滤变更", "X": 190, "Y": 150, "Width": 150, "Height": 26, "FontSize": 13 },
+    { "Type": "Button", "Name": "完成按钮", "Text": "完成选中", "ClickHandler": "完成选中", "X": 572, "Y": 146, "Width": 110, "Height": 30, "FontSize": 13 },
+    { "Type": "DataGrid", "Name": "工单表格", "Text": "", "SelectionChangedHandler": "选中变更", "X": 24, "Y": 190, "Width": 658, "Height": 240, "FontSize": 13,
+      "DataGridColumns": [ { "Header": "设备编号" }, { "Header": "描述" }, { "Header": "状态" } ], "DataGridRows": [] },
+    { "Type": "StatusBar", "Name": "状态栏", "Text": "就绪：列来自设计器，数据来自 C# 集合。", "X": 0, "Y": 452, "Width": 720, "Height": 28, "FontSize": 12, "IsTabStop": false }
+  ]
+}

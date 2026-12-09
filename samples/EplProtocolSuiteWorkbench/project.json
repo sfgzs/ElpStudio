@@ -1,0 +1,16 @@
+{
+  "Name": "EplProtocolSuiteWorkbench",
+  "Version": "1.0.0",
+  "OutputType": "window",
+  "Language": "epl",
+  "EntryFile": "main.e",
+  "FormNames": [
+    "MainForm",
+    "SerialModbusLab",
+    "MqttLab",
+    "OpcFinsLab",
+    "EthernetCanLab",
+    "DeviceParamLab"
+  ],
+  "MainFormName": "MainForm"
+}

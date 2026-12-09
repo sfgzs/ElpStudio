@@ -1,0 +1,100 @@
+{
+  "Name": "MainForm",
+  "Title": "系统托盘生命周期与图标演示",
+  "Width": 760,
+  "Height": 480,
+  "Controls": [
+    {
+      "Type": "Label",
+      "Name": "标题",
+      "Text": "系统托盘：右键菜单与图标切换",
+      "X": 28,
+      "Y": 24,
+      "Width": 700,
+      "Height": 42,
+      "FontSize": 24,
+      "FontWeight": "SemiBold"
+    },
+    {
+      "Type": "TextBlock",
+      "Name": "常驻说明",
+      "Text": "本示例默认使用生成程序 EXE 自带的软件图标。关闭此窗口会隐藏到托盘；双击图标或使用案例自行添加的“显示主窗口”菜单可恢复。右键菜单完全由 main.e 配置。",
+      "X": 30,
+      "Y": 90,
+      "Width": 690,
+      "Height": 88,
+      "FontSize": 16,
+      "TextWrapping": "Wrap"
+    },
+    {
+      "Type": "TextBlock",
+      "Name": "图标说明",
+      "Text": "点击按钮即时更换托盘图标；右键菜单项由 EPL 子程序自行添加，可自由定义菜单文字、顺序及操作。",
+      "X": 30,
+      "Y": 190,
+      "Width": 690,
+      "Height": 48,
+      "TextWrapping": "Wrap"
+    },
+    {
+      "Type": "TextBlock",
+      "Name": "托盘状态",
+      "Text": "当前使用生成程序 EXE 的软件图标。",
+      "X": 30,
+      "Y": 250,
+      "Width": 690,
+      "Height": 48,
+      "TextWrapping": "Wrap"
+    },
+    {
+      "Type": "Button",
+      "Name": "默认图标按钮",
+      "Text": "软件图标",
+      "ClickHandler": "使用默认图标",
+      "X": 30,
+      "Y": 320,
+      "Width": 150,
+      "Height": 42
+    },
+    {
+      "Type": "Button",
+      "Name": "信息图标按钮",
+      "Text": "信息图标",
+      "ClickHandler": "使用信息图标",
+      "X": 195,
+      "Y": 320,
+      "Width": 150,
+      "Height": 42
+    },
+    {
+      "Type": "Button",
+      "Name": "警告图标按钮",
+      "Text": "警告图标",
+      "ClickHandler": "使用警告图标",
+      "X": 360,
+      "Y": 320,
+      "Width": 150,
+      "Height": 42
+    },
+    {
+      "Type": "Button",
+      "Name": "错误图标按钮",
+      "Text": "错误图标",
+      "ClickHandler": "使用错误图标",
+      "X": 525,
+      "Y": 320,
+      "Width": 150,
+      "Height": 42
+    },
+    {
+      "Type": "Button",
+      "Name": "退出按钮",
+      "Text": "立即退出",
+      "ClickHandler": "退出应用",
+      "X": 30,
+      "Y": 390,
+      "Width": 130,
+      "Height": 42
+    }
+  ]
+}

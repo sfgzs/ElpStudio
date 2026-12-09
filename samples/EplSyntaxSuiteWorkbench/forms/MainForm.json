@@ -1,0 +1,170 @@
+{
+  "Name": "MainForm",
+  "Title": "EPL 语法多窗口实训台 · 总览",
+  "Width": 1000,
+  "Height": 720,
+  "Background": "#FFF7F9FC",
+  "Controls": [
+    {
+      "Type": "Label",
+      "Name": "语总标题",
+      "X": 28,
+      "Y": 16,
+      "Width": 940,
+      "Height": 42,
+      "Text": "EPL 语法多窗口实训台",
+      "FontSize": 26,
+      "Foreground": "#FF172B45",
+      "FontWeight": "Bold"
+    },
+    {
+      "Type": "TextBlock",
+      "Name": "语总说明",
+      "X": 32,
+      "Y": 64,
+      "Width": 930,
+      "Height": 40,
+      "Text": "阶段 36：把控制台版 EplSyntaxLessons 的 8 课转写为 8 个可输入、可校验、可计算的窗口；一个总览 + 七个子窗，共享规则集中在 main.e，全部离线。",
+      "FontSize": 13,
+      "Foreground": "#FF596579",
+      "TextWrapping": "Wrap"
+    },
+    {
+      "Type": "Label",
+      "Name": "语总清单签",
+      "X": 32,
+      "Y": 118,
+      "Width": 400,
+      "Height": 30,
+      "Text": "子窗口导航与 8 课覆盖",
+      "FontSize": 13
+    },
+    {
+      "Type": "MultilineTextBox",
+      "Name": "语总清单",
+      "X": 32,
+      "Y": 150,
+      "Width": 928,
+      "Height": 190,
+      "Text": "",
+      "IsReadOnly": true
+    },
+    {
+      "Type": "Label",
+      "Name": "语总课签",
+      "X": 32,
+      "Y": 352,
+      "Width": 500,
+      "Height": 30,
+      "Text": "课号目录（EplSyntaxLessons 8 课 → 窗口）",
+      "FontSize": 13
+    },
+    {
+      "Type": "ListBox",
+      "Name": "语总课表",
+      "X": 32,
+      "Y": 382,
+      "Width": 928,
+      "Height": 120,
+      "Items": "第1课 假如/为/为其他 → 条件与假如Lab;第2课 执行…循环 → 循环Lab;第3课 C循环 → 循环Lab;第4课 遍历/跳出/继续 → 循环Lab;第5课 位运算 → 运算符与转换Lab;第6课 复合赋值 → 运算符与转换Lab;第7课 三元/is/as/?. → 条件与假如Lab;第8课 可空值类型 → 变量与类型Lab",
+      "SelectedIndex": 0
+    },
+    {
+      "Type": "Button",
+      "Name": "语总键0",
+      "X": 32,
+      "Y": 520,
+      "Width": 168,
+      "Height": 40,
+      "Text": "变量与类型",
+      "ClickHandler": "总语打开一",
+      "Background": "#FF145DA0",
+      "Foreground": "#FFFFFFFF"
+    },
+    {
+      "Type": "Button",
+      "Name": "语总键1",
+      "X": 210,
+      "Y": 520,
+      "Width": 168,
+      "Height": 40,
+      "Text": "运算符与转换",
+      "ClickHandler": "总语打开二",
+      "Background": "#FF145DA0",
+      "Foreground": "#FFFFFFFF"
+    },
+    {
+      "Type": "Button",
+      "Name": "语总键2",
+      "X": 388,
+      "Y": 520,
+      "Width": 168,
+      "Height": 40,
+      "Text": "条件与假如",
+      "ClickHandler": "总语打开三",
+      "Background": "#FF145DA0",
+      "Foreground": "#FFFFFFFF"
+    },
+    {
+      "Type": "Button",
+      "Name": "语总键3",
+      "X": 566,
+      "Y": 520,
+      "Width": 168,
+      "Height": 40,
+      "Text": "循环",
+      "ClickHandler": "总语打开四",
+      "Background": "#FF145DA0",
+      "Foreground": "#FFFFFFFF"
+    },
+    {
+      "Type": "Button",
+      "Name": "语总键4",
+      "X": 32,
+      "Y": 566,
+      "Width": 168,
+      "Height": 40,
+      "Text": "方法与递归",
+      "ClickHandler": "总语打开五",
+      "Background": "#FF145DA0",
+      "Foreground": "#FFFFFFFF"
+    },
+    {
+      "Type": "Button",
+      "Name": "语总键5",
+      "X": 210,
+      "Y": 566,
+      "Width": 168,
+      "Height": 40,
+      "Text": "数组与集合",
+      "ClickHandler": "总语打开六",
+      "Background": "#FF145DA0",
+      "Foreground": "#FFFFFFFF"
+    },
+    {
+      "Type": "Button",
+      "Name": "语总键6",
+      "X": 388,
+      "Y": 566,
+      "Width": 168,
+      "Height": 40,
+      "Text": "综合练习",
+      "ClickHandler": "总语打开七",
+      "Background": "#FF145DA0",
+      "Foreground": "#FFFFFFFF"
+    },
+    {
+      "Type": "TextBlock",
+      "Name": "语总状态",
+      "X": 32,
+      "Y": 660,
+      "Width": 930,
+      "Height": 30,
+      "Text": "就绪",
+      "FontSize": 13,
+      "Foreground": "#FF145DA0",
+      "TextWrapping": "Wrap"
+    }
+  ],
+  "LoadedHandler": "MainForm_InitializeWindow"
+}

@@ -1,0 +1,9 @@
+{
+  "Name": "文件变化实时监视教学案例",
+  "Version": "1.0.0",
+  "OutputType": "window",
+  "Language": "epl",
+  "EntryFile": "main.e",
+  "FormNames": ["MainForm"],
+  "MainFormName": "MainForm"
+}

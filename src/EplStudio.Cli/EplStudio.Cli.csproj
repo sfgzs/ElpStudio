@@ -1,0 +1,32 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!-- 命令行工具：tokens/parse/build/run。编译宿主由“生成后复制”目标放进 $(OutDir)compilerhost\ -->
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <RootNamespace>EplStudio.Cli</RootNamespace>
+    <LangVersion>12</LangVersion>
+    <AssemblyName>EplStudio.Cli</AssemblyName>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\EplStudio.Language\EplStudio.Language.csproj" />
+    <ProjectReference Include="..\EplStudio.Runtime\EplStudio.Runtime.csproj" />
+  </ItemGroup>
+
+  <!-- 构建本工具时顺带构建 net11 编译器宿主并复制全部输出到 compilerhost\ 子目录 -->
+  <Target Name="CopyCompilerHost" AfterTargets="Build">
+    <MSBuild Projects="..\EplStudio.CompilerHost\EplStudio.CompilerHost.csproj"
+             Targets="Build"
+             Properties="Configuration=$(Configuration)" />
+    <ItemGroup>
+      <_CompilerHostOutput Include="..\EplStudio.CompilerHost\bin\$(Configuration)\net11.0\**\*" />
+    </ItemGroup>
+    <Copy SourceFiles="@(_CompilerHostOutput)"
+          DestinationFolder="$(OutDir)compilerhost\%(RecursiveDir)"
+          SkipUnchangedFiles="true" />
+  </Target>
+
+</Project>

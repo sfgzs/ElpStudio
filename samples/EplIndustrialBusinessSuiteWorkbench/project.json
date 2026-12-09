@@ -1,0 +1,16 @@
+{
+  "Name": "EplIndustrialBusinessSuiteWorkbench",
+  "Version": "1.1.0",
+  "OutputType": "window",
+  "Language": "epl",
+  "EntryFile": "main.e",
+  "FormNames": [
+    "MainForm",
+    "OeeLab",
+    "QualityLab",
+    "EnergyLab",
+    "TrendLab",
+    "TraceLab"
+  ],
+  "MainFormName": "MainForm"
+}

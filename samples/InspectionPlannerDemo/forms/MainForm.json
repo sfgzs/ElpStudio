@@ -1,0 +1,61 @@
+{
+  "Name": "MainForm",
+  "Title": "车间巡检计划排程",
+  "Width": 1180,
+  "Height": 890,
+  "MinWidth": 1100,
+  "MinHeight": 850,
+  "LoadedHandler": "刷新选择摘要",
+  "Controls": [
+    { "Type": "Border", "Name": "巡检看板卡1", "X": 24, "Y": 92, "Width": 268, "Height": 92, "Background": "#FFFFFFFF", "Foreground": "#FFE4E7EC", "BorderThickness": 1 },
+    { "Type": "Border", "Name": "巡检看板卡2", "X": 306, "Y": 92, "Width": 268, "Height": 92, "Background": "#FFFFFFFF", "Foreground": "#FFE4E7EC", "BorderThickness": 1 },
+    { "Type": "Border", "Name": "巡检看板卡3", "X": 588, "Y": 92, "Width": 268, "Height": 92, "Background": "#FFFFFFFF", "Foreground": "#FFE4E7EC", "BorderThickness": 1 },
+    { "Type": "Border", "Name": "巡检看板卡4", "X": 870, "Y": 92, "Width": 268, "Height": 92, "Background": "#FFFFFFFF", "Foreground": "#FFE4E7EC", "BorderThickness": 1 },
+
+    { "Type": "Label", "Name": "标题", "Text": "车间巡检计划排程", "X": 28, "Y": 14, "Width": 620, "Height": 44, "FontSize": 26, "FontWeight": "Bold", "Foreground": "#FF172B45" },
+    { "Type": "TextBlock", "Name": "说明", "Text": "用树视图选择设备区域、用列表视图选择任务，再结合日期选择器和日历登记计划。案例仅演示本地界面交互，不连接现场设备。", "X": 32, "Y": 58, "Width": 880, "Height": 26, "FontSize": 13, "Foreground": "#FF596579" },
+    { "Type": "Ellipse", "Name": "巡检看板状态灯", "X": 1104, "Y": 18, "Width": 24, "Height": 24, "Background": "#FFB54708", "Foreground": "#FF98A2B3", "StrokeThickness": 1, "ToolTip": "看板状态灯：按计划登记进度由 EPL 代码写入 Fill" },
+    { "Type": "TextBlock", "Name": "巡检看板状态灯文本", "Text": "等待登记", "X": 930, "Y": 48, "Width": 198, "Height": 24, "FontSize": 13, "Foreground": "#FF596579", "TextAlignment": "Right" },
+
+    { "Type": "Label", "Name": "巡检看板标题1", "Text": "已登记计划", "X": 44, "Y": 104, "Width": 228, "Height": 22, "FontSize": 13, "Foreground": "#FF596579" },
+    { "Type": "TextBlock", "Name": "巡检看板已登记值", "Text": "0", "X": 44, "Y": 126, "Width": 228, "Height": 48, "FontSize": 30, "FontWeight": "Bold", "Foreground": "#FF145DA0" },
+    { "Type": "Label", "Name": "巡检看板标题2", "Text": "目标完成比例", "X": 326, "Y": 104, "Width": 228, "Height": 22, "FontSize": 13, "Foreground": "#FF596579" },
+    { "Type": "TextBlock", "Name": "巡检看板完成比例值", "Text": "0 %", "X": 326, "Y": 126, "Width": 228, "Height": 48, "FontSize": 30, "FontWeight": "Bold", "Foreground": "#FF6941C6" },
+    { "Type": "Label", "Name": "巡检看板标题3", "Text": "当前设备区域", "X": 608, "Y": 104, "Width": 228, "Height": 22, "FontSize": 13, "Foreground": "#FF596579" },
+    { "Type": "TextBlock", "Name": "巡检看板区域值", "Text": "—", "X": 608, "Y": 126, "Width": 228, "Height": 48, "FontSize": 20, "FontWeight": "Bold", "Foreground": "#FF1B7F3A", "TextWrapping": "Wrap" },
+    { "Type": "Label", "Name": "巡检看板标题4", "Text": "计划日期", "X": 890, "Y": 104, "Width": 228, "Height": 22, "FontSize": 13, "Foreground": "#FF596579" },
+    { "Type": "TextBlock", "Name": "巡检看板日期值", "Text": "—", "X": 890, "Y": 126, "Width": 228, "Height": 48, "FontSize": 20, "FontWeight": "Bold", "Foreground": "#FF145DA0" },
+
+    { "Type": "Label", "Name": "区域标题", "Text": "设备区域（TreeView）", "X": 24, "Y": 200, "Width": 260, "Height": 24, "FontSize": 13, "Foreground": "#FF596579" },
+    { "Type": "TreeView", "Name": "设备区域", "TreeViewNodes": [
+      { "Text": "一号车间", "Children": [
+        { "Text": "装配线 A", "Children": [{ "Text": "伺服电机" }, { "Text": "安全光幕" }] },
+        { "Text": "装配线 B", "Children": [{ "Text": "输送带" }, { "Text": "拧紧工位" }] }
+      ] },
+      { "Text": "二号车间", "Children": [{ "Text": "包装线", "Children": [{ "Text": "封箱机" }, { "Text": "称重传感器" }] }] }
+    ], "SelectionChangedHandler": "刷新选择摘要", "X": 24, "Y": 228, "Width": 260, "Height": 340 },
+    { "Type": "Label", "Name": "工单标题", "Text": "巡检任务（ListView）", "X": 300, "Y": 200, "Width": 300, "Height": 24, "FontSize": 13, "Foreground": "#FF596579" },
+    { "Type": "ListView", "Name": "巡检任务", "Items": "检查急停与防护罩;读取电机运行温度;检查传感器指示灯;确认润滑与异响", "SelectedIndex": 0, "SelectionChangedHandler": "刷新选择摘要", "X": 300, "Y": 228, "Width": 320, "Height": 180 },
+    { "Type": "Label", "Name": "日期标题", "Text": "计划日期（DatePicker）", "X": 300, "Y": 418, "Width": 300, "Height": 24, "FontSize": 13, "Foreground": "#FF596579" },
+    { "Type": "DatePicker", "Name": "计划日期", "Text": "2026-12-03", "SelectionChangedHandler": "刷新选择摘要", "X": 300, "Y": 444, "Width": 250, "Height": 34 },
+    { "Type": "Label", "Name": "备注标题", "Text": "巡检备注", "X": 300, "Y": 488, "Width": 90, "Height": 26, "FontSize": 13, "Foreground": "#FF596579" },
+    { "Type": "TextBox", "Name": "巡检备注", "Text": "按设备规程完成检查", "X": 392, "Y": 484, "Width": 228, "Height": 34 },
+    { "Type": "Button", "Name": "登记按钮", "Text": "登记巡检计划", "ClickHandler": "登记巡检计划", "X": 300, "Y": 530, "Width": 150, "Height": 38, "Background": "#FF1769AA", "Foreground": "#FFFFFFFF" },
+    { "Type": "Button", "Name": "清空按钮", "Text": "清空计划清单", "ClickHandler": "清空计划清单", "X": 466, "Y": 530, "Width": 150, "Height": 38 },
+    { "Type": "Label", "Name": "月历标题", "Text": "月历（Calendar）", "X": 644, "Y": 200, "Width": 310, "Height": 24, "FontSize": 13, "Foreground": "#FF596579" },
+    { "Type": "Calendar", "Name": "月历", "Text": "2026-12-03", "CalendarDisplayMode": "Month", "CalendarSelectionMode": "SingleDate", "CalendarFirstDayOfWeek": "Monday", "SelectionChangedHandler": "月历选择改变", "X": 644, "Y": 228, "Width": 340, "Height": 280 },
+    { "Type": "TextBlock", "Name": "日历说明", "Text": "月历日期可独立选择并显示在摘要中；计划登记采用 DatePicker 的日期。", "X": 644, "Y": 514, "Width": 340, "Height": 48, "FontSize": 12, "Foreground": "#FF596579", "TextWrapping": "Wrap" },
+    { "Type": "TextBlock", "Name": "选择摘要", "Text": "选择区域、任务和日期后登记计划。", "X": 300, "Y": 574, "Width": 684, "Height": 28, "FontSize": 12, "Background": "#FFEAF3FB", "Padding": 6, "TextWrapping": "Wrap" },
+
+    { "Type": "Label", "Name": "计划标题", "Text": "已登记计划（可编辑）", "X": 24, "Y": 610, "Width": 300, "Height": 24, "FontSize": 13, "Foreground": "#FF596579" },
+    { "Type": "MultilineTextBox", "Name": "计划清单", "Text": "", "X": 24, "Y": 636, "Width": 1132, "Height": 80, "FontSize": 12, "TextWrapping": "Wrap" },
+
+    { "Type": "TextBlock", "Name": "巡检看板进度标题", "Text": "目标完成比例（ProgressBar）", "X": 24, "Y": 724, "Width": 556, "Height": 20, "FontSize": 12, "Foreground": "#FF596579" },
+    { "Type": "ProgressBar", "Name": "巡检看板完成进度", "Minimum": 0, "Maximum": 100, "Value": 0, "X": 24, "Y": 746, "Width": 556, "Height": 16, "ToolTip": "已登记计划 / 目标 10 条" },
+    { "Type": "TextBlock", "Name": "巡检看板列表标题", "Text": "计划摘要（ListView 数据源）", "X": 600, "Y": 724, "Width": 556, "Height": 20, "FontSize": 12, "Foreground": "#FF596579" },
+    { "Type": "ListView", "Name": "巡检看板计划列表", "X": 600, "Y": 746, "Width": 556, "Height": 42, "ToolTip": "由 EPL 在登记/清空后构建并写入 数据源" },
+    { "Type": "TextBlock", "Name": "巡检看板提示条", "Text": "请先选择设备区域、巡检任务和有效日期。", "IsVisible": false, "X": 24, "Y": 794, "Width": 1132, "Height": 20, "FontSize": 12, "Foreground": "#FFB42318", "Background": "#FFFDF3F2", "Padding": 4, "TextWrapping": "Wrap" },
+    { "Type": "MultilineTextBox", "Name": "巡检看板日志", "Text": "看板日志：等待登记。", "IsReadOnly": true, "X": 24, "Y": 818, "Width": 1132, "Height": 38, "FontSize": 12, "TextWrapping": "Wrap", "Background": "#FF0F1C2E", "Foreground": "#FFD6E2F0" },
+    { "Type": "TextBlock", "Name": "状态栏", "Text": "离线排程 · 仅界面交互 · 不创建外部数据文件", "X": 24, "Y": 860, "Width": 1132, "Height": 20, "FontSize": 12, "Foreground": "#FF596579" }
+  ]
+}

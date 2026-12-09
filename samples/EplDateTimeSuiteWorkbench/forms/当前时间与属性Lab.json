@@ -1,0 +1,131 @@
+{
+  "Name": "当前时间与属性Lab",
+  "Title": "当前时间三态与属性分解",
+  "Width": 1000,
+  "Height": 720,
+  "Background": "#FFF7F9FC",
+  "Controls": [
+    {
+      "Type": "Label",
+      "Name": "现标题",
+      "X": 28,
+      "Y": 16,
+      "Width": 940,
+      "Height": 42,
+      "Text": "当前时间三态与属性分解",
+      "FontSize": 25,
+      "FontWeight": "Bold",
+      "Foreground": "#FF172B45"
+    },
+    {
+      "Type": "TextBlock",
+      "Name": "现说明",
+      "X": 32,
+      "Y": 64,
+      "Width": 930,
+      "Height": 40,
+      "Text": "日期时间.当前 / UTC / 今天；年、月、日、时、分、秒、星期，以及最小值/最大值。",
+      "FontSize": 13,
+      "Foreground": "#FF596579",
+      "TextWrapping": "Wrap"
+    },
+    {
+      "Type": "Label",
+      "Name": "现签0",
+      "X": 32,
+      "Y": 118,
+      "Width": 150,
+      "Height": 30,
+      "Text": "基准时间（固定值用于演示）"
+    },
+    {
+      "Type": "TextBox",
+      "Name": "现入0",
+      "X": 188,
+      "Y": 114,
+      "Width": 330,
+      "Height": 34,
+      "Text": "2026-12-06 13:14:52",
+      "InputMaxLength": 200
+    },
+    {
+      "Type": "Label",
+      "Name": "现结果签",
+      "X": 32,
+      "Y": 170,
+      "Width": 150,
+      "Height": 30,
+      "Text": "运行结果"
+    },
+    {
+      "Type": "MultilineTextBox",
+      "Name": "现输出",
+      "X": 32,
+      "Y": 202,
+      "Width": 928,
+      "Height": 190,
+      "Text": "",
+      "IsReadOnly": true
+    },
+    {
+      "Type": "Button",
+      "Name": "现键0",
+      "X": 32,
+      "Y": 406,
+      "Width": 168,
+      "Height": 40,
+      "Text": "当前时间三态",
+      "ClickHandler": "现三态",
+      "Background": "#FF145DA0",
+      "Foreground": "#FFFFFFFF"
+    },
+    {
+      "Type": "Button",
+      "Name": "现键1",
+      "X": 210,
+      "Y": 406,
+      "Width": 168,
+      "Height": 40,
+      "Text": "属性分解",
+      "ClickHandler": "现属性",
+      "Background": "#FF145DA0",
+      "Foreground": "#FFFFFFFF"
+    },
+    {
+      "Type": "Button",
+      "Name": "现键2",
+      "X": 388,
+      "Y": 406,
+      "Width": 168,
+      "Height": 40,
+      "Text": "边界与别名",
+      "ClickHandler": "现边界",
+      "Background": "#FF145DA0",
+      "Foreground": "#FFFFFFFF"
+    },
+    {
+      "Type": "TextBlock",
+      "Name": "现状态",
+      "X": 32,
+      "Y": 660,
+      "Width": 930,
+      "Height": 30,
+      "Text": "就绪",
+      "FontSize": 13,
+      "Foreground": "#FF145DA0",
+      "TextWrapping": "Wrap"
+    },
+    {
+      "Type": "Button",
+      "Name": "现键返",
+      "X": 32,
+      "Y": 620,
+      "Width": 168,
+      "Height": 40,
+      "Text": "返回总览",
+      "ClickHandler": "现返回总览",
+      "Background": "#FF475467",
+      "Foreground": "#FFFFFFFF"
+    }
+  ]
+}

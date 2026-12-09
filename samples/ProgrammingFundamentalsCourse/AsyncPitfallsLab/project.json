@@ -1,0 +1,8 @@
+{
+  "Name": "C# 异步进阶：ConfigureAwait、流式异步与超时",
+  "Version": "1.0.0",
+  "OutputType": "console",
+  "Language": "csharp",
+  "TargetFramework": "net8.0",
+  "EntryFile": "Program.cs"
+}

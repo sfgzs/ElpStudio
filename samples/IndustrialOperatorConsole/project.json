@@ -1,0 +1,9 @@
+{
+  "Name": "工业操作与报警确认台教学案例",
+  "Version": "1.0.1",
+  "OutputType": "window",
+  "Language": "epl",
+  "EntryFile": "main.e",
+  "FormNames": ["MainForm"],
+  "MainFormName": "MainForm"
+}

@@ -1,0 +1,29 @@
+{
+  "Name": "MainForm",
+  "Title": "远程数据库连接与只读查询实训",
+  "Width": 920,
+  "Height": 620,
+  "MinWidth": 820,
+  "MinHeight": 560,
+  "Background": "#FFF3F6FA",
+  "LoadedHandler": "初始化",
+  "Controls": [
+    { "Type": "Label", "Name": "标题", "Text": "远程数据库连接实训", "X": 28, "Y": 20, "Width": 700, "Height": 42, "FontSize": 27, "FontWeight": "Bold", "Foreground": "#FF172B45" },
+    { "Type": "TextBlock", "Name": "说明", "Text": "只在点击测试按钮时连接；默认仅演示连接验证与 SELECT 1 只读标量查询。", "X": 32, "Y": 68, "Width": 840, "Height": 34, "FontSize": 14, "Foreground": "#FF596579", "TextWrapping": "Wrap" },
+    { "Type": "GroupBox", "Name": "MySQL组", "Text": "MySQL · TLS 与 DPAPI 凭据", "X": 28, "Y": 120, "Width": 270, "Height": 150, "Background": "#FFFFFFFF" },
+    { "Type": "Button", "Name": "MySQL测试按钮", "Text": "测试 MySQL 连接", "ClickHandler": "测试MySQL连接", "X": 48, "Y": 162, "Width": 220, "Height": 40, "Background": "#FF175CD3", "Foreground": "#FFFFFFFF", "ToolTip": "点击后才尝试连接已配置的 MySQL 服务" },
+    { "Type": "Button", "Name": "MySQL只读按钮", "Text": "运行只读 SELECT 1", "ClickHandler": "查询MySQL只读示例", "X": 48, "Y": 212, "Width": 220, "Height": 36, "ToolTip": "执行固定的只读标量 SQL，不写入数据" },
+    { "Type": "GroupBox", "Name": "SQLServer组", "Text": "SQL Server · TLS", "X": 324, "Y": 120, "Width": 270, "Height": 150, "Background": "#FFFFFFFF" },
+    { "Type": "Button", "Name": "SQLServer测试按钮", "Text": "测试 SQL Server 连接", "ClickHandler": "测试SQLServer连接", "X": 344, "Y": 162, "Width": 220, "Height": 40, "ToolTip": "点击后才尝试连接已配置的 SQL Server 服务" },
+    { "Type": "Button", "Name": "SQLServer只读按钮", "Text": "运行只读 SELECT 1", "ClickHandler": "查询SQLServer只读示例", "X": 344, "Y": 212, "Width": 220, "Height": 36, "ToolTip": "执行固定的只读标量 SQL，不写入数据" },
+    { "Type": "GroupBox", "Name": "Access组", "Text": "Access · 本机数据库文件", "X": 620, "Y": 120, "Width": 270, "Height": 150, "Background": "#FFFFFFFF" },
+    { "Type": "Button", "Name": "Access测试按钮", "Text": "测试 Access 连接", "ClickHandler": "测试Access连接", "X": 640, "Y": 162, "Width": 220, "Height": 40, "ToolTip": "需安装匹配位数的 Microsoft Access Database Engine" },
+    { "Type": "TextBlock", "Name": "连接状态", "Text": "尚未连接。请先在设计器中配置连接资料；本案例不会自动连接。", "X": 32, "Y": 300, "Width": 856, "Height": 170, "FontSize": 14, "Foreground": "#FF344054", "Background": "#FFFFFFFF", "Padding": 16, "TextWrapping": "Wrap" },
+    { "Type": "GroupBox", "Name": "学习要点组", "Text": "本案例边界与连接前检查", "X": 28, "Y": 488, "Width": 864, "Height": 72, "Background": "#FFFFFFFF" },
+    { "Type": "TextBlock", "Name": "安全提示", "Text": "使用专用测试库和最小权限账号；确认网络白名单、TLS 证书、超时与备份。密码应通过属性面板 DPAPI 保护，不要写入 EPL、项目 JSON 或提交到版本库。此案例不执行 INSERT / UPDATE / DELETE。", "X": 44, "Y": 518, "Width": 832, "Height": 34, "FontSize": 12, "Foreground": "#FF8A341A", "TextWrapping": "Wrap" },
+    { "Type": "StatusBar", "Name": "状态栏", "Items": "就绪 · 未连接任何远程数据库", "X": 0, "Y": 586, "Width": 920, "Height": 34 },
+    { "Type": "DatabaseConnection", "Name": "MySQL连接资料", "DatabaseProvider": "MySQL", "DatabaseHost": "127.0.0.1", "DatabasePort": 3306, "DatabaseName": "", "DatabaseUserName": "", "DatabaseSecretFilePath": "", "DatabaseUseTls": true, "DatabaseTimeoutMs": 10000 },
+    { "Type": "DatabaseConnection", "Name": "SQLServer连接资料", "DatabaseProvider": "SQLServer", "DatabaseHost": "127.0.0.1", "DatabasePort": 1433, "DatabaseName": "", "DatabaseUserName": "", "DatabaseSecretFilePath": "", "DatabaseUseTls": true, "DatabaseTimeoutMs": 10000 },
+    { "Type": "DatabaseConnection", "Name": "Access连接资料", "DatabaseProvider": "Access", "DatabaseHost": "", "DatabasePort": 0, "DatabaseName": "", "DatabaseUserName": "", "DatabaseSecretFilePath": "not-used", "DatabaseUseTls": false, "DatabaseTimeoutMs": 10000 }
+  ]
+}

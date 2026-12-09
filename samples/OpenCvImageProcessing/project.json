@@ -1,0 +1,14 @@
+{
+  "Name": "VS-01 铝件表面视觉质检工位（多窗体离线仿真）",
+  "Version": "1.3.0",
+  "OutputType": "window",
+  "Language": "epl",
+  "EntryFile": "main.e",
+  "FormNames": [
+    "MainForm",
+    "InspectionForm",
+    "DatasetForm",
+    "CameraForm"
+  ],
+  "MainFormName": "MainForm"
+}

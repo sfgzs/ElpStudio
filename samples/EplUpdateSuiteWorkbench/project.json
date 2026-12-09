@@ -1,0 +1,16 @@
+{
+  "Name": "EplUpdateSuiteWorkbench",
+  "Version": "1.0.0",
+  "OutputType": "window",
+  "Language": "epl",
+  "EntryFile": "main.e",
+  "FormNames": [
+    "MainForm",
+    "版本比较Lab",
+    "检查更新Lab",
+    "哈希校验Lab",
+    "备份回滚Lab",
+    "发布清单Lab"
+  ],
+  "MainFormName": "MainForm"
+}

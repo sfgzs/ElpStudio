@@ -1,0 +1,114 @@
+{
+  "Name": "MainForm",
+  "Title": "EPL 指针与原生 API 多窗口实训台 · 总览",
+  "Width": 1000,
+  "Height": 720,
+  "Background": "#FFF7F9FC",
+  "Controls": [
+    {
+      "Type": "Label",
+      "Name": "互总标题",
+      "X": 28,
+      "Y": 16,
+      "Width": 940,
+      "Height": 42,
+      "Text": "EPL 指针与原生 API 多窗口实训台",
+      "FontSize": 26,
+      "Foreground": "#FF172B45",
+      "FontWeight": "Bold"
+    },
+    {
+      "Type": "TextBlock",
+      "Name": "互总说明",
+      "X": 32,
+      "Y": 64,
+      "Width": 930,
+      "Height": 40,
+      "Text": "阶段 43：sizeof / typeof / API调用 / 整数* / 固定 的只读演示。全部离线，不加载第三方 DLL，不做任意地址读写。",
+      "FontSize": 13,
+      "Foreground": "#FF596579",
+      "TextWrapping": "Wrap"
+    },
+    {
+      "Type": "Label",
+      "Name": "互总安全",
+      "X": 32,
+      "Y": 112,
+      "Width": 930,
+      "Height": 30,
+      "Text": "安全声明：只读演示 · 只调 kernel32.dll 只读查询 · 不写地址 · 不加载第三方 DLL",
+      "FontSize": 13,
+      "Foreground": "#FFB42318",
+      "FontWeight": "Bold"
+    },
+    {
+      "Type": "Label",
+      "Name": "互总清单签",
+      "X": 32,
+      "Y": 152,
+      "Width": 400,
+      "Height": 30,
+      "Text": "子窗口导航与安全边界",
+      "FontSize": 13
+    },
+    {
+      "Type": "MultilineTextBox",
+      "Name": "互总清单",
+      "X": 32,
+      "Y": 184,
+      "Width": 928,
+      "Height": 220,
+      "Text": "",
+      "IsReadOnly": true
+    },
+    {
+      "Type": "Button",
+      "Name": "互总键0",
+      "X": 32,
+      "Y": 420,
+      "Width": 168,
+      "Height": 40,
+      "Text": "sizeof 与 typeof",
+      "ClickHandler": "互开一",
+      "Background": "#FF145DA0",
+      "Foreground": "#FFFFFFFF"
+    },
+    {
+      "Type": "Button",
+      "Name": "互总键1",
+      "X": 210,
+      "Y": 420,
+      "Width": 168,
+      "Height": 40,
+      "Text": "API调用",
+      "ClickHandler": "互开二",
+      "Background": "#FF145DA0",
+      "Foreground": "#FFFFFFFF"
+    },
+    {
+      "Type": "Button",
+      "Name": "互总键2",
+      "X": 388,
+      "Y": 420,
+      "Width": 168,
+      "Height": 40,
+      "Text": "指针与固定边界",
+      "ClickHandler": "互开三",
+      "Background": "#FF145DA0",
+      "Foreground": "#FFFFFFFF"
+    },
+    {
+      "Type": "TextBlock",
+      "Name": "互总状态",
+      "X": 32,
+      "Y": 660,
+      "Width": 930,
+      "Height": 30,
+      "Text": "就绪",
+      "FontSize": 13,
+      "Foreground": "#FF145DA0",
+      "TextWrapping": "Wrap"
+    }
+  ],
+  "LoadedHandler": "MainForm_InitializeWindow"
+}

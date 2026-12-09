@@ -1,0 +1,103 @@
+{
+  "Name": "MainForm",
+  "Title": "EPL 多语言与本地化实训台 · 总览",
+  "Width": 1000,
+  "Height": 720,
+  "Background": "#FFF7F9FC",
+  "LoadedHandler": "",
+  "Controls": [
+    {
+      "Type": "Label",
+      "Name": "总标题签",
+      "X": 28,
+      "Y": 16,
+      "Width": 940,
+      "Height": 42,
+      "Text": "EPL 多语言与本地化实训台",
+      "FontSize": 25,
+      "FontWeight": "Bold",
+      "Foreground": "#FF172B45"
+    },
+    {
+      "Type": "TextBlock",
+      "Name": "总标题签说明",
+      "X": 32,
+      "Y": 64,
+      "Width": 930,
+      "Height": 44,
+      "Text": "按 EPL 能力边界落地本地化六节：资源回退、占位符、语言切换、区域格式、术语库、发布校验、排查与优化。三个子窗全部离线运行。",
+      "FontSize": 13,
+      "Foreground": "#FF596579",
+      "TextWrapping": "Wrap"
+    },
+    {
+      "Type": "Button",
+      "Name": "总打开一",
+      "X": 32,
+      "Y": 132,
+      "Width": 290,
+      "Height": 48,
+      "Text": "① 资源 Key 与回退链",
+      "ClickHandler": "总打开一",
+      "Background": "#FF145DA0",
+      "Foreground": "#FFFFFFFF"
+    },
+    {
+      "Type": "Button",
+      "Name": "总打开二",
+      "X": 340,
+      "Y": 132,
+      "Width": 290,
+      "Height": 48,
+      "Text": "② 占位符与区域格式",
+      "ClickHandler": "总打开二",
+      "Background": "#FF145DA0",
+      "Foreground": "#FFFFFFFF"
+    },
+    {
+      "Type": "Button",
+      "Name": "总打开三",
+      "X": 648,
+      "Y": 132,
+      "Width": 290,
+      "Height": 48,
+      "Text": "③ 发布校验与优化方案",
+      "ClickHandler": "总打开三",
+      "Background": "#FF145DA0",
+      "Foreground": "#FFFFFFFF"
+    },
+    {
+      "Type": "MultilineTextBox",
+      "Name": "总清单",
+      "X": 32,
+      "Y": 200,
+      "Width": 930,
+      "Height": 410,
+      "Text": "",
+      "IsReadOnly": true,
+      "TextWrapping": "Wrap",
+      "AcceptsReturn": true,
+      "VerticalScrollBarVisibility": "Auto"
+    },
+    {
+      "Type": "TextBlock",
+      "Name": "总状态",
+      "X": 32,
+      "Y": 632,
+      "Width": 930,
+      "Height": 30,
+      "Text": "就绪",
+      "Foreground": "#FF145DA0"
+    },
+    {
+      "Type": "Button",
+      "Name": "总标题签返回",
+      "X": 820,
+      "Y": 668,
+      "Width": 140,
+      "Height": 36,
+      "Text": "返回总览",
+      "ClickHandler": "总标题签返回总览"
+    }
+  ]
+}

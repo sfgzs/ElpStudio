@@ -1,0 +1,30 @@
+{
+  "Name": "MainForm",
+  "Title": "火星温室生态实验室 · 离线模拟",
+  "Width": 1020,
+  "Height": 720,
+  "MinWidth": 920,
+  "MinHeight": 640,
+  "Background": "#FFF4F7FA",
+  "LoadedHandler": "初始化",
+  "Controls": [
+    { "Type": "Label", "Name": "标题", "Text": "火星温室 · 生态系统实验室", "X": 28, "Y": 18, "Width": 700, "Height": 42, "FontSize": 27, "FontWeight": "Bold", "Foreground": "#FF20334A" },
+    { "Type": "TextBlock", "Name": "说明", "Text": "离线教学模拟：观察水资源、植物群落与时间推进之间的关系。不会连接真实传感器。", "X": 32, "Y": 62, "Width": 900, "Height": 34, "Foreground": "#FF596579", "TextWrapping": "Wrap" },
+    { "Type": "GroupBox", "Name": "资源状态组", "Text": "温室资源 · 当前读数", "X": 28, "Y": 112, "Width": 460, "Height": 232, "Background": "#FFFFFFFF" },
+    { "Type": "Label", "Name": "水量标签", "Text": "水资源：72 / 100", "X": 52, "Y": 150, "Width": 390, "Height": 28, "FontSize": 17, "FontWeight": "SemiBold" },
+    { "Type": "ProgressBar", "Name": "水量进度", "Minimum": 0, "Maximum": 100, "Value": 72, "X": 52, "Y": 184, "Width": 400, "Height": 22 },
+    { "Type": "Label", "Name": "植物标签", "Text": "植物群落：8 株", "X": 52, "Y": 222, "Width": 390, "Height": 28, "FontSize": 17, "FontWeight": "SemiBold" },
+    { "Type": "ProgressBar", "Name": "植物进度", "Minimum": 0, "Maximum": 20, "Value": 8, "X": 52, "Y": 256, "Width": 400, "Height": 22 },
+    { "Type": "TextBlock", "Name": "时间读数", "Text": "模拟时间：第 0 小时", "X": 52, "Y": 297, "Width": 400, "Height": 28, "Foreground": "#FF315B7D" },
+    { "Type": "GroupBox", "Name": "实验操作组", "Text": "实验控制", "X": 510, "Y": 112, "Width": 470, "Height": 232, "Background": "#FFFFFFFF" },
+    { "Type": "Button", "Name": "开始按钮", "Text": "开始模拟", "ClickHandler": "开始模拟", "X": 536, "Y": 158, "Width": 130, "Height": 38 },
+    { "Type": "Button", "Name": "暂停按钮", "Text": "暂停", "ClickHandler": "暂停模拟", "X": 676, "Y": 158, "Width": 100, "Height": 38 },
+    { "Type": "Button", "Name": "重置按钮", "Text": "重置实验", "ClickHandler": "重置实验", "X": 786, "Y": 158, "Width": 150, "Height": 38 },
+    { "Type": "Button", "Name": "补水按钮", "Text": "补充水资源 +20", "ClickHandler": "补充水资源", "X": 536, "Y": 212, "Width": 190, "Height": 38 },
+    { "Type": "CheckBox", "Name": "自动灌溉", "Text": "启用自动灌溉（低水位时消耗额外资源）", "IsChecked": false, "X": 536, "Y": 270, "Width": 400, "Height": 30 },
+    { "Type": "TextBlock", "Name": "运行状态", "Text": "等待开始。每个模拟小时消耗水资源，并根据水位调整植物数量。", "X": 536, "Y": 307, "Width": 400, "Height": 30, "Foreground": "#FF596579", "TextWrapping": "Wrap" },
+    { "Type": "GroupBox", "Name": "实验记录组", "Text": "实验记录", "X": 28, "Y": 364, "Width": 952, "Height": 270, "Background": "#FFFFFFFF" },
+    { "Type": "MultilineTextBox", "Name": "实验记录", "Text": "欢迎来到火星温室。\n点击“开始模拟”观察生态变化；补水和自动灌溉会改变系统状态。", "IsReadOnly": true, "TextWrapping": "Wrap", "X": 52, "Y": 402, "Width": 900, "Height": 190 },
+    { "Type": "Timer", "Name": "温室时钟", "IntervalMs": 1200, "TickHandler": "推进一个小时" }
+  ]
+}

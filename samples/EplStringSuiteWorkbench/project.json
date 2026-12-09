@@ -1,0 +1,17 @@
+{
+  "Name": "EplStringSuiteWorkbench",
+  "Version": "1.0.0",
+  "OutputType": "window",
+  "Language": "epl",
+  "EntryFile": "main.e",
+  "FormNames": [
+    "MainForm",
+    "取值与查找Lab",
+    "提取与拆分Lab",
+    "整理与对齐Lab",
+    "插值与格式化Lab",
+    "拼接与比较Lab",
+    "编码与空值Lab"
+  ],
+  "MainFormName": "MainForm"
+}

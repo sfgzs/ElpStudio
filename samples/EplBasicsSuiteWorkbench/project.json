@@ -1,0 +1,18 @@
+{
+  "Name": "EplBasicsSuiteWorkbench",
+  "Version": "1.1.0",
+  "OutputType": "window",
+  "Language": "epl",
+  "EntryFile": "main.e",
+  "FormNames": [
+    "MainForm",
+    "数值与数学Lab",
+    "转换与格式化Lab",
+    "数组工具Lab",
+    "列表操作Lab",
+    "字典与集合Lab",
+    "队列与边界Lab",
+    "格式化进阶Lab"
+  ],
+  "MainFormName": "MainForm"
+}

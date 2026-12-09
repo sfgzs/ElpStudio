@@ -1,0 +1,11 @@
+{
+  "Name": "CsvDataGridDemo",
+  "Version": "1.0.0",
+  "OutputType": "window",
+  "Language": "epl",
+  "EntryFile": "main.e",
+  "FormNames": [
+    "MainForm"
+  ],
+  "MainFormName": "MainForm"
+}

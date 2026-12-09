@@ -1,0 +1,30 @@
+{
+  "Name": "CameraForm",
+  "Title": "VS-01 · 仿真相机采集",
+  "Width": 900,
+  "Height": 620,
+  "ResizeMode": "NoResize",
+  "Resizable": false,
+  "MinWidth": 760,
+  "MinHeight": 520,
+  "LoadedHandler": "相机区初始化",
+  "Controls": [
+    { "Type": "Label", "Name": "相机标题", "Text": "相机采集与帧转送", "X": 28, "Y": 18, "Width": 650, "Height": 38, "FontSize": 23, "FontWeight": "SemiBold" },
+    { "Type": "TextBlock", "Name": "相机说明", "Text": "当前使用离线虚拟相机。运行本流程不会访问物理设备；可调整帧尺寸、采集并将图像发送到单件检测窗口。", "X": 32, "Y": 62, "Width": 820, "Height": 52, "TextWrapping": "Wrap", "Foreground": "#FF596579" },
+    { "Type": "Label", "Name": "帧尺寸标题", "Text": "仿真帧尺寸（64–4096 px）", "X": 52, "Y": 150, "Width": 380, "Height": 28, "FontSize": 16, "FontWeight": "SemiBold" },
+    { "Type": "Label", "Name": "帧宽标签", "Text": "宽", "X": 54, "Y": 196, "Width": 30, "Height": 26 },
+    { "Type": "TextBox", "Name": "帧宽", "Text": "720", "X": 90, "Y": 192, "Width": 130, "Height": 34, "ToolTip": "仿真图像宽度，范围 64 到 4096" },
+    { "Type": "Label", "Name": "帧高标签", "Text": "高", "X": 248, "Y": 196, "Width": 30, "Height": 26 },
+    { "Type": "TextBox", "Name": "帧高", "Text": "480", "X": 284, "Y": 192, "Width": 130, "Height": 34, "ToolTip": "仿真图像高度，范围 64 到 4096" },
+    { "Type": "Button", "Name": "启动相机", "Text": "启动仿真相机", "ClickHandler": "相机启动仿真", "X": 52, "Y": 260, "Width": 360, "Height": 48, "FontSize": 16 },
+    { "Type": "Button", "Name": "采集发送", "Text": "采集一帧并发送到检测窗口…", "ClickHandler": "相机采集发送", "X": 52, "Y": 322, "Width": 360, "Height": 48, "FontSize": 15, "ToolTip": "选择输出图像路径；图像会加载到单件检测工作区" },
+    { "Type": "Button", "Name": "停止相机", "Text": "停止采集", "ClickHandler": "相机停止", "X": 52, "Y": 384, "Width": 360, "Height": 40 },
+    { "Type": "TextBlock", "Name": "当前后端", "Text": "帧源：未启动", "X": 52, "Y": 452, "Width": 360, "Height": 36, "Foreground": "#FF344054", "TextWrapping": "Wrap" },
+    { "Type": "TextBlock", "Name": "兼容说明", "Text": "扩展说明：通用 DirectShow 仅适用于由系统驱动暴露的部分 UVC 摄像头。海康等工业相机 SDK 尚未接入；需要为具体型号安装并注册厂商适配器，不能仅按品牌保证兼容。", "X": 470, "Y": 158, "Width": 360, "Height": 146, "TextWrapping": "Wrap", "Foreground": "#FFB54708", "Background": "#FFFFF7E8" },
+    { "Type": "TextBlock", "Name": "采集步骤", "Text": "操作步骤\n1. 输入帧宽和帧高，启动仿真相机。\n2. 点击“采集一帧并发送”，选择图像保存位置。\n3. 采集帧将载入单件检测窗口，可继续检测或人工标注。\n4. 完成后点击“停止采集”。\n\n请使用新文件名；保存结果图后可从检测窗口复用该图。", "X": 470, "Y": 330, "Width": 360, "Height": 200, "TextWrapping": "Wrap", "Foreground": "#FF344054" },
+    { "Type": "Button", "Name": "去检测", "Text": "打开单件检测 →", "ClickHandler": "相机打开检测", "X": 52, "Y": 520, "Width": 170, "Height": 36 },
+    { "Type": "Button", "Name": "回总览", "Text": "工位总览", "ClickHandler": "相机返回总览", "X": 242, "Y": 520, "Width": 170, "Height": 36 },
+    { "Type": "StatusBar", "Name": "CameraStatus", "Text": "就绪 · 仿真相机未启动", "X": 0, "Y": 556, "Width": 900, "Height": 28, "Items": "就绪 · 仿真相机未启动" },
+    { "Type": "CameraCapture", "Name": "CameraSource" }
+  ]
+}

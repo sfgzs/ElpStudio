@@ -1,0 +1,66 @@
+{
+  "Name": "MainForm",
+  "Title": "关闭确认与取消",
+  "Width": 620,
+  "Height": 400,
+  "Controls": [
+    {
+      "Type": "Label",
+      "Name": "标题",
+      "Text": "安全关闭流程",
+      "X": 28,
+      "Y": 24,
+      "Width": 540,
+      "Height": 40,
+      "FontSize": 24,
+      "FontWeight": "SemiBold",
+      "IsTabStop": false
+    },
+    {
+      "Type": "TextBlock",
+      "Name": "使用说明",
+      "Text": "点击右上角关闭按钮，或点击下方“尝试关闭”。选择“否”会取消本次关闭，窗口继续工作；选择“是”才会退出。",
+      "X": 30,
+      "Y": 84,
+      "Width": 550,
+      "Height": 66,
+      "FontSize": 15,
+      "TextWrapping": "Wrap",
+      "IsTabStop": false
+    },
+    {
+      "Type": "TextBlock",
+      "Name": "关闭策略",
+      "Text": "关闭事件在真正退出前执行。用户拒绝时应取消关闭，并且不要先隐藏窗口或释放资源。",
+      "X": 30,
+      "Y": 264,
+      "Width": 550,
+      "Height": 52,
+      "TextWrapping": "Wrap",
+      "IsTabStop": false
+    },
+    {
+      "Type": "Button",
+      "Name": "尝试关闭按钮",
+      "Text": "尝试关闭窗口",
+      "X": 30,
+      "Y": 176,
+      "Width": 180,
+      "Height": 42,
+      "FontSize": 15,
+      "ClickHandler": "尝试关闭"
+    },
+    {
+      "Type": "TextBlock",
+      "Name": "关闭状态",
+      "Text": "尚未尝试关闭。选择“否”后，这里会显示取消结果。",
+      "X": 230,
+      "Y": 174,
+      "Width": 350,
+      "Height": 54,
+      "FontSize": 14,
+      "TextWrapping": "Wrap",
+      "IsTabStop": false
+    }
+  ]
+}

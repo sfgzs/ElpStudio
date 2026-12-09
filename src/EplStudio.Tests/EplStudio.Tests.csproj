@@ -1,0 +1,104 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <IsPackable>false</IsPackable>
+    <LangVersion>12</LangVersion>
+    <RootNamespace>EplStudio.Tests</RootNamespace>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Dapper" Version="2.1.66" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Sqlite" Version="8.0.34" />
+    <PackageReference Include="Microsoft.NET.Test.Sdk" Version="17.14.1" />
+    <PackageReference Include="xunit" Version="2.9.3" />
+    <PackageReference Include="xunit.runner.visualstudio" Version="3.1.4" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\EplStudio.Language\EplStudio.Language.csproj" />
+    <ProjectReference Include="..\EplStudio.Runtime\EplStudio.Runtime.csproj" />
+    <ProjectReference Include="..\EplStudio.Update\EplStudio.Update.csproj" />
+    <FrameworkReference Include="Microsoft.AspNetCore.App" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Compile Include="..\..\samples\ProgrammingFundamentalsCourse\AspNetStarter\CourseApi.cs" Link="CourseApi.cs" />
+    <Compile Include="..\..\samples\ProgrammingFundamentalsCourse\AdvancedTopics\AdvancedTopicRules.cs" Link="AdvancedTopicRules.cs" />
+    <Compile Include="..\..\samples\ProgrammingFundamentalsCourse\NetworkDebugWorkbench\NetworkProtocolRules.cs" Link="NetworkProtocolRules.cs" />
+    <Compile Include="..\..\samples\ProgrammingFundamentalsCourse\UnitTestingBasics\PricingRules.cs" Link="PricingRules.cs" />
+    <Compile Include="..\..\samples\ProgrammingFundamentalsCourse\ConcurrencyWorkshop\ConcurrencyRules.cs" Link="ConcurrencyRules.cs" />
+    <Compile Include="..\..\samples\ProgrammingFundamentalsCourse\EfCoreMigrationsLab\MigrationModels.cs" Link="MigrationModels.cs" />
+    <Compile Include="..\..\samples\ProgrammingFundamentalsCourse\EfCoreMigrationsLab\MigrationDbContext.cs" Link="MigrationDbContext.cs" />
+    <Compile Include="..\..\samples\ProgrammingFundamentalsCourse\EfCoreMigrationsLab\MigrationRunner.cs" Link="MigrationRunner.cs" />
+    <Compile Include="..\..\samples\ProgrammingFundamentalsCourse\ModbusTcpLoopback\ModbusProtocolRules.cs" Link="ModbusProtocolRules.cs" />
+    <Compile Include="..\..\samples\ProgrammingFundamentalsCourse\ModbusTcpLoopback\ModbusStreamIO.cs" Link="ModbusStreamIO.cs" />
+    <Compile Include="..\..\samples\ProgrammingFundamentalsCourse\ModbusTcpLoopback\ModbusLoopbackServer.cs" Link="ModbusLoopbackServer.cs" />
+    <Compile Include="..\..\samples\ProgrammingFundamentalsCourse\ModbusTcpLoopback\ModbusLoopbackClient.cs" Link="ModbusLoopbackClient.cs" />
+    <Compile Include="..\..\samples\ProgrammingFundamentalsCourse\SqliteDataAccess\SqliteWorkOrderStore.cs" Link="SqliteWorkOrderStore.cs" />
+    <Compile Include="..\..\samples\ProgrammingFundamentalsCourse\OrmComparison\WorkOrder.cs" Link="OrmComparison\WorkOrder.cs" />
+    <Compile Include="..\..\samples\ProgrammingFundamentalsCourse\OrmComparison\WorkOrderRules.cs" Link="OrmComparison\WorkOrderRules.cs" />
+    <Compile Include="..\..\samples\ProgrammingFundamentalsCourse\OrmComparison\EfCoreWorkOrderStore.cs" Link="OrmComparison\EfCoreWorkOrderStore.cs" />
+    <Compile Include="..\..\samples\ProgrammingFundamentalsCourse\OrmComparison\DapperWorkOrderStore.cs" Link="OrmComparison\DapperWorkOrderStore.cs" />
+    <Compile Include="..\..\samples\ProgrammingFundamentalsCourse\IndustrialWebWorkbench\IndustrialModels.cs" Link="IndustrialWebWorkbench\IndustrialModels.cs" />
+    <Compile Include="..\..\samples\ProgrammingFundamentalsCourse\IndustrialWebWorkbench\IndustrialDbContext.cs" Link="IndustrialWebWorkbench\IndustrialDbContext.cs" />
+    <Compile Include="..\..\samples\ProgrammingFundamentalsCourse\IndustrialWebWorkbench\IndustrialDataStore.cs" Link="IndustrialWebWorkbench\IndustrialDataStore.cs" />
+    <Compile Include="..\..\samples\ProgrammingFundamentalsCourse\IndustrialWebWorkbench\IndustrialSimulator.cs" Link="IndustrialWebWorkbench\IndustrialSimulator.cs" />
+    <Compile Include="..\..\samples\ProgrammingFundamentalsCourse\IndustrialWebWorkbench\IndustrialWebApi.cs" Link="IndustrialWebWorkbench\IndustrialWebApi.cs" />
+    <Compile Include="..\..\samples\ProgrammingFundamentalsCourse\IndustrialDesktop\EquipmentViewModel.cs" Link="EquipmentViewModel.cs" />
+    <Compile Include="..\..\samples\ProgrammingFundamentalsCourse\CapstoneWorkshop\WorkshopSettings.cs" Link="WorkshopSettings.cs" />
+    <Compile Include="..\..\samples\ProgrammingFundamentalsCourse\CapstoneWorkshop\WorkshopRunner.cs" Link="WorkshopRunner.cs" />
+    <Compile Include="..\..\samples\ProgrammingFundamentalsCourse\CSharpBasics\CSharpBasicsRules.cs" Link="CSharpBasicsRules.cs" />
+    <Compile Include="..\..\samples\ProgrammingFundamentalsCourse\CSharpBasics\CourseSettings.cs" Link="CourseSettings.cs" />
+    <Compile Include="..\..\samples\ProgrammingFundamentalsCourse\CSharpBasics\WorkOrderDomain.cs" Link="WorkOrderDomain.cs" />
+    <Compile Include="..\..\samples\ProgrammingFundamentalsCourse\DesignerDataGridWorkbench\WorkOrderGridRules.cs" Link="NewCurriculum\DesignerDataGridWorkbench\WorkOrderGridRules.cs" />
+    <Compile Include="..\..\samples\ProgrammingFundamentalsCourse\DesignerMultiWindowWorkbench\NavigationRules.cs" Link="NewCurriculum\DesignerMultiWindowWorkbench\NavigationRules.cs" />
+    <Compile Include="..\..\samples\ProgrammingFundamentalsCourse\DesignerMvvmWorkbench\MvvmRules.cs" Link="NewCurriculum\DesignerMvvmWorkbench\MvvmRules.cs" />
+    <Compile Include="..\..\samples\ProgrammingFundamentalsCourse\DesignerTrendWorkbench\TrendRules.cs" Link="NewCurriculum\DesignerTrendWorkbench\TrendRules.cs" />
+    <Compile Include="..\..\samples\ProgrammingFundamentalsCourse\DesignerLocalizationWorkbench\LocalizationRules.cs" Link="NewCurriculum\DesignerLocalizationWorkbench\LocalizationRules.cs" />
+    <Compile Include="..\..\samples\ProgrammingFundamentalsCourse\DelegatesAndEventsLab\DelegateRules.cs" Link="NewCurriculum\DelegatesAndEventsLab\DelegateRules.cs" />
+    <Compile Include="..\..\samples\ProgrammingFundamentalsCourse\ModernCSharpSyntaxLab\ModernSyntaxRules.cs" Link="NewCurriculum\ModernCSharpSyntaxLab\ModernSyntaxRules.cs" />
+    <Compile Include="..\..\samples\ProgrammingFundamentalsCourse\AsyncPitfallsLab\AsyncRules.cs" Link="NewCurriculum\AsyncPitfallsLab\AsyncRules.cs" />
+    <Compile Include="..\..\samples\ProgrammingFundamentalsCourse\MemoryAndDisposalLab\MemoryRules.cs" Link="NewCurriculum\MemoryAndDisposalLab\MemoryRules.cs" />
+    <Compile Include="..\..\samples\ProgrammingFundamentalsCourse\ReflectionAndAttributesLab\ReflectionRules.cs" Link="NewCurriculum\ReflectionAndAttributesLab\ReflectionRules.cs" />
+    <Compile Include="..\..\samples\ProgrammingFundamentalsCourse\DesignPatternsLab\PatternRules.cs" Link="NewCurriculum\DesignPatternsLab\PatternRules.cs" />
+    <Compile Include="..\..\samples\ProgrammingFundamentalsCourse\TestingAdvancedLab\TestingRules.cs" Link="NewCurriculum\TestingAdvancedLab\TestingRules.cs" />
+    <Compile Include="..\..\samples\ProgrammingFundamentalsCourse\DiagnosticsAndPerformanceLab\DiagnosticsRules.cs" Link="NewCurriculum\DiagnosticsAndPerformanceLab\DiagnosticsRules.cs" />
+    <Compile Include="..\..\samples\ProgrammingFundamentalsCourse\SecurityByDesignLab\SecurityRules.cs" Link="NewCurriculum\SecurityByDesignLab\SecurityRules.cs" />
+    <Compile Include="..\..\samples\ProgrammingFundamentalsCourse\PackagingAndCiLab\ReleaseChecklistRules.cs" Link="NewCurriculum\PackagingAndCiLab\ReleaseChecklistRules.cs" />
+    <Compile Include="..\..\samples\ProgrammingFundamentalsCourse\EplToCSharpTranslationLab\TranslationMap.cs" Link="NewCurriculum\EplToCSharpTranslationLab\TranslationMap.cs" />
+    <Compile Include="..\..\samples\ProgrammingFundamentalsCourse\SignalRRealtimeWorkbench\RealtimeRules.cs" Link="NewCurriculum\SignalRRealtimeWorkbench\RealtimeRules.cs" />
+    <Compile Include="..\..\samples\ProgrammingFundamentalsCourse\CsvXmlSerializationLab\SerializationRules.cs" Link="NewCurriculum\CsvXmlSerializationLab\SerializationRules.cs" />
+    <Compile Include="..\..\samples\ProgrammingFundamentalsCourse\GlobalizationLab\GlobalizationRules.cs" Link="NewCurriculum\GlobalizationLab\GlobalizationRules.cs" />
+    <Compile Include="..\..\samples\ProgrammingFundamentalsCourse\LocalizationCourse\LocalizationRules.cs" Link="NewCurriculum\LocalizationCourse\LocalizationRules.cs" />
+    <Compile Include="..\..\samples\ProgrammingFundamentalsCourse\UpdateAndVersioningLab\UpdateRules.cs" Link="NewCurriculum\UpdateAndVersioningLab\UpdateRules.cs" />
+    <Compile Include="..\..\samples\ProgrammingFundamentalsCourse\MachineVisionLab\VisionRules.cs" Link="NewCurriculum\MachineVisionLab\VisionRules.cs" />
+    <Compile Include="..\..\samples\ProgrammingFundamentalsCourse\DesktopInteractionLab\DesktopInteractionRules.cs" Link="NewCurriculum\DesktopInteractionLab\DesktopInteractionRules.cs" />
+    <Compile Include="..\..\samples\ProgrammingFundamentalsCourse\ArchitectureLayersLab\LayerRules.cs" Link="NewCurriculum\ArchitectureLayersLab\LayerRules.cs" />
+    <Compile Include="..\EplStudio.App\DesignerFormSnapshot.cs" Link="DesignerFormSnapshot.cs" />
+    <Compile Include="..\EplStudio.App\DesignerScrollBarPreviewRules.cs" Link="DesignerScrollBarPreviewRules.cs" />
+    <Compile Include="..\EplStudio.App\DesignerUndoHistory.cs" Link="DesignerUndoHistory.cs" />
+    <Compile Include="..\EplStudio.App\EplProject.cs" Link="EplProject.cs" />
+    <Compile Include="..\EplStudio.App\ProjectManifestStore.cs" Link="ProjectManifestStore.cs" />
+    <Compile Include="..\EplStudio.App\LearningSampleStore.cs" Link="LearningSampleStore.cs" />
+    <Compile Include="..\EplStudio.App\RuntimeLogCatalog.cs" Link="RuntimeLogCatalog.cs" />
+    <Compile Include="..\EplStudio.App\Localization\ILanguageService.cs" Link="Localization\ILanguageService.cs" />
+    <Compile Include="..\EplStudio.App\Localization\LanguageService.cs" Link="Localization\LanguageService.cs" />
+    <Compile Include="..\EplStudio.App\Publishing\ReleasePipeline.cs" Link="Publishing\ReleasePipeline.cs" />
+    <None Include="..\EplStudio.App\Resources\Strings*.resx" Link="LocalizationResources\%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" />
+    <Compile Include="..\EplStudio.App\ToolboxPluginCatalog.cs" Link="ToolboxPluginCatalog.cs" />
+    <Compile Include="..\EplStudio.App\Preview\ImagePreviewBudget.cs" Link="Preview\ImagePreviewBudget.cs" />
+    <Compile Include="..\EplStudio.CompilerHost\RuntimeDependencyAssetCopier.cs" Link="RuntimeDependencyAssetCopier.cs" />
+    <Compile Include="..\EplStudio.CompilerHost\NuGetRuntimeAssetCopier.cs" Link="NuGetRuntimeAssetCopier.cs" />
+    <None Include="..\..\samples\**\*"
+          Exclude="..\..\samples\**\bin\**;..\..\samples\**\obj\**;..\..\samples\**\__pycache__\**"
+          Link="Samples\%(RecursiveDir)%(Filename)%(Extension)"
+          CopyToOutputDirectory="PreserveNewest" />
+    <None Include="..\..\samples\���ڻ�����תʾ��\**\*"
+          Link="Samples\���ڻ�����תʾ��\%(RecursiveDir)%(Filename)%(Extension)"
+          CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+
+</Project>

@@ -1,0 +1,101 @@
+name: Release EplStudio
+
+# 用法：git tag v1.2.3 && git push origin v1.2.3
+# 工作流会构建自包含 win-x64 程序、打包 zip、计算 SHA256，并创建 GitHub Release。
+# 客户端 update.json 指向本仓库后，即可在「帮助 → 检查更新」中看到并安装新版本。
+
+on:
+  push:
+    tags:
+      - 'v*'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: windows-latest
+    timeout-minutes: 60
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Install .NET SDKs
+        uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: |
+            8.0.x
+            11.0.x
+
+      - name: Resolve version from tag
+        id: version
+        shell: pwsh
+        run: |
+          $tag = "${{ github.ref_name }}"
+          $version = $tag -replace '^v', ''
+          if ($version -notmatch '^\d+\.\d+\.\d+$') {
+            throw "Tag 必须是 v主版本.次版本.修订号（如 v1.2.3），当前：$tag"
+          }
+          "version=$version" >> $env:GITHUB_OUTPUT
+          "tag=$tag" >> $env:GITHUB_OUTPUT
+
+      - name: Build and test
+        run: dotnet test EplStudio.slnx --configuration Release
+
+      - name: Publish self-contained IDE
+        run: dotnet publish src/EplStudio.App/EplStudio.App.csproj --configuration Release --runtime win-x64 --self-contained true -p:PublishSingleFile=false -p:SkipCompilerHostCopy=true -p:Version=${{ steps.version.outputs.version }} --output "${{ runner.temp }}\EplStudio-publish"
+
+      - name: Publish self-contained compiler host
+        run: dotnet publish src/EplStudio.CompilerHost/EplStudio.CompilerHost.csproj --configuration Release --runtime win-x64 --self-contained true -p:Version=${{ steps.version.outputs.version }} --output "${{ runner.temp }}\EplStudio-compilerhost"
+
+      - name: Bundle compiler host and verify clean-profile startup
+        shell: pwsh
+        run: '& "$env:GITHUB_WORKSPACE\scripts\prepare-release.ps1" -PublishDirectory "$env:RUNNER_TEMP\EplStudio-publish" -CompilerHostDirectory "$env:RUNNER_TEMP\EplStudio-compilerhost"'
+
+      - name: Create update zip
+        id: create-zip
+        shell: pwsh
+        run: |
+          $version = "${{ steps.version.outputs.version }}"
+          $source = Join-Path $env:RUNNER_TEMP 'EplStudio-publish'
+          $zip = Join-Path $env:RUNNER_TEMP "EplStudio-$version-win-x64.zip"
+          Compress-Archive -Path (Join-Path $source '*') -DestinationPath $zip -CompressionLevel Optimal
+          $hash = (Get-FileHash -LiteralPath $zip -Algorithm SHA256).Hash.ToLowerInvariant()
+          "zip=$zip" >> $env:GITHUB_OUTPUT
+          "sha256=$hash" >> $env:GITHUB_OUTPUT
+          Write-Host "更新包 SHA256: $hash"
+
+      - name: Write release notes
+        shell: pwsh
+        run: |
+          $custom = Join-Path $env:GITHUB_WORKSPACE 'tools\release-notes-next.md'
+          $userNotes = ''
+          if (Test-Path -LiteralPath $custom) {
+            $userNotes = (Get-Content -LiteralPath $custom -Raw -Encoding UTF8).Trim()
+          }
+          $head = @"
+          ## EplStudio ${{ steps.version.outputs.tag }}
+
+          - 发布日期：$(Get-Date -Format 'yyyy-MM-dd')
+          - Windows x64 自包含更新包
+          - SHA256: ${{ steps.create-zip.outputs.sha256 }}
+
+          "@
+          $tail = @"
+
+          下载下方 EplStudio-${{ steps.version.outputs.version }}-win-x64.zip 后，
+          可在软件的「帮助 → 检查更新」中自动安装。
+          "@
+          $notes = $head + $userNotes + $tail
+          Set-Content -LiteralPath "${{ runner.temp }}\release-notes.md" -Value $notes -Encoding UTF8
+
+      - name: Create GitHub Release
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: ${{ steps.version.outputs.tag }}
+          name: EplStudio ${{ steps.version.outputs.tag }}
+          body_path: ${{ runner.temp }}\release-notes.md
+          draft: false
+          prerelease: false
+          files: ${{ steps.create-zip.outputs.zip }}

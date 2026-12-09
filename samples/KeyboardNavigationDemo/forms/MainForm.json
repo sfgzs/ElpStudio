@@ -1,0 +1,87 @@
+{
+  "Name": "MainForm",
+  "Title": "键盘导航与焦点顺序",
+  "Width": 620,
+  "Height": 360,
+  "Controls": [
+    {
+      "Type": "Label",
+      "Name": "标题",
+      "Text": "键盘导航演示",
+      "X": 28,
+      "Y": 22,
+      "Width": 540,
+      "Height": 38,
+      "FontSize": 24,
+      "FontWeight": "SemiBold",
+      "IsTabStop": false
+    },
+    {
+      "Type": "TextBlock",
+      "Name": "操作说明",
+      "Text": "按 Tab 前进、Shift+Tab 后退。焦点顺序由 TabIndex 决定；标题和说明不会被聚焦。",
+      "X": 30,
+      "Y": 68,
+      "Width": 550,
+      "Height": 44,
+      "TextWrapping": "Wrap",
+      "IsTabStop": false
+    },
+    {
+      "Type": "Label",
+      "Name": "姓名标签",
+      "Text": "姓名",
+      "X": 32,
+      "Y": 137,
+      "Width": 100,
+      "Height": 32,
+      "IsTabStop": false
+    },
+    {
+      "Type": "TextBox",
+      "Name": "姓名输入",
+      "Text": "",
+      "TabIndex": 1,
+      "IsTabStop": true,
+      "X": 142,
+      "Y": 136,
+      "Width": 380,
+      "Height": 34
+    },
+    {
+      "Type": "Button",
+      "Name": "提交按钮",
+      "Text": "提交",
+      "ClickHandler": "提交",
+      "TabIndex": 2,
+      "IsTabStop": true,
+      "X": 142,
+      "Y": 190,
+      "Width": 120,
+      "Height": 38
+    },
+    {
+      "Type": "Button",
+      "Name": "清空按钮",
+      "Text": "清空",
+      "ClickHandler": "清空",
+      "TabIndex": 3,
+      "IsTabStop": true,
+      "X": 278,
+      "Y": 190,
+      "Width": 120,
+      "Height": 38
+    },
+    {
+      "Type": "TextBlock",
+      "Name": "状态",
+      "Text": "输入姓名后提交；也可用空格键激活当前按钮。",
+      "X": 32,
+      "Y": 255,
+      "Width": 540,
+      "Height": 32,
+      "TextWrapping": "Wrap",
+      "IsTabStop": false
+    }
+  ]
+}

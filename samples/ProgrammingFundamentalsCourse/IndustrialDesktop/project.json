@@ -1,0 +1,9 @@
+{
+  "Name": "WPF 工业点检模拟台（EplStudio C#）",
+  "Version": "1.0.0",
+  "OutputType": "window",
+  "Language": "csharp",
+  "TargetFramework": "net8.0",
+  "Platform": "x64",
+  "EntryFile": "Program.cs"
+}

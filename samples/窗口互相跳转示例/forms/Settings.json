@@ -1,0 +1,101 @@
+{
+  "Name": "Settings",
+  "Title": "设置窗体",
+  "Width": 560,
+  "Height": 390,
+  "WindowStartupLocation": "CenterOwner",
+  "ShowInTaskbar": false,
+  "ClosedHandler": "设置窗体关闭",
+  "Controls": [
+    {
+      "Type": "Label",
+      "Name": "标题",
+      "Text": "编辑设置",
+      "X": 30,
+      "Y": 24,
+      "Width": 430,
+      "Height": 38,
+      "FontSize": 22,
+      "FontWeight": "SemiBold"
+    },
+    {
+      "Type": "Label",
+      "Name": "昵称标题",
+      "Text": "昵称：",
+      "X": 34,
+      "Y": 88,
+      "Width": 100,
+      "Height": 30
+    },
+    {
+      "Type": "TextBox",
+      "Name": "昵称输入",
+      "Text": "访客",
+      "X": 130,
+      "Y": 84,
+      "Width": 380,
+      "Height": 34
+    },
+    {
+      "Type": "TextBlock",
+      "Name": "编辑状态",
+      "Text": "编辑的是草稿；保存后才会更新主窗体。",
+      "X": 34,
+      "Y": 134,
+      "Width": 480,
+      "Height": 48,
+      "Foreground": "#FF475467",
+      "TextWrapping": "Wrap"
+    },
+    {
+      "Type": "Button",
+      "Name": "保存设置按钮",
+      "Text": "保存并关闭",
+      "ClickHandler": "保存设置",
+      "X": 34,
+      "Y": 220,
+      "Width": 150,
+      "Height": 42
+    },
+    {
+      "Type": "Button",
+      "Name": "暂存设置按钮",
+      "Text": "暂存并返回",
+      "ClickHandler": "暂存并返回",
+      "X": 198,
+      "Y": 220,
+      "Width": 150,
+      "Height": 42
+    },
+    {
+      "Type": "Button",
+      "Name": "取消设置按钮",
+      "Text": "取消并关闭",
+      "ClickHandler": "取消设置",
+      "X": 362,
+      "Y": 220,
+      "Width": 150,
+      "Height": 42
+    },
+    {
+      "Type": "Button",
+      "Name": "预览草稿按钮",
+      "Text": "预览未保存草稿",
+      "ClickHandler": "预览草稿",
+      "X": 34,
+      "Y": 290,
+      "Width": 170,
+      "Height": 38
+    },
+    {
+      "Type": "Button",
+      "Name": "导航说明按钮",
+      "Text": "查看窗口导航说明",
+      "ClickHandler": "从设置打开导航说明",
+      "X": 220,
+      "Y": 290,
+      "Width": 200,
+      "Height": 38
+    }
+  ]
+}

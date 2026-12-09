@@ -1,0 +1,21 @@
+{
+  "Name": "MainForm",
+  "Title": "HTTP 断点续传下载实训",
+  "Width": 940,
+  "Height": 620,
+  "LoadedHandler": "初始化",
+  "Controls": [
+    { "Type": "Label", "Name": "标题", "Text": "HTTP 断点续传下载", "X": 28, "Y": 18, "Width": 760, "Height": 42, "FontSize": 26, "FontWeight": "SemiBold", "Foreground": "#FF17324D" },
+    { "Type": "TextBlock", "Name": "说明", "Text": "下载被网络中断或超时后，重新点击相同操作会尝试从本地 .partial 文件继续。服务器必须支持 Range，并提供强 ETag 或 Last-Modified 验证器，才能安全续传。", "X": 32, "Y": 68, "Width": 870, "Height": 54, "TextWrapping": "Wrap", "Foreground": "#FF526477" },
+    { "Type": "GroupBox", "Name": "配置区", "Text": "01 · 下载参数", "X": 24, "Y": 132, "Width": 880, "Height": 210 },
+    { "Type": "TextBlock", "Name": "网址标签", "Text": "下载 URL", "X": 44, "Y": 174, "Width": 135, "Height": 28 },
+    { "Type": "TextBox", "Name": "下载网址", "Text": "https://example.com/archive.zip", "X": 190, "Y": 172, "Width": 680, "Height": 32 },
+    { "Type": "TextBlock", "Name": "代理标签", "Text": "HTTP 代理（可选）", "X": 44, "Y": 220, "Width": 135, "Height": 28 },
+    { "Type": "TextBox", "Name": "代理地址", "Text": "http://127.0.0.1:8888/", "X": 190, "Y": 218, "Width": 680, "Height": 32 },
+    { "Type": "Button", "Name": "直连续传", "Text": "断点续传（直连）", "ClickHandler": "开始直连续传", "X": 190, "Y": 270, "Width": 190, "Height": 38, "Background": "#FF176B87", "Foreground": "#FFFFFFFF" },
+    { "Type": "Button", "Name": "代理续传", "Text": "断点续传（代理）", "ClickHandler": "开始代理续传", "X": 398, "Y": 270, "Width": 190, "Height": 38 },
+    { "Type": "TextBlock", "Name": "限制说明", "Text": "单文件最多 100 MiB。使用同一 URL 和目标路径重试；URL 改变会废弃旧部分文件。", "X": 610, "Y": 268, "Width": 260, "Height": 48, "TextWrapping": "Wrap", "Foreground": "#FF8A341A" },
+    { "Type": "GroupBox", "Name": "结果区", "Text": "02 · 状态与错误", "X": 24, "Y": 358, "Width": 880, "Height": 210 },
+    { "Type": "MultilineTextBox", "Name": "运行结果", "Text": "下载完成后显示路径；中断后会说明可重试。", "X": 44, "Y": 402, "Width": 840, "Height": 144, "IsReadOnly": true, "TextWrapping": "Wrap" }
+  ]
+}

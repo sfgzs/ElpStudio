@@ -1,0 +1,14 @@
+{
+  "Name": "MainForm",
+  "Title": "主窗口（多窗体案例 2/3）",
+  "Width": 560, "Height": 400, "MinWidth": 520, "MinHeight": 360,
+  "ResizeMode": "CanResize", "Background": "#FFF8F9FB",
+  "Controls": [
+    { "Type": "Label", "Name": "标题", "Text": "多窗体导航：主窗口", "X": 24, "Y": 18, "Width": 480, "Height": 36, "FontSize": 20, "IsTabStop": false },
+    { "Type": "TextBlock", "Name": "欢迎文本", "Text": "欢迎。", "X": 24, "Y": 60, "Width": 500, "Height": 36, "FontSize": 14, "IsTabStop": false },
+    { "Type": "ListBox", "Name": "工单列表", "Text": "", "Items": "P-101 更换轴承|P-102 校准传感器|P-103 清理滤网", "SelectionChangedHandler": "选中工单", "X": 24, "Y": 106, "Width": 500, "Height": 160, "FontSize": 13 },
+    { "Type": "Button", "Name": "详情按钮", "Text": "打开详情", "ClickHandler": "打开详情", "X": 24, "Y": 282, "Width": 130, "Height": 36, "FontSize": 13 },
+    { "Type": "Button", "Name": "注销按钮", "Text": "注销返回", "ClickHandler": "注销", "X": 168, "Y": 282, "Width": 130, "Height": 36, "FontSize": 13 },
+    { "Type": "StatusBar", "Name": "状态栏", "Text": "就绪：选择一条工单。", "X": 0, "Y": 340, "Width": 560, "Height": 28, "FontSize": 12, "IsTabStop": false }
+  ]
+}

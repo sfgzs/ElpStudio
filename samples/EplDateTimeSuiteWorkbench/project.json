@@ -1,0 +1,17 @@
+{
+  "Name": "EplDateTimeSuiteWorkbench",
+  "Version": "1.0.0",
+  "OutputType": "window",
+  "Language": "epl",
+  "EntryFile": "main.e",
+  "FormNames": [
+    "MainForm",
+    "当前时间与属性Lab",
+    "增加时间Lab",
+    "时间差与间隔Lab",
+    "格式化显示Lab",
+    "解析转换Lab",
+    "时区与偏移Lab"
+  ],
+  "MainFormName": "MainForm"
+}

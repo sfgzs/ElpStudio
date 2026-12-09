@@ -1,0 +1,81 @@
+{
+  "Name": "MainForm",
+  "Title": "多窗体导航示例 - 主窗体",
+  "Width": 720,
+  "Height": 430,
+  "Controls": [
+    {
+      "Type": "Label",
+      "Name": "标题",
+      "Text": "多窗体导航示例",
+      "X": 32,
+      "Y": 28,
+      "Width": 520,
+      "Height": 42,
+      "FontSize": 24,
+      "FontWeight": "SemiBold"
+    },
+    {
+      "Type": "TextBlock",
+      "Name": "当前昵称",
+      "Text": "当前昵称：访客",
+      "X": 34,
+      "Y": 98,
+      "Width": 620,
+      "Height": 34,
+      "FontSize": 18,
+      "Foreground": "#FF145DA0"
+    },
+    {
+      "Type": "TextBlock",
+      "Name": "导航状态",
+      "Text": "主窗体保持打开；设置和帮助窗体可重复显示并激活现有实例。",
+      "X": 34,
+      "Y": 145,
+      "Width": 640,
+      "Height": 54,
+      "TextWrapping": "Wrap"
+    },
+    {
+      "Type": "Button",
+      "Name": "打开设置按钮",
+      "Text": "打开 / 继续设置",
+      "ClickHandler": "打开设置",
+      "X": 34,
+      "Y": 226,
+      "Width": 190,
+      "Height": 42
+    },
+    {
+      "Type": "Button",
+      "Name": "打开说明按钮",
+      "Text": "窗口导航说明",
+      "ClickHandler": "打开导航说明",
+      "X": 238,
+      "Y": 226,
+      "Width": 170,
+      "Height": 42
+    },
+    {
+      "Type": "Button",
+      "Name": "重置昵称按钮",
+      "Text": "重置昵称",
+      "ClickHandler": "重置昵称",
+      "X": 422,
+      "Y": 226,
+      "Width": 150,
+      "Height": 42
+    },
+    {
+      "Type": "Label",
+      "Name": "提示",
+      "Text": "提示：关闭主窗体会退出程序；关闭设置窗体会丢弃未保存草稿，隐藏设置窗体则会保留草稿。",
+      "X": 34,
+      "Y": 304,
+      "Width": 640,
+      "Height": 48,
+      "Foreground": "#FF475467",
+      "TextWrapping": "Wrap"
+    }
+  ]
+}

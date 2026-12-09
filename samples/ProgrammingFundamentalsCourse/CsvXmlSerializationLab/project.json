@@ -1,0 +1,8 @@
+{
+  "Name": "C# 序列化：CSV、XML 与 UTF-8 BOM",
+  "Version": "1.0.0",
+  "OutputType": "console",
+  "Language": "csharp",
+  "TargetFramework": "net8.0",
+  "EntryFile": "Program.cs"
+}

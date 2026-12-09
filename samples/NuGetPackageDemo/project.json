@@ -1,0 +1,13 @@
+{
+  "Name": "NuGet 包教学案例",
+  "Version": "1.0.4",
+  "OutputType": "console",
+  "Language": "csharp",
+  "EntryFile": "main.cs",
+  "NuGetPackages": [
+    {
+      "Id": "Newtonsoft.Json",
+      "Version": "13.0.3"
+    }
+  ]
+}

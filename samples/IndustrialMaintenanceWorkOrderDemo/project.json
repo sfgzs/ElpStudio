@@ -1,0 +1,9 @@
+{
+  "Name": "工业设备点检与维修工单实训",
+  "Version": "1.0.1",
+  "OutputType": "window",
+  "Language": "epl",
+  "EntryFile": "main.e",
+  "FormNames": ["MainForm"],
+  "MainFormName": "MainForm"
+}

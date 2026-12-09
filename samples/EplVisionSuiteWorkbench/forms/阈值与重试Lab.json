@@ -1,0 +1,215 @@
+{
+  "Name": "阈值与重试Lab",
+  "Title": "阈值与重试：通过率 / 重试 / 超时预算",
+  "Width": 1000,
+  "Height": 720,
+  "Background": "#FFF7F9FC",
+  "Controls": [
+    {
+      "Type": "Label",
+      "Name": "视阈标题",
+      "X": 28,
+      "Y": 16,
+      "Width": 940,
+      "Height": 42,
+      "Text": "阈值与重试",
+      "FontSize": 26,
+      "Foreground": "#FF172B45",
+      "FontWeight": "Bold"
+    },
+    {
+      "Type": "TextBlock",
+      "Name": "视阈说明",
+      "X": 32,
+      "Y": 64,
+      "Width": 930,
+      "Height": 40,
+      "Text": "输入阈值、重试次数、超时预算与模拟分数序列，逐次判定并统计通过率、实际尝试次数与最终判定；有限重试，不无限重试。",
+      "FontSize": 13,
+      "Foreground": "#FF596579",
+      "TextWrapping": "Wrap"
+    },
+    {
+      "Type": "Label",
+      "Name": "视阈阈值签",
+      "X": 32,
+      "Y": 118,
+      "Width": 150,
+      "Height": 30,
+      "Text": "阈值 0–100",
+      "FontSize": 13
+    },
+    {
+      "Type": "Slider",
+      "Name": "视阈阈值",
+      "X": 188,
+      "Y": 122,
+      "Width": 500,
+      "Height": 34,
+      "Minimum": 0,
+      "Maximum": 100,
+      "Value": 75,
+      "CustomEventName": "ValueChanged",
+      "CustomEventHandler": "视阈阈值变"
+    },
+    {
+      "Type": "TextBlock",
+      "Name": "视阈阈值值",
+      "X": 704,
+      "Y": 118,
+      "Width": 256,
+      "Height": 30,
+      "Text": "阈值：75",
+      "FontSize": 14,
+      "Foreground": "#FF172B45",
+      "TextWrapping": "Wrap"
+    },
+    {
+      "Type": "Label",
+      "Name": "视阈重试签",
+      "X": 32,
+      "Y": 164,
+      "Width": 150,
+      "Height": 30,
+      "Text": "重试次数 0–5",
+      "FontSize": 13
+    },
+    {
+      "Type": "TextBox",
+      "Name": "视阈入重试",
+      "X": 188,
+      "Y": 160,
+      "Width": 330,
+      "Height": 34,
+      "Text": "2"
+    },
+    {
+      "Type": "Label",
+      "Name": "视阈超时签",
+      "X": 32,
+      "Y": 210,
+      "Width": 150,
+      "Height": 30,
+      "Text": "超时预算 100–10000 ms",
+      "FontSize": 13
+    },
+    {
+      "Type": "TextBox",
+      "Name": "视阈入超时",
+      "X": 188,
+      "Y": 206,
+      "Width": 330,
+      "Height": 34,
+      "Text": "1000"
+    },
+    {
+      "Type": "Label",
+      "Name": "视阈序列签",
+      "X": 32,
+      "Y": 256,
+      "Width": 150,
+      "Height": 30,
+      "Text": "模拟分数序列",
+      "FontSize": 13
+    },
+    {
+      "Type": "TextBox",
+      "Name": "视阈入序列",
+      "X": 188,
+      "Y": 252,
+      "Width": 772,
+      "Height": 34,
+      "Text": "68,72,79,81,77"
+    },
+    {
+      "Type": "Label",
+      "Name": "视阈通过率签",
+      "X": 32,
+      "Y": 302,
+      "Width": 150,
+      "Height": 30,
+      "Text": "分数通过率",
+      "FontSize": 13
+    },
+    {
+      "Type": "ProgressBar",
+      "Name": "视阈通过率",
+      "X": 188,
+      "Y": 298,
+      "Width": 500,
+      "Height": 22,
+      "Minimum": 0,
+      "Maximum": 100,
+      "Value": 0
+    },
+    {
+      "Type": "Label",
+      "Name": "视阈出签",
+      "X": 32,
+      "Y": 344,
+      "Width": 150,
+      "Height": 30,
+      "Text": "重试统计",
+      "FontSize": 13
+    },
+    {
+      "Type": "MultilineTextBox",
+      "Name": "视阈出",
+      "X": 32,
+      "Y": 376,
+      "Width": 928,
+      "Height": 150,
+      "Text": "",
+      "IsReadOnly": true
+    },
+    {
+      "Type": "Button",
+      "Name": "视阈键0",
+      "X": 32,
+      "Y": 546,
+      "Width": 168,
+      "Height": 40,
+      "Text": "运行重试统计",
+      "ClickHandler": "视阈运行",
+      "Background": "#FF145DA0",
+      "Foreground": "#FFFFFFFF"
+    },
+    {
+      "Type": "Button",
+      "Name": "视阈键1",
+      "X": 210,
+      "Y": 546,
+      "Width": 168,
+      "Height": 40,
+      "Text": "边界说明",
+      "ClickHandler": "视阈边界",
+      "Background": "#FF145DA0",
+      "Foreground": "#FFFFFFFF"
+    },
+    {
+      "Type": "Button",
+      "Name": "视阈键2",
+      "X": 388,
+      "Y": 546,
+      "Width": 168,
+      "Height": 40,
+      "Text": "返回总览",
+      "ClickHandler": "视阈返回",
+      "Background": "#FF145DA0",
+      "Foreground": "#FFFFFFFF"
+    },
+    {
+      "Type": "TextBlock",
+      "Name": "视阈状态",
+      "X": 32,
+      "Y": 660,
+      "Width": 930,
+      "Height": 30,
+      "Text": "就绪",
+      "FontSize": 13,
+      "Foreground": "#FF145DA0",
+      "TextWrapping": "Wrap"
+    }
+  ],
+  "LoadedHandler": "阈值与重试Lab_InitializeWindow"
+}

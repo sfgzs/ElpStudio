@@ -1,0 +1,14 @@
+{
+  "Name": "C# ADO.NET 与 SQLite 数据访问",
+  "Version": "1.0.0",
+  "OutputType": "console",
+  "Language": "csharp",
+  "TargetFramework": "net8.0",
+  "EntryFile": "Program.cs",
+  "NuGetPackages": [
+    {
+      "Id": "Microsoft.Data.Sqlite",
+      "Version": "8.0.34"
+    }
+  ]
+}

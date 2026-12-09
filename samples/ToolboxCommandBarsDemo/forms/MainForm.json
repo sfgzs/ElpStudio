@@ -1,0 +1,17 @@
+{
+  "Name": "MainForm",
+  "Title": "菜单与工具栏命令",
+  "Width": 800,
+  "Height": 520,
+  "MinWidth": 720,
+  "MinHeight": 460,
+  "Controls": [
+    { "Type": "Label", "Name": "标题", "Text": "菜单与工具栏命令实训", "X": 28, "Y": 52, "Width": 600, "Height": 42, "FontSize": 26, "FontWeight": "Bold" },
+    { "Type": "TextBlock", "Name": "说明", "Text": "每个菜单/工具栏项目可配置独立处理程序；设计器属性中处理程序顺序与项目顺序一一对应。", "X": 32, "Y": 98, "Width": 730, "Height": 48, "TextWrapping": "Wrap" },
+    { "Type": "Menu", "Name": "主菜单", "Items": "文件演示;清空编辑区;显示帮助", "ItemClickHandlers": ["显示欢迎", "清空编辑区", "显示帮助"], "X": 20, "Y": 18, "Width": 740, "Height": 30 },
+    { "Type": "ToolBar", "Name": "快捷工具栏", "Items": "欢迎;清空;帮助", "ItemClickHandlers": ["显示欢迎", "清空编辑区", "显示帮助"], "X": 20, "Y": 148, "Width": 740, "Height": 42 },
+    { "Type": "Label", "Name": "文本标签", "Text": "演示编辑区", "X": 32, "Y": 210, "Width": 180, "Height": 28, "FontWeight": "SemiBold" },
+    { "Type": "MultilineTextBox", "Name": "编辑区", "Text": "使用菜单或工具栏执行命令。\n每个项目都可绑定不同处理程序。", "X": 30, "Y": 242, "Width": 720, "Height": 150, "TextWrapping": "Wrap" },
+    { "Type": "TextBlock", "Name": "命令状态", "Text": "就绪。", "X": 30, "Y": 416, "Width": 720, "Height": 46, "Background": "#FFEAF3FB", "Padding": 8, "TextWrapping": "Wrap" }
+  ]
+}

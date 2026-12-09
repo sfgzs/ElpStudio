@@ -1,0 +1,4 @@
+0000000000000000000000000000000000000000 618e5cebba8c1daca4c0684875e0ebcb2eba0fcb sfgzs <sfgzs@users.noreply.github.com> 1796782930 +0700	commit (initial): Initial commit: EplStudio source and auto-publish config
+618e5cebba8c1daca4c0684875e0ebcb2eba0fcb 0000000000000000000000000000000000000000 sfgzs <sfgzs@users.noreply.github.com> 1796782968 +0700	Branch: renamed refs/heads/master to refs/heads/main
+0000000000000000000000000000000000000000 618e5cebba8c1daca4c0684875e0ebcb2eba0fcb sfgzs <sfgzs@users.noreply.github.com> 1796782968 +0700	Branch: renamed refs/heads/master to refs/heads/main
+618e5cebba8c1daca4c0684875e0ebcb2eba0fcb 976bf5bb2d04467e1de10028d9bec8cded584efb sfgzs <sfgzs@users.noreply.github.com> 1796782969 +0700	commit: Remove temporary setup script

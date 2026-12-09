@@ -1,0 +1,23 @@
+{
+  "Name": "MainForm",
+  "Title": "WebSocket 请求响应实训",
+  "Width": 920,
+  "Height": 620,
+  "LoadedHandler": "初始化",
+  "Controls": [
+    { "Type": "Label", "Name": "标题", "Text": "WebSocket 请求响应实训", "X": 28, "Y": 18, "Width": 720, "Height": 42, "FontSize": 26, "FontWeight": "SemiBold", "Foreground": "#FF17324D" },
+    { "Type": "TextBlock", "Name": "说明", "Text": "WebSocket 在 HTTP Upgrade 后提供双向消息通道。本阶段命令发送一条 UTF-8 文本消息、读取一条完整文本响应，再正常关闭连接。连接只在手动点击后建立。", "X": 32, "Y": 68, "Width": 850, "Height": 56, "TextWrapping": "Wrap", "Foreground": "#FF526477" },
+    { "Type": "GroupBox", "Name": "配置区", "Text": "01 · 连接配置", "X": 24, "Y": 140, "Width": 860, "Height": 150 },
+    { "Type": "Label", "Name": "地址标签", "Text": "WebSocket URL", "X": 44, "Y": 184, "Width": 140, "Height": 28 },
+    { "Type": "TextBox", "Name": "服务器地址", "Text": "wss://echo.websocket.events", "X": 184, "Y": 182, "Width": 670, "Height": 32 },
+    { "Type": "TextBlock", "Name": "地址说明", "Text": "请替换为自己管理或获准访问的 WebSocket 回显服务；wss:// 使用 TLS。", "X": 184, "Y": 224, "Width": 670, "Height": 34, "TextWrapping": "Wrap", "Foreground": "#FF8A341A" },
+    { "Type": "GroupBox", "Name": "消息区", "Text": "02 · 文本消息", "X": 24, "Y": 304, "Width": 860, "Height": 168 },
+    { "Type": "Label", "Name": "请求标签", "Text": "发送内容", "X": 44, "Y": 344, "Width": 130, "Height": 28 },
+    { "Type": "MultilineTextBox", "Name": "发送内容", "Text": "{\"event\":\"status\",\"value\":\"ready\"}", "X": 184, "Y": 340, "Width": 670, "Height": 72, "TextWrapping": "Wrap" },
+    { "Type": "Label", "Name": "超时标签", "Text": "超时毫秒", "X": 44, "Y": 428, "Width": 130, "Height": 28 },
+    { "Type": "TextBox", "Name": "请求超时", "Text": "10000", "X": 184, "Y": 426, "Width": 150, "Height": 32 },
+    { "Type": "Button", "Name": "发送按钮", "Text": "连接并发送", "ClickHandler": "发送请求", "X": 700, "Y": 422, "Width": 154, "Height": 40, "Background": "#FF176B87", "Foreground": "#FFFFFFFF", "FontWeight": "Bold" },
+    { "Type": "GroupBox", "Name": "响应区", "Text": "03 · 服务端响应", "X": 24, "Y": 486, "Width": 860, "Height": 104 },
+    { "Type": "MultilineTextBox", "Name": "服务端响应", "Text": "尚未连接。", "X": 44, "Y": 524, "Width": 810, "Height": 52, "IsReadOnly": true, "TextWrapping": "Wrap" }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "Name": "工业历史数据与趋势回放教学案例",
+  "Version": "1.0.1",
+  "OutputType": "window",
+  "Language": "epl",
+  "EntryFile": "main.e",
+  "FormNames": ["MainForm"],
+  "MainFormName": "MainForm"
+}

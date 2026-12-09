@@ -1,0 +1,8 @@
+{
+  "Name": "ASP.NET Core 本机 REST API",
+  "Version": "1.0.0",
+  "OutputType": "web",
+  "Language": "csharp",
+  "TargetFramework": "net8.0",
+  "EntryFile": "Program.cs"
+}

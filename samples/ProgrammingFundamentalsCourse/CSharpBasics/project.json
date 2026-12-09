@@ -1,0 +1,8 @@
+{
+  "Name": "C# 基础分课练习",
+  "Version": "1.0.0",
+  "OutputType": "console",
+  "Language": "csharp",
+  "TargetFramework": "net8.0",
+  "EntryFile": "Program.cs"
+}

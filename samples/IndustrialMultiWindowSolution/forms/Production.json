@@ -1,0 +1,60 @@
+{
+  "Name": "Production",
+  "Title": "生产执行与 Andon",
+  "Width": 1180,
+  "Height": 850,
+  "MinWidth": 1100,
+  "MinHeight": 800,
+  "WindowStartupLocation": "CenterOwner",
+  "LoadedHandler": "初始化生产",
+  "Controls": [
+    { "Type": "Border", "Name": "生产看板卡1", "X": 24, "Y": 92, "Width": 268, "Height": 92, "Background": "#FFFFFFFF", "Foreground": "#FFE4E7EC", "BorderThickness": 1 },
+    { "Type": "Border", "Name": "生产看板卡2", "X": 306, "Y": 92, "Width": 268, "Height": 92, "Background": "#FFFFFFFF", "Foreground": "#FFE4E7EC", "BorderThickness": 1 },
+    { "Type": "Border", "Name": "生产看板卡3", "X": 588, "Y": 92, "Width": 268, "Height": 92, "Background": "#FFFFFFFF", "Foreground": "#FFE4E7EC", "BorderThickness": 1 },
+    { "Type": "Border", "Name": "生产看板卡4", "X": 870, "Y": 92, "Width": 268, "Height": 92, "Background": "#FFFFFFFF", "Foreground": "#FFE4E7EC", "BorderThickness": 1 },
+
+    { "Type": "Label", "Name": "标题", "Text": "生产执行 / Andon（离线模拟）", "X": 28, "Y": 14, "Width": 700, "Height": 44, "FontSize": 26, "FontWeight": "Bold", "Foreground": "#FF172B45" },
+    { "Type": "Ellipse", "Name": "生产看板状态灯", "X": 1104, "Y": 18, "Width": 24, "Height": 24, "Background": "#FFB54708", "Foreground": "#FF98A2B3", "StrokeThickness": 1, "ToolTip": "看板状态灯：模拟产线运行状态由 EPL 代码写入 Fill" },
+    { "Type": "TextBlock", "Name": "生产看板状态灯文本", "Text": "产线停止 · 离线", "X": 930, "Y": 48, "Width": 198, "Height": 24, "FontSize": 13, "Foreground": "#FF596579", "TextAlignment": "Right" },
+
+    { "Type": "Label", "Name": "生产看板标题1", "Text": "模拟产线", "X": 44, "Y": 104, "Width": 228, "Height": 22, "FontSize": 13, "Foreground": "#FF596579" },
+    { "Type": "TextBlock", "Name": "生产看板产线值", "Text": "停止", "X": 44, "Y": 126, "Width": 228, "Height": 48, "FontSize": 30, "FontWeight": "Bold", "Foreground": "#FFB54708" },
+    { "Type": "Label", "Name": "生产看板标题2", "Text": "当前批次", "X": 326, "Y": 104, "Width": 228, "Height": 22, "FontSize": 13, "Foreground": "#FF596579" },
+    { "Type": "TextBlock", "Name": "生产看板批次值", "Text": "—", "X": 326, "Y": 126, "Width": 228, "Height": 48, "FontSize": 20, "FontWeight": "Bold", "Foreground": "#FF145DA0" },
+    { "Type": "Label", "Name": "生产看板标题3", "Text": "本批产出", "X": 608, "Y": 104, "Width": 228, "Height": 22, "FontSize": 13, "Foreground": "#FF596579" },
+    { "Type": "TextBlock", "Name": "生产看板产出值", "Text": "0", "X": 608, "Y": 126, "Width": 228, "Height": 48, "FontSize": 30, "FontWeight": "Bold", "Foreground": "#FF1B7F3A" },
+    { "Type": "Label", "Name": "生产看板标题4", "Text": "计划完成率", "X": 890, "Y": 104, "Width": 228, "Height": 22, "FontSize": 13, "Foreground": "#FF596579" },
+    { "Type": "TextBlock", "Name": "生产看板完成率值", "Text": "0 %", "X": 890, "Y": 126, "Width": 228, "Height": 48, "FontSize": 30, "FontWeight": "Bold", "Foreground": "#FF6941C6" },
+
+    { "Type": "GroupBox", "Name": "生产录入区", "Text": "生产执行 · 批次创建、产线启停与产出登记", "X": 24, "Y": 200, "Width": 1132, "Height": 168, "Background": "#FFFFFFFF" },
+    { "Type": "Label", "Name": "产品标签", "Text": "产品", "X": 44, "Y": 230, "Width": 48, "Height": 26, "FontSize": 13, "Foreground": "#FF596579" },
+    { "Type": "ComboBox", "Name": "产品选择", "Items": "组件 A;组件 B;组件 C", "SelectedIndex": 0, "X": 96, "Y": 226, "Width": 180, "Height": 34 },
+    { "Type": "Label", "Name": "批次标签", "Text": "批次号", "X": 300, "Y": 230, "Width": 68, "Height": 26, "FontSize": 13, "Foreground": "#FF596579" },
+    { "Type": "TextBox", "Name": "批次号", "Text": "LOT-2026-001", "X": 370, "Y": 226, "Width": 190, "Height": 34, "InputMaxLength": 40 },
+    { "Type": "Label", "Name": "计划标签", "Text": "计划数量", "X": 580, "Y": 230, "Width": 85, "Height": 26, "FontSize": 13, "Foreground": "#FF596579" },
+    { "Type": "TextBox", "Name": "计划数量", "Text": "100", "X": 668, "Y": 226, "Width": 100, "Height": 34 },
+    { "Type": "Label", "Name": "产量标签", "Text": "登记产出数量", "X": 44, "Y": 274, "Width": 110, "Height": 26, "FontSize": 13, "Foreground": "#FF596579" },
+    { "Type": "TextBox", "Name": "产出数量", "Text": "10", "X": 158, "Y": 270, "Width": 100, "Height": 34 },
+    { "Type": "TextBox", "Name": "操作员", "Text": "操作员 A", "X": 270, "Y": 270, "Width": 160, "Height": 34, "InputMaxLength": 40 },
+    { "Type": "Button", "Name": "创建批次按钮", "Text": "创建生产批次", "ClickHandler": "创建生产批次", "X": 44, "Y": 310, "Width": 150, "Height": 42, "Background": "#FF1769AA", "Foreground": "#FFFFFFFF" },
+    { "Type": "Button", "Name": "启动按钮", "Text": "启动产线", "ClickHandler": "启动产线", "X": 206, "Y": 310, "Width": 120, "Height": 42, "Background": "#FF14804A", "Foreground": "#FFFFFFFF" },
+    { "Type": "Button", "Name": "停止按钮", "Text": "停止产线", "ClickHandler": "停止产线", "X": 338, "Y": 310, "Width": 120, "Height": 42, "Background": "#FFD92D20", "Foreground": "#FFFFFFFF" },
+    { "Type": "Button", "Name": "完成批次按钮", "Text": "完成当前批次", "ClickHandler": "完成当前批次", "X": 470, "Y": 310, "Width": 150, "Height": 42 },
+    { "Type": "Button", "Name": "记录产出按钮", "Text": "记录产出", "ClickHandler": "记录产出", "X": 632, "Y": 310, "Width": 120, "Height": 42 },
+    { "Type": "Button", "Name": "刷新批次按钮", "Text": "刷新", "ClickHandler": "刷新批次", "X": 1004, "Y": 310, "Width": 120, "Height": 42 },
+    { "Type": "TextBlock", "Name": "状态信息", "Text": "创建批次后启动模拟产线。", "X": 24, "Y": 378, "Width": 1132, "Height": 30, "FontSize": 13, "Background": "#FFEAF3FB", "Padding": 8, "TextWrapping": "Wrap" },
+
+    { "Type": "TextBlock", "Name": "批次列表标题", "Text": "生产批次（最近 100 条）", "X": 32, "Y": 418, "Width": 500, "Height": 26, "FontSize": 15, "FontWeight": "SemiBold" },
+    { "Type": "DataGrid", "Name": "生产批次", "SelectedIndex": -1, "X": 24, "Y": 448, "Width": 1132, "Height": 200, "Background": "#FFFFFFFF", "ToolTip": "双击或查看批次号，再启动产线或登记产出" },
+
+    { "Type": "TextBlock", "Name": "生产看板进度标题", "Text": "当前批次计划完成率（ProgressBar）", "X": 32, "Y": 660, "Width": 556, "Height": 20, "FontSize": 12, "Foreground": "#FF596579" },
+    { "Type": "ProgressBar", "Name": "生产看板完成进度", "Minimum": 0, "Maximum": 100, "Value": 0, "X": 32, "Y": 682, "Width": 556, "Height": 16, "ToolTip": "本批产出 / 计划数量" },
+    { "Type": "TextBlock", "Name": "生产看板提示条", "Text": "产线未运行：启动产线后才能记录产出。", "IsVisible": false, "X": 600, "Y": 660, "Width": 556, "Height": 40, "FontSize": 12, "Foreground": "#FFB54708", "Background": "#FFFFF7E6", "Padding": 6, "TextWrapping": "Wrap" },
+
+    { "Type": "Button", "Name": "回总览按钮", "Text": "返回总览", "ClickHandler": "返回生产总览", "X": 24, "Y": 712, "Width": 130, "Height": 38 },
+    { "Type": "TextBlock", "Name": "安全说明", "Text": "完全离线模拟：启动/停止仅更新本地数据库中的逻辑状态，不向 PLC 或机器发送任何信号。", "X": 168, "Y": 716, "Width": 988, "Height": 30, "FontSize": 12, "Foreground": "#FF8A341A", "TextWrapping": "Wrap" },
+    { "Type": "MultilineTextBox", "Name": "生产看板日志", "Text": "看板日志：等待刷新批次。", "IsReadOnly": true, "X": 24, "Y": 758, "Width": 1132, "Height": 44, "FontSize": 12, "TextWrapping": "Wrap", "Background": "#FF0F1C2E", "Foreground": "#FFD6E2F0" },
+    { "Type": "TextBlock", "Name": "生产看板状态栏", "Text": "共享 SQLite · 产线与计数均为本地模拟 · 不连接现场设备", "X": 24, "Y": 812, "Width": 1132, "Height": 20, "FontSize": 12, "Foreground": "#FF596579" },
+    { "Type": "FileManager", "Name": "工作区", "FileManagerRootDirectory": "IndustrialMultiWindowWorkspace", "X": 0, "Y": 0, "Width": 1, "Height": 1 }
+  ]
+}

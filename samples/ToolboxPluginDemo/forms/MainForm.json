@@ -1,0 +1,118 @@
+{
+  "Name": "MainForm",
+  "Title": "星际专注任务控制台",
+  "Width": 760,
+  "Height": 500,
+  "Background": "#FF101B35",
+  "Controls": [
+    {
+      "Type": "TextBlock",
+      "Name": "任务卡",
+      "Text": "任务：点击“换个任务”领取挑战",
+      "X": 34,
+      "Y": 34,
+      "Width": 680,
+      "Height": 64,
+      "FontSize": 20,
+      "Foreground": "#FF3478F6",
+      "ToolboxPluginId": "eplstudio.toolbox.samples",
+      "ToolboxPluginToolId": "mission-card"
+    },
+    {
+      "Type": "TextBlock",
+      "Name": "任务状态",
+      "Text": "等待指挥官启动任务",
+      "X": 38,
+      "Y": 124,
+      "Width": 680,
+      "Height": 36,
+      "FontSize": 16,
+      "Foreground": "#FF3478F6",
+      "ToolboxPluginId": "eplstudio.toolbox.samples",
+      "ToolboxPluginToolId": "mission-status"
+    },
+    {
+      "Type": "TextBlock",
+      "Name": "倒计时",
+      "Text": "30 秒",
+      "X": 40,
+      "Y": 188,
+      "Width": 300,
+      "Height": 82,
+      "FontSize": 40,
+      "FontWeight": "Bold",
+      "Foreground": "#FF3478F6",
+      "ToolboxPluginId": "eplstudio.toolbox.samples",
+      "ToolboxPluginToolId": "countdown-display"
+    },
+    {
+      "Type": "TextBlock",
+      "Name": "完成轮数",
+      "Text": "已完成 0 轮",
+      "X": 420,
+      "Y": 212,
+      "Width": 260,
+      "Height": 38,
+      "FontSize": 18,
+      "Foreground": "#FF3478F6",
+      "ToolboxPluginId": "eplstudio.toolbox.samples",
+      "ToolboxPluginToolId": "round-score"
+    },
+    {
+      "Type": "Button",
+      "Name": "开始按钮",
+      "Text": "开始专注",
+      "ClickHandler": "开始专注",
+      "X": 38,
+      "Y": 326,
+      "Width": 150,
+      "Height": 44,
+      "ToolboxPluginId": "eplstudio.toolbox.samples",
+      "ToolboxPluginToolId": "start-focus"
+    },
+    {
+      "Type": "Button",
+      "Name": "暂停按钮",
+      "Text": "暂停",
+      "ClickHandler": "暂停专注",
+      "X": 204,
+      "Y": 326,
+      "Width": 110,
+      "Height": 44,
+      "ToolboxPluginId": "eplstudio.toolbox.samples",
+      "ToolboxPluginToolId": "pause-focus"
+    },
+    {
+      "Type": "Button",
+      "Name": "任务按钮",
+      "Text": "换个任务",
+      "ClickHandler": "切换任务",
+      "X": 330,
+      "Y": 326,
+      "Width": 140,
+      "Height": 44,
+      "ToolboxPluginId": "eplstudio.toolbox.samples",
+      "ToolboxPluginToolId": "new-mission"
+    },
+    {
+      "Type": "Button",
+      "Name": "重置按钮",
+      "Text": "重置挑战",
+      "ClickHandler": "重置挑战",
+      "X": 486,
+      "Y": 326,
+      "Width": 140,
+      "Height": 44,
+      "ToolboxPluginId": "eplstudio.toolbox.samples",
+      "ToolboxPluginToolId": "reset-mission"
+    },
+    {
+      "Type": "Timer",
+      "Name": "专注计时器",
+      "IntervalMs": 1000,
+      "TickHandler": "每秒推进",
+      "ToolboxPluginId": "eplstudio.toolbox.samples",
+      "ToolboxPluginToolId": "focus-timer"
+    }
+  ]
+}

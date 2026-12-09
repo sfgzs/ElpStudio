@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  说明（2026-12-09 起）：
+
+  EplStudio 的自更新已改为直接读取 GitHub Releases API，不再使用 appcast.xml。
+  这个文件保留仅为兼容旧资料参考，程序运行时不会读取它。
+
+  发布新版本的正确做法：
+    1) 在 src/EplStudio.App/update.json 中把 github.owner 改成真实的 GitHub 用户名/组织名。
+    2) 打一个 v 开头的 tag 并推送：git tag v1.2.3 && git push origin v1.2.3
+    3) .github/workflows/release.yml 会自动构建、打包 win-x64 zip、创建 Release 并上传更新包。
+    4) 客户端「帮助 → 检查更新」会读取该 Release，比较版本、校验 SHA256 后安装。
+
+  无需自建服务器、无需手写 appcast、无需签名密钥（下载走 HTTPS、校验 GitHub digest）。
+-->
+<rss version="2.0">
+  <channel>
+    <title>EplStudio（已停用 appcast，请改用 GitHub Releases）</title>
+    <description>客户端不再读取本文件；发布流程见 .github/workflows/release.yml。</description>
+  </channel>
+</rss>

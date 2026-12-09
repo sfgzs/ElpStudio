@@ -1,0 +1,13 @@
+{
+  "Name": "EPL 调用 NuGet 包示例",
+  "Version": "1.0.1",
+  "OutputType": "console",
+  "Language": "epl",
+  "EntryFile": "main.e",
+  "NuGetPackages": [
+    {
+      "Id": "Newtonsoft.Json",
+      "Version": "13.0.3"
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "Name": "C# 区域文化与 UTC：数字、日期和排序",
+  "Version": "1.0.0",
+  "OutputType": "console",
+  "Language": "csharp",
+  "TargetFramework": "net8.0",
+  "EntryFile": "Program.cs"
+}

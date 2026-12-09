@@ -1,0 +1,154 @@
+{
+  "Name": "常见坑速查Lab",
+  "Title": "常见坑速查：附录 B 24 条",
+  "Width": 1000,
+  "Height": 720,
+  "Background": "#FFF7F9FC",
+  "Controls": [
+    {
+      "Type": "Label",
+      "Name": "界坑标题",
+      "X": 28,
+      "Y": 16,
+      "Width": 940,
+      "Height": 42,
+      "Text": "常见坑速查（附录 B · 24 条）",
+      "FontSize": 26,
+      "Foreground": "#FF172B45",
+      "FontWeight": "Bold"
+    },
+    {
+      "Type": "TextBlock",
+      "Name": "界坑说明",
+      "X": 32,
+      "Y": 64,
+      "Width": 930,
+      "Height": 40,
+      "Text": "搜索或选中 24 条常见坑，查看「症状 → 原因 → EPL 处置」。数据内置在 main.e，不运行期读文档、不联网。",
+      "FontSize": 13,
+      "Foreground": "#FF596579",
+      "TextWrapping": "Wrap"
+    },
+    {
+      "Type": "Label",
+      "Name": "界坑词签",
+      "X": 32,
+      "Y": 118,
+      "Width": 150,
+      "Height": 30,
+      "Text": "关键词",
+      "FontSize": 13
+    },
+    {
+      "Type": "TextBox",
+      "Name": "界坑入词",
+      "X": 188,
+      "Y": 114,
+      "Width": 600,
+      "Height": 34,
+      "Text": ""
+    },
+    {
+      "Type": "Button",
+      "Name": "界坑键0",
+      "X": 792,
+      "Y": 114,
+      "Width": 168,
+      "Height": 40,
+      "Text": "搜索",
+      "ClickHandler": "界坑搜索",
+      "Background": "#FF145DA0",
+      "Foreground": "#FFFFFFFF"
+    },
+    {
+      "Type": "Label",
+      "Name": "界坑列签",
+      "X": 32,
+      "Y": 164,
+      "Width": 500,
+      "Height": 30,
+      "Text": "24 条常见坑（选中查看详情）",
+      "FontSize": 13
+    },
+    {
+      "Type": "ListBox",
+      "Name": "界坑列表",
+      "X": 32,
+      "Y": 196,
+      "Width": 928,
+      "Height": 140,
+      "Items": "K01 空引用与空判断;K02 强转报错与 TryParse 优先;K03 下标越界;K04 遍历中删除集合;K05 字符串频繁拼接;K06 First 无数据;K07 装箱与值/引用类型;K08 LINQ 延迟执行;K09 N+1 查询;K10 Include 与 AsNoTracking;K11 .Result / .Wait() 死锁;K12 锁 / 死锁 / 竞态;K13 静态变量共享;K14 时区与本地/UTC;K15 路径 / 权限 / 占用 / 编码 / 大文件;K16 空 catch 与日志;K17 SQL 拼接与注入;K18 事务遗漏;K19 HTTP 客户端与超时;K20 JWT 与 401/403;K21 提交 bin/obj 与密钥;K22 改写公共历史;K23 敏感信息与堆栈暴露;K24 过早优化与过度设计",
+      "SelectedIndex": 0,
+      "SelectionChangedHandler": "界坑选择"
+    },
+    {
+      "Type": "Label",
+      "Name": "界坑出签",
+      "X": 32,
+      "Y": 348,
+      "Width": 150,
+      "Height": 30,
+      "Text": "详情 / 搜索结果",
+      "FontSize": 13
+    },
+    {
+      "Type": "MultilineTextBox",
+      "Name": "界坑出",
+      "X": 32,
+      "Y": 380,
+      "Width": 928,
+      "Height": 170,
+      "Text": "",
+      "IsReadOnly": true
+    },
+    {
+      "Type": "Button",
+      "Name": "界坑键1",
+      "X": 32,
+      "Y": 568,
+      "Width": 168,
+      "Height": 40,
+      "Text": "清空搜索",
+      "ClickHandler": "界坑清空",
+      "Background": "#FF145DA0",
+      "Foreground": "#FFFFFFFF"
+    },
+    {
+      "Type": "Button",
+      "Name": "界坑键2",
+      "X": 210,
+      "Y": 568,
+      "Width": 168,
+      "Height": 40,
+      "Text": "边界说明",
+      "ClickHandler": "界坑边界",
+      "Background": "#FF145DA0",
+      "Foreground": "#FFFFFFFF"
+    },
+    {
+      "Type": "Button",
+      "Name": "界坑键3",
+      "X": 388,
+      "Y": 568,
+      "Width": 168,
+      "Height": 40,
+      "Text": "返回总览",
+      "ClickHandler": "界坑返回",
+      "Background": "#FF145DA0",
+      "Foreground": "#FFFFFFFF"
+    },
+    {
+      "Type": "TextBlock",
+      "Name": "界坑状态",
+      "X": 32,
+      "Y": 660,
+      "Width": 930,
+      "Height": 30,
+      "Text": "就绪",
+      "FontSize": 13,
+      "Foreground": "#FF145DA0",
+      "TextWrapping": "Wrap"
+    }
+  ],
+  "LoadedHandler": "常见坑速查Lab_InitializeWindow"
+}

@@ -1,0 +1,11 @@
+{
+  "Name": "CAN 通讯控件教学案例",
+  "Version": "1.1.0",
+  "OutputType": "window",
+  "Language": "epl",
+  "EntryFile": "main.e",
+  "FormNames": [
+    "MainForm"
+  ],
+  "MainFormName": "MainForm"
+}

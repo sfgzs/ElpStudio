@@ -1,0 +1,55 @@
+{
+  "Name": "MainForm",
+  "Title": "工业制造执行综合实训 · 总览",
+  "Width": 1180,
+  "Height": 780,
+  "MinWidth": 1100,
+  "MinHeight": 740,
+  "Background": "#FFF3F6FA",
+  "LoadedHandler": "初始化总览",
+  "Controls": [
+    { "Type": "Border", "Name": "总览看板卡1", "X": 24, "Y": 92, "Width": 268, "Height": 92, "Background": "#FFFFFFFF", "Foreground": "#FFE4E7EC", "BorderThickness": 1 },
+    { "Type": "Border", "Name": "总览看板卡2", "X": 306, "Y": 92, "Width": 268, "Height": 92, "Background": "#FFFFFFFF", "Foreground": "#FFE4E7EC", "BorderThickness": 1 },
+    { "Type": "Border", "Name": "总览看板卡3", "X": 588, "Y": 92, "Width": 268, "Height": 92, "Background": "#FFFFFFFF", "Foreground": "#FFE4E7EC", "BorderThickness": 1 },
+    { "Type": "Border", "Name": "总览看板卡4", "X": 870, "Y": 92, "Width": 268, "Height": 92, "Background": "#FFFFFFFF", "Foreground": "#FFE4E7EC", "BorderThickness": 1 },
+
+    { "Type": "Label", "Name": "标题", "Text": "工业制造执行综合实训", "X": 28, "Y": 14, "Width": 800, "Height": 44, "FontSize": 26, "FontWeight": "Bold", "Foreground": "#FF172B45" },
+    { "Type": "TextBlock", "Name": "副标题", "Text": "多窗体 MES 教学样例：生产执行 · 质量检验 · 维修管理 · 批次追溯 · 本机 SQLite 共享数据", "X": 32, "Y": 58, "Width": 880, "Height": 26, "FontSize": 13, "Foreground": "#FF596579" },
+    { "Type": "Ellipse", "Name": "总览看板状态灯", "X": 1104, "Y": 18, "Width": 24, "Height": 24, "Background": "#FFB54708", "Foreground": "#FF98A2B3", "StrokeThickness": 1, "ToolTip": "看板状态灯：模拟产线运行状态由 EPL 代码写入 Fill" },
+    { "Type": "TextBlock", "Name": "总览看板状态灯文本", "Text": "产线停止 · 离线", "X": 930, "Y": 48, "Width": 198, "Height": 24, "FontSize": 13, "Foreground": "#FF596579", "TextAlignment": "Right" },
+
+    { "Type": "Label", "Name": "总览看板标题1", "Text": "模拟产线", "X": 44, "Y": 104, "Width": 228, "Height": 22, "FontSize": 13, "Foreground": "#FF596579" },
+    { "Type": "TextBlock", "Name": "产线状态", "Text": "停止", "X": 44, "Y": 126, "Width": 228, "Height": 48, "FontSize": 30, "FontWeight": "Bold", "Foreground": "#FFB54708" },
+    { "Type": "Label", "Name": "总览看板标题2", "Text": "当前批次", "X": 326, "Y": 104, "Width": 228, "Height": 22, "FontSize": 13, "Foreground": "#FF596579" },
+    { "Type": "TextBlock", "Name": "批次状态", "Text": "—", "X": 326, "Y": 126, "Width": 228, "Height": 48, "FontSize": 20, "FontWeight": "Bold", "Foreground": "#FF145DA0" },
+    { "Type": "Label", "Name": "总览看板标题3", "Text": "抽检不良率", "X": 608, "Y": 104, "Width": 228, "Height": 22, "FontSize": 13, "Foreground": "#FF596579" },
+    { "Type": "TextBlock", "Name": "总览看板不良率", "Text": "0 %", "X": 608, "Y": 126, "Width": 228, "Height": 48, "FontSize": 30, "FontWeight": "Bold", "Foreground": "#FFB42318" },
+    { "Type": "Label", "Name": "总览看板标题4", "Text": "待处理工单", "X": 890, "Y": 104, "Width": 228, "Height": 22, "FontSize": 13, "Foreground": "#FF596579" },
+    { "Type": "TextBlock", "Name": "总览看板待办", "Text": "0", "X": 890, "Y": 126, "Width": 228, "Height": 48, "FontSize": 30, "FontWeight": "Bold", "Foreground": "#FF6941C6" },
+
+    { "Type": "Rectangle", "Name": "概览卡片", "X": 24, "Y": 190, "Width": 1132, "Height": 2, "Background": "#FFD0D5DD" },
+    { "Type": "TextBlock", "Name": "生产统计", "Text": "产出：0 · 已检：0 · 不良：0 · 抽检不良率：0%", "X": 24, "Y": 200, "Width": 560, "Height": 24, "FontSize": 13, "Foreground": "#FF344054" },
+    { "Type": "TextBlock", "Name": "待办统计", "Text": "待处理工单：0 · 未完成批次：0", "X": 600, "Y": 200, "Width": 556, "Height": 24, "FontSize": 13, "Foreground": "#FF344054" },
+
+    { "Type": "TextBlock", "Name": "导航标题", "Text": "业务工作站（各窗口可独立打开并共享同一数据库）", "X": 24, "Y": 232, "Width": 900, "Height": 26, "FontSize": 15, "FontWeight": "SemiBold", "Foreground": "#FF182B45" },
+    { "Type": "Button", "Name": "生产窗口按钮", "Text": "生产执行 / Andon", "ClickHandler": "打开生产窗口", "X": 24, "Y": 264, "Width": 268, "Height": 58, "FontSize": 17, "Background": "#FF1769AA", "Foreground": "#FFFFFFFF" },
+    { "Type": "Button", "Name": "质量窗口按钮", "Text": "质量检验 / 过程监控", "ClickHandler": "打开质量窗口", "X": 306, "Y": 264, "Width": 268, "Height": 58, "FontSize": 17, "Background": "#FF14804A", "Foreground": "#FFFFFFFF" },
+    { "Type": "Button", "Name": "维修窗口按钮", "Text": "设备维修工单", "ClickHandler": "打开维修窗口", "X": 588, "Y": 264, "Width": 268, "Height": 58, "FontSize": 17, "Background": "#FFB54708", "Foreground": "#FFFFFFFF" },
+    { "Type": "Button", "Name": "追溯窗口按钮", "Text": "批次追溯 / 事件", "ClickHandler": "打开追溯窗口", "X": 870, "Y": 264, "Width": 268, "Height": 58, "FontSize": 17, "Background": "#FF6941C6", "Foreground": "#FFFFFFFF" },
+    { "Type": "Button", "Name": "刷新总览按钮", "Text": "刷新共享数据", "ClickHandler": "刷新总览", "X": 24, "Y": 338, "Width": 180, "Height": 40 },
+    { "Type": "Button", "Name": "说明按钮", "Text": "方案与安全边界", "ClickHandler": "显示方案说明", "X": 218, "Y": 338, "Width": 190, "Height": 40 },
+
+    { "Type": "TextBlock", "Name": "总览看板进度标题", "Text": "已完成批次占比（ProgressBar）", "X": 24, "Y": 394, "Width": 556, "Height": 20, "FontSize": 12, "Foreground": "#FF596579" },
+    { "Type": "ProgressBar", "Name": "总览看板达成进度", "Minimum": 0, "Maximum": 100, "Value": 0, "X": 24, "Y": 416, "Width": 556, "Height": 16, "ToolTip": "已完成批次 / 全部批次" },
+    { "Type": "TextBlock", "Name": "总览看板列表标题", "Text": "共享数据摘要（ListView 数据源）", "X": 600, "Y": 394, "Width": 556, "Height": 20, "FontSize": 12, "Foreground": "#FF596579" },
+    { "Type": "ListView", "Name": "总览看板待办列表", "X": 600, "Y": 416, "Width": 556, "Height": 56, "ToolTip": "由 EPL 在刷新总览时构建并写入 数据源" },
+
+    { "Type": "TextBlock", "Name": "状态信息", "Text": "等待数据库初始化", "X": 24, "Y": 486, "Width": 1132, "Height": 30, "FontSize": 13, "Background": "#FFEAF3FB", "Padding": 8, "TextWrapping": "Wrap" },
+    { "Type": "TextBlock", "Name": "总览看板提示条", "Text": "刷新失败：显示了最后一次错误信息。", "IsVisible": false, "X": 24, "Y": 526, "Width": 1132, "Height": 20, "FontSize": 12, "Foreground": "#FFB42318", "Background": "#FFFDF3F2", "Padding": 4, "TextWrapping": "Wrap" },
+    { "Type": "TextBlock", "Name": "方案说明", "Text": "推荐流程：生产窗口创建批次并启动产线 → 登记生产数量 → 质量窗口登记抽检 → 维修窗口创建/关闭维修工单 → 追溯窗口按批次查全链路。子窗口隐藏/重开时保留同一运行实例，所有窗口读写 IndustrialMultiWindowWorkspace/mes.db。", "X": 24, "Y": 552, "Width": 1132, "Height": 52, "FontSize": 12, "Foreground": "#FF475467", "TextWrapping": "Wrap" },
+    { "Type": "TextBlock", "Name": "安全说明", "Text": "安全声明：所有产线、计数、质量和设备数据均为本地模拟；不连接 PLC、不写入现场设备、不执行安全联锁。不得用于真实生产控制、质量放行或维修许可。", "X": 24, "Y": 612, "Width": 1132, "Height": 36, "FontSize": 12, "Foreground": "#FF8A341A", "TextWrapping": "Wrap" },
+    { "Type": "MultilineTextBox", "Name": "总览看板日志", "Text": "看板日志：等待数据库初始化。", "IsReadOnly": true, "X": 24, "Y": 664, "Width": 1132, "Height": 56, "FontSize": 12, "TextWrapping": "Wrap", "Background": "#FF0F1C2E", "Foreground": "#FFD6E2F0" },
+    { "Type": "TextBlock", "Name": "总览看板状态栏", "Text": "共享 SQLite · 全部数据离线模拟 · 不连接现场设备", "X": 24, "Y": 732, "Width": 1132, "Height": 20, "FontSize": 12, "Foreground": "#FF596579" },
+    { "Type": "FileManager", "Name": "工作区", "FileManagerRootDirectory": "IndustrialMultiWindowWorkspace", "X": 0, "Y": 0, "Width": 1, "Height": 1 }
+  ]
+}

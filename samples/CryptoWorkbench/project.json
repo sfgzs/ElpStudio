@@ -1,0 +1,9 @@
+{
+  "Name": "安全编码与加密工作台",
+  "Version": "1.1.0",
+  "OutputType": "window",
+  "Language": "epl",
+  "EntryFile": "main.e",
+  "FormNames": ["MainForm"],
+  "MainFormName": "MainForm"
+}

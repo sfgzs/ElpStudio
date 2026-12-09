@@ -1,0 +1,8 @@
+{
+  "Name": "C# Modbus TCP 回环与帧解析",
+  "Version": "1.0.0",
+  "OutputType": "console",
+  "Language": "csharp",
+  "TargetFramework": "net8.0",
+  "EntryFile": "Program.cs"
+}

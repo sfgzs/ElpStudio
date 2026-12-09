@@ -1,0 +1,9 @@
+{
+  "Name": "C# 桌面交互能力合集",
+  "Version": "1.0.0",
+  "OutputType": "console",
+  "Language": "csharp",
+  "TargetFramework": "net8.0",
+  "EntryFile": "Program.cs",
+  "FormNames": []
+}

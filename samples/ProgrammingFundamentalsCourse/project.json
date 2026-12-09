@@ -1,0 +1,11 @@
+{
+  "Name": "EPL 编程基础与应用课程",
+  "Version": "1.8.0",
+  "OutputType": "window",
+  "Language": "epl",
+  "EntryFile": "main.e",
+  "FormNames": [
+    "MainForm"
+  ],
+  "MainFormName": "MainForm"
+}

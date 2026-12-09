@@ -1,0 +1,137 @@
+{
+  "Name": "MainForm",
+  "Title": "本地配置调试面板",
+  "Width": 760,
+  "Height": 520,
+  "LoadedHandler": "加载配置",
+  "Controls": [
+    {
+      "Type": "Label",
+      "Name": "标题",
+      "Text": "本地服务配置",
+      "X": 28,
+      "Y": 22,
+      "Width": 650,
+      "Height": 40,
+      "FontSize": 24,
+      "FontWeight": "SemiBold"
+    },
+    {
+      "Type": "TextBlock",
+      "Name": "安全说明",
+      "Text": "配置文件位于程序目录 ConfigPanelData 沙箱；此面板只读写固定字段，不访问用户配置目录或网络服务。",
+      "X": 30,
+      "Y": 66,
+      "Width": 680,
+      "Height": 48,
+      "TextWrapping": "Wrap"
+    },
+    {
+      "Type": "Label",
+      "Name": "主题标签",
+      "Text": "界面主题",
+      "X": 34,
+      "Y": 145,
+      "Width": 150,
+      "Height": 32
+    },
+    {
+      "Type": "TextBox",
+      "Name": "主题输入",
+      "Text": "深色",
+      "X": 190,
+      "Y": 145,
+      "Width": 490,
+      "Height": 32
+    },
+    {
+      "Type": "Label",
+      "Name": "主机标签",
+      "Text": "服务地址",
+      "X": 34,
+      "Y": 198,
+      "Width": 150,
+      "Height": 32
+    },
+    {
+      "Type": "TextBox",
+      "Name": "服务地址输入",
+      "Text": "127.0.0.1",
+      "X": 190,
+      "Y": 198,
+      "Width": 490,
+      "Height": 32
+    },
+    {
+      "Type": "Label",
+      "Name": "端口标签",
+      "Text": "服务端口",
+      "X": 34,
+      "Y": 251,
+      "Width": 150,
+      "Height": 32
+    },
+    {
+      "Type": "TextBox",
+      "Name": "服务端口输入",
+      "Text": "8080",
+      "X": 190,
+      "Y": 251,
+      "Width": 490,
+      "Height": 32
+    },
+    {
+      "Type": "Label",
+      "Name": "超时标签",
+      "Text": "超时（毫秒）",
+      "X": 34,
+      "Y": 304,
+      "Width": 150,
+      "Height": 32
+    },
+    {
+      "Type": "TextBox",
+      "Name": "超时输入",
+      "Text": "3000",
+      "X": 190,
+      "Y": 304,
+      "Width": 490,
+      "Height": 32
+    },
+    {
+      "Type": "Button",
+      "Name": "重新加载按钮",
+      "Text": "重新加载",
+      "ClickHandler": "加载配置",
+      "X": 190,
+      "Y": 372,
+      "Width": 130,
+      "Height": 40
+    },
+    {
+      "Type": "Button",
+      "Name": "保存按钮",
+      "Text": "保存配置",
+      "ClickHandler": "保存配置",
+      "X": 338,
+      "Y": 372,
+      "Width": 130,
+      "Height": 40
+    },
+    {
+      "Type": "TextBlock",
+      "Name": "状态信息",
+      "Text": "等待读取配置…",
+      "X": 34,
+      "Y": 438,
+      "Width": 680,
+      "Height": 36,
+      "TextWrapping": "Wrap"
+    },
+    {
+      "Type": "FileManager",
+      "Name": "本地配置",
+      "FileManagerRootDirectory": "ConfigPanelData"
+    }
+  ]
+}

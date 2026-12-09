@@ -1,0 +1,56 @@
+{
+  "Name": "MainForm",
+  "Title": "工业操作与报警确认台 · 离线仿真",
+  "Width": 1180,
+  "Height": 860,
+  "MinWidth": 1100,
+  "MinHeight": 820,
+  "Background": "#FFF3F6FA",
+  "LoadedHandler": "初始化",
+  "Controls": [
+    { "Type": "Border", "Name": "操作看板卡1", "X": 24, "Y": 92, "Width": 268, "Height": 92, "Background": "#FFFFFFFF", "Foreground": "#FFE4E7EC", "BorderThickness": 1 },
+    { "Type": "Border", "Name": "操作看板卡2", "X": 306, "Y": 92, "Width": 268, "Height": 92, "Background": "#FFFFFFFF", "Foreground": "#FFE4E7EC", "BorderThickness": 1 },
+    { "Type": "Border", "Name": "操作看板卡3", "X": 588, "Y": 92, "Width": 268, "Height": 92, "Background": "#FFFFFFFF", "Foreground": "#FFE4E7EC", "BorderThickness": 1 },
+    { "Type": "Border", "Name": "操作看板卡4", "X": 870, "Y": 92, "Width": 268, "Height": 92, "Background": "#FFFFFFFF", "Foreground": "#FFE4E7EC", "BorderThickness": 1 },
+
+    { "Type": "Label", "Name": "标题", "Text": "工业操作与报警确认台", "X": 28, "Y": 14, "Width": 760, "Height": 44, "FontSize": 26, "FontWeight": "Bold", "Foreground": "#FF172B45" },
+    { "Type": "TextBlock", "Name": "说明", "Text": "离线仿真控件实训：操作开关、重复按钮调节设定值、滚动条联动、报警确认与状态栏。不会连接或控制真实设备。", "X": 32, "Y": 60, "Width": 880, "Height": 26, "FontSize": 13, "Foreground": "#FF596579" },
+    { "Type": "Ellipse", "Name": "操作看板状态灯", "X": 1104, "Y": 18, "Width": 24, "Height": 24, "Background": "#FFB54708", "Foreground": "#FF98A2B3", "StrokeThickness": 1, "ToolTip": "看板状态灯：运行/停止由 EPL 代码用 Fill 驱动" },
+    { "Type": "TextBlock", "Name": "操作看板状态灯文本", "Text": "已停止 · 待机", "X": 930, "Y": 48, "Width": 198, "Height": 24, "FontSize": 13, "Foreground": "#FF596579", "TextAlignment": "Right" },
+
+    { "Type": "Label", "Name": "操作看板标题1", "Text": "速度设定", "X": 44, "Y": 104, "Width": 228, "Height": 22, "FontSize": 13, "Foreground": "#FF596579" },
+    { "Type": "TextBlock", "Name": "操作看板速度值", "Text": "45 %", "X": 44, "Y": 126, "Width": 228, "Height": 48, "FontSize": 30, "FontWeight": "Bold", "Foreground": "#FF145DA0" },
+    { "Type": "Label", "Name": "操作看板标题2", "Text": "过程值（趋势当前值）", "X": 326, "Y": 104, "Width": 228, "Height": 22, "FontSize": 13, "Foreground": "#FF596579" },
+    { "Type": "TextBlock", "Name": "操作看板过程值", "Text": "45 %", "X": 326, "Y": 126, "Width": 228, "Height": 48, "FontSize": 30, "FontWeight": "Bold", "Foreground": "#FF6941C6" },
+    { "Type": "Label", "Name": "操作看板标题3", "Text": "模拟报警", "X": 608, "Y": 104, "Width": 228, "Height": 22, "FontSize": 13, "Foreground": "#FF596579" },
+    { "Type": "TextBlock", "Name": "操作看板报警值", "Text": "正常", "X": 608, "Y": 126, "Width": 228, "Height": 48, "FontSize": 30, "FontWeight": "Bold", "Foreground": "#FF1B7F3A" },
+    { "Type": "Label", "Name": "操作看板标题4", "Text": "设备运行", "X": 890, "Y": 104, "Width": 228, "Height": 22, "FontSize": 13, "Foreground": "#FF596579" },
+    { "Type": "TextBlock", "Name": "操作看板运行值", "Text": "停止", "X": 890, "Y": 126, "Width": 228, "Height": 48, "FontSize": 30, "FontWeight": "Bold", "Foreground": "#FFB54708" },
+
+    { "Type": "GroupBox", "Name": "操作区", "Text": "操作控制 · 仿真点位", "X": 24, "Y": 200, "Width": 555, "Height": 240, "Background": "#FFFFFFFF" },
+    { "Type": "TextBlock", "Name": "运行标签", "Text": "设备运行", "X": 44, "Y": 232, "Width": 140, "Height": 28, "FontSize": 15, "FontWeight": "SemiBold" },
+    { "Type": "ToggleButton", "Name": "运行开关", "Text": "停止", "IsChecked": false, "ClickHandler": "切换运行", "X": 250, "Y": 226, "Width": 180, "Height": 40, "ToolTip": "切换离线模拟的设备运行状态" },
+    { "Type": "TextBlock", "Name": "目标标签", "Text": "速度设定：45 %", "X": 44, "Y": 286, "Width": 230, "Height": 30, "FontSize": 15, "FontWeight": "SemiBold" },
+    { "Type": "RepeatButton", "Name": "减速按钮", "Text": "− 减速", "ClickHandler": "降低设定值", "RepeatButtonDelayMs": 350, "RepeatButtonIntervalMs": 120, "X": 44, "Y": 330, "Width": 120, "Height": 38, "ToolTip": "按住可连续降低速度设定" },
+    { "Type": "RepeatButton", "Name": "加速按钮", "Text": "+ 加速", "ClickHandler": "提高设定值", "RepeatButtonDelayMs": 350, "RepeatButtonIntervalMs": 120, "X": 180, "Y": 330, "Width": 120, "Height": 38, "ToolTip": "按住可连续提高速度设定" },
+    { "Type": "ScrollBar", "Name": "速度设定", "Minimum": 0, "Maximum": 100, "Value": 45, "RangeOrientation": "Horizontal", "CustomEventName": "ValueChanged", "CustomEventHandler": "刷新设定读数", "X": 44, "Y": 386, "Width": 500, "Height": 28, "ToolTip": "拖动滚动条调整 0–100% 速度设定" },
+
+    { "Type": "GroupBox", "Name": "报警区", "Text": "报警与确认", "X": 595, "Y": 200, "Width": 561, "Height": 240, "Background": "#FFFFFFFF" },
+    { "Type": "TextBlock", "Name": "报警标签", "Text": "模拟报警状态", "X": 615, "Y": 232, "Width": 180, "Height": 28, "FontSize": 15, "FontWeight": "SemiBold" },
+    { "Type": "ToggleButton", "Name": "报警开关", "Text": "正常", "IsChecked": false, "ClickHandler": "切换模拟报警", "X": 850, "Y": 226, "Width": 190, "Height": 40, "ToolTip": "只切换本地模拟报警状态" },
+    { "Type": "Button", "Name": "确认报警按钮", "Text": "确认并复位报警", "ClickHandler": "确认报警", "X": 615, "Y": 286, "Width": 190, "Height": 40, "Background": "#FF1769AA", "Foreground": "#FFFFFFFF" },
+    { "Type": "Expander", "Name": "报警详情", "Text": "报警详情与安全提示", "Items": "报警确认前先核对模拟点位。\n本案例不代表真实联锁逻辑。", "IsExpanded": true, "X": 615, "Y": 340, "Width": 500, "Height": 80 },
+
+    { "Type": "TextBlock", "Name": "操作看板进度标题", "Text": "速度设定比例（进度条由 EPL 代码驱动）", "X": 24, "Y": 456, "Width": 555, "Height": 22, "FontSize": 13, "Foreground": "#FF596579" },
+    { "Type": "ProgressBar", "Name": "操作看板速度进度", "Minimum": 0, "Maximum": 100, "Value": 45, "X": 24, "Y": 482, "Width": 555, "Height": 18, "ToolTip": "速度设定百分比" },
+    { "Type": "TextBlock", "Name": "当前读数", "Text": "过程值：45 %", "X": 24, "Y": 514, "Width": 300, "Height": 30, "FontSize": 16, "FontWeight": "SemiBold", "Foreground": "#FF2457A6" },
+    { "Type": "TextBlock", "Name": "教学提示", "Text": "提示：RepeatButton 按住会重复触发；ScrollBar.ValueChanged 会在拖动时刷新读数。", "X": 24, "Y": 552, "Width": 555, "Height": 44, "FontSize": 12, "Background": "#FFEAF3FB", "Padding": 8, "TextWrapping": "Wrap" },
+    { "Type": "TrendChart", "Name": "操作看板过程趋势", "TrendSeriesName": "速度设定", "TrendUnit": "%", "Minimum": 0, "Maximum": 100, "TrendTimeWindowSeconds": 30, "TrendValueTickInterval": 20, "TrendTimeTickIntervalSeconds": 5, "TrendStrokeDashArray": "solid", "TrendGridColor": "#FFE7ECF2", "TrendAxisColor": "#FF667085", "TrendPlotBackground": "#FFFBFCFE", "TrendBorderColor": "#FFE4E7EC", "TrendShowLegend": false, "X": 595, "Y": 456, "Width": 561, "Height": 164, "Foreground": "#FF145DA0", "Background": "#FFFFFFFF", "StrokeThickness": 3, "ToolTip": "速度设定趋势：每次刷新用 AddPoint 追加样本，KPI 读取 CurrentValue" },
+
+    { "Type": "TextBlock", "Name": "安全说明", "Text": "安全边界：所有开关、速度和报警均为内存中的演示状态。禁止将此案例直接用于真实设备操作。", "X": 24, "Y": 628, "Width": 1132, "Height": 38, "FontSize": 12, "Foreground": "#FF8A341A", "Background": "#FFFFF2E8", "Padding": 8, "TextWrapping": "Wrap" },
+    { "Type": "TextBlock", "Name": "操作看板提示条", "Text": "模拟报警待确认（本地状态，非真实设备报警）。", "IsVisible": false, "X": 24, "Y": 672, "Width": 1132, "Height": 22, "FontSize": 12, "Foreground": "#FFB42318", "Background": "#FFFDF3F2", "Padding": 4, "TextWrapping": "Wrap" },
+    { "Type": "MultilineTextBox", "Name": "操作看板日志", "Text": "看板日志：等待操作。", "IsReadOnly": true, "X": 24, "Y": 700, "Width": 690, "Height": 86, "FontSize": 12, "TextWrapping": "Wrap", "Background": "#FF0F1C2E", "Foreground": "#FFD6E2F0" },
+    { "Type": "ListView", "Name": "操作看板状态列表", "X": 728, "Y": 700, "Width": 428, "Height": 86, "ToolTip": "由 EPL 在刷新读数时构建状态摘要并写入 数据源" },
+    { "Type": "StatusBar", "Name": "设备状态栏", "Items": "离线仿真就绪;设定值 45 %;报警：无", "X": 24, "Y": 798, "Width": 1132, "Height": 32 }
+  ]
+}

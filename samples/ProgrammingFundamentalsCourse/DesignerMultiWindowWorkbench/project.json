@@ -1,0 +1,10 @@
+{
+  "Name": "C# 设计器案例：多窗体导航与传参",
+  "Version": "1.0.0",
+  "OutputType": "window",
+  "Language": "csharp",
+  "TargetFramework": "net8.0",
+  "EntryFile": "Program.cs",
+  "FormNames": ["LoginForm", "MainForm", "DetailForm"],
+  "MainFormName": "LoginForm"
+}

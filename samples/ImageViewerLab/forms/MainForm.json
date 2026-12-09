@@ -1,0 +1,29 @@
+{
+  "Name": "MainForm",
+  "Title": "本地图片浏览与缩放实训 · Image Stretch 对比",
+  "Width": 1120,
+  "Height": 760,
+  "MinWidth": 980,
+  "MinHeight": 680,
+  "Background": "#FFF3F6FA",
+  "LoadedHandler": "初始化",
+  "Controls": [
+    { "Type": "Label", "Name": "标题", "Text": "本地图片浏览与缩放实训", "X": 28, "Y": 18, "Width": 760, "Height": 42, "FontSize": 27, "FontWeight": "Bold", "Foreground": "#FF172B45" },
+    { "Type": "TextBlock", "Name": "说明", "Text": "选择一张本地图片，在同一尺寸视口中比较 None、Uniform 与 UniformToFill 三种显示方式。图片只在本机读取。", "X": 32, "Y": 64, "Width": 1040, "Height": 38, "FontSize": 14, "TextWrapping": "Wrap", "Foreground": "#FF596579" },
+    { "Type": "Label", "Name": "路径标签", "Text": "图片路径：", "X": 30, "Y": 118, "Width": 100, "Height": 32 },
+    { "Type": "TextBox", "Name": "图片路径", "Text": "", "X": 125, "Y": 114, "Width": 730, "Height": 36, "ToolTip": "选择本地图片后显示完整路径，也可以粘贴本地文件路径" },
+    { "Type": "Button", "Name": "选择图片按钮", "Text": "选择图片…", "ClickHandler": "选择图片", "X": 870, "Y": 112, "Width": 125, "Height": 40, "Background": "#FF175CD3", "Foreground": "#FFFFFFFF" },
+    { "Type": "Button", "Name": "加载图片按钮", "Text": "加载 / 刷新", "ClickHandler": "加载图片", "X": 1005, "Y": 112, "Width": 100, "Height": 40 },
+    { "Type": "TextBlock", "Name": "预览标题一", "Text": "None · 保持原始尺寸", "X": 35, "Y": 178, "Width": 330, "Height": 30, "FontSize": 16, "FontWeight": "SemiBold", "Foreground": "#FF2457A6" },
+    { "Type": "Border", "Name": "原始预览边框", "X": 35, "Y": 214, "Width": 330, "Height": 330, "BorderThickness": 1, "Foreground": "#FFB8C6D9", "Background": "#FFFFFFFF" },
+    { "Type": "Image", "Name": "原始尺寸预览", "Text": "", "ParentName": "原始预览边框", "ImageStretch": "None", "ImageStretchDirection": "DownOnly", "Width": 330, "Height": 330, "ToolTip": "None：不拉伸图像，按像素尺寸显示" },
+    { "Type": "TextBlock", "Name": "预览标题二", "Text": "Uniform · 完整显示并保留比例", "X": 395, "Y": 178, "Width": 330, "Height": 30, "FontSize": 16, "FontWeight": "SemiBold", "Foreground": "#FF2457A6" },
+    { "Type": "Border", "Name": "完整预览边框", "X": 395, "Y": 214, "Width": 330, "Height": 330, "BorderThickness": 1, "Foreground": "#FFB8C6D9", "Background": "#FFFFFFFF" },
+    { "Type": "Image", "Name": "完整预览", "Text": "", "ParentName": "完整预览边框", "ImageStretch": "Uniform", "ImageStretchDirection": "Both", "Width": 330, "Height": 330, "ToolTip": "Uniform：整张图完整显示，可能留白" },
+    { "Type": "TextBlock", "Name": "预览标题三", "Text": "UniformToFill · 填满并裁切", "X": 755, "Y": 178, "Width": 330, "Height": 30, "FontSize": 16, "FontWeight": "SemiBold", "Foreground": "#FF2457A6" },
+    { "Type": "Border", "Name": "填充预览边框", "X": 755, "Y": 214, "Width": 330, "Height": 330, "BorderThickness": 1, "Foreground": "#FFB8C6D9", "Background": "#FFFFFFFF" },
+    { "Type": "Image", "Name": "填充预览", "Text": "", "ParentName": "填充预览边框", "ImageStretch": "UniformToFill", "ImageStretchDirection": "Both", "Width": 330, "Height": 330, "ToolTip": "UniformToFill：保持比例并填满视口，超出部分会裁切" },
+    { "Type": "TextBlock", "Name": "状态", "Text": "请选择本机图片开始。", "X": 32, "Y": 572, "Width": 1050, "Height": 42, "Background": "#FFEAF3FB", "Padding": 8, "TextWrapping": "Wrap", "Foreground": "#FF344054" },
+    { "Type": "TextBlock", "Name": "教学提示", "Text": "动手观察：试试横向全景图、正方形图片和高分辨率图片。None 可能超出视口；Uniform 保留整幅画面；UniformToFill 会裁掉边缘。图片文件必须是本地可读文件。", "X": 32, "Y": 632, "Width": 1050, "Height": 58, "Background": "#FFFFF2E8", "Padding": 8, "TextWrapping": "Wrap", "Foreground": "#FF8A341A" }
+  ]
+}

@@ -1,0 +1,150 @@
+{
+  "Name": "文件选择Lab",
+  "Title": "文件选择：真实对话框 + 白名单 + 1 MiB 上限",
+  "Width": 1000,
+  "Height": 720,
+  "Background": "#FFF7F9FC",
+  "Controls": [
+    {
+      "Type": "Label",
+      "Name": "桌选标题",
+      "X": 28,
+      "Y": 16,
+      "Width": 940,
+      "Height": 42,
+      "Text": "文件选择",
+      "FontSize": 26,
+      "Foreground": "#FF172B45",
+      "FontWeight": "Bold"
+    },
+    {
+      "Type": "TextBlock",
+      "Name": "桌选说明",
+      "X": 32,
+      "Y": 64,
+      "Width": 930,
+      "Height": 40,
+      "Text": "用真实“打开文件对话框”选择文件，校验扩展名白名单与 1 MiB 大小上限；只读校验，不修改文件。",
+      "FontSize": 13,
+      "Foreground": "#FF596579",
+      "TextWrapping": "Wrap"
+    },
+    {
+      "Type": "Button",
+      "Name": "桌选键0",
+      "X": 32,
+      "Y": 112,
+      "Width": 220,
+      "Height": 40,
+      "Text": "打开文件对话框…",
+      "ClickHandler": "桌选对话框",
+      "Background": "#FF145DA0",
+      "Foreground": "#FFFFFFFF"
+    },
+    {
+      "Type": "Label",
+      "Name": "桌选路径签",
+      "X": 32,
+      "Y": 170,
+      "Width": 150,
+      "Height": 30,
+      "Text": "已选路径",
+      "FontSize": 13
+    },
+    {
+      "Type": "TextBox",
+      "Name": "桌选路径",
+      "X": 32,
+      "Y": 202,
+      "Width": 928,
+      "Height": 34,
+      "Text": ""
+    },
+    {
+      "Type": "TextBlock",
+      "Name": "桌选大小",
+      "X": 32,
+      "Y": 248,
+      "Width": 928,
+      "Height": 28,
+      "Text": "大小：—",
+      "FontSize": 14,
+      "Foreground": "#FF172B45",
+      "TextWrapping": "Wrap"
+    },
+    {
+      "Type": "Label",
+      "Name": "桌选出签",
+      "X": 32,
+      "Y": 288,
+      "Width": 150,
+      "Height": 30,
+      "Text": "校验结果",
+      "FontSize": 13
+    },
+    {
+      "Type": "MultilineTextBox",
+      "Name": "桌选出",
+      "X": 32,
+      "Y": 320,
+      "Width": 928,
+      "Height": 170,
+      "Text": "",
+      "IsReadOnly": true
+    },
+    {
+      "Type": "Button",
+      "Name": "桌选键1",
+      "X": 32,
+      "Y": 514,
+      "Width": 168,
+      "Height": 40,
+      "Text": "校验当前路径",
+      "ClickHandler": "桌选校验",
+      "Background": "#FF145DA0",
+      "Foreground": "#FFFFFFFF"
+    },
+    {
+      "Type": "Button",
+      "Name": "桌选键2",
+      "X": 210,
+      "Y": 514,
+      "Width": 168,
+      "Height": 40,
+      "Text": "边界说明",
+      "ClickHandler": "桌选边界",
+      "Background": "#FF145DA0",
+      "Foreground": "#FFFFFFFF"
+    },
+    {
+      "Type": "Button",
+      "Name": "桌选键3",
+      "X": 388,
+      "Y": 514,
+      "Width": 168,
+      "Height": 40,
+      "Text": "返回总览",
+      "ClickHandler": "桌选返回",
+      "Background": "#FF145DA0",
+      "Foreground": "#FFFFFFFF"
+    },
+    {
+      "Type": "TextBlock",
+      "Name": "桌选状态",
+      "X": 32,
+      "Y": 660,
+      "Width": 930,
+      "Height": 30,
+      "Text": "就绪",
+      "FontSize": 13,
+      "Foreground": "#FF145DA0",
+      "TextWrapping": "Wrap"
+    },
+    {
+      "Type": "FileManager",
+      "Name": "桌选工作区",
+      "FileManagerRootDirectory": "DesktopInteractionData"
+    }
+  ],
+  "LoadedHandler": "文件选择Lab_InitializeWindow"
+}

@@ -1,0 +1,200 @@
+{
+  "Name": "OpcFinsLab",
+  "Title": "OPC UA 节点与 FINS 帧（含未实现项补齐）",
+  "Width": 1000,
+  "Height": 720,
+  "Background": "#FFF7F9FC",
+  "Controls": [
+    {
+      "Type": "Label",
+      "Name": "点标题",
+      "X": 28,
+      "Y": 16,
+      "Width": 940,
+      "Height": 42,
+      "Text": "OPC UA 节点与 FINS 帧（含未实现项补齐）",
+      "FontSize": 25,
+      "FontWeight": "Bold",
+      "Foreground": "#FF172B45"
+    },
+    {
+      "Type": "TextBlock",
+      "Name": "点说明",
+      "X": 32,
+      "Y": 64,
+      "Width": 930,
+      "Height": 40,
+      "Text": "校验 OPC UA 节点 ID、拆解 FINS 命令帧，并补齐原 OmronFinsDemo 明确标注未实现的字符串读写计划、批量历史表与实时性能统计表。",
+      "FontSize": 13,
+      "Foreground": "#FF596579",
+      "TextWrapping": "Wrap"
+    },
+    {
+      "Type": "Label",
+      "Name": "点签0",
+      "X": 32,
+      "Y": 118,
+      "Width": 150,
+      "Height": 30,
+      "Text": "OPC UA 节点"
+    },
+    {
+      "Type": "TextBox",
+      "Name": "点入0",
+      "X": 188,
+      "Y": 114,
+      "Width": 330,
+      "Height": 34,
+      "Text": "ns=2;s=Line1.Temperature",
+      "InputMaxLength": 200
+    },
+    {
+      "Type": "Label",
+      "Name": "点签1",
+      "X": 32,
+      "Y": 164,
+      "Width": 150,
+      "Height": 30,
+      "Text": "FINS 命令"
+    },
+    {
+      "Type": "TextBox",
+      "Name": "点入1",
+      "X": 188,
+      "Y": 160,
+      "Width": 330,
+      "Height": 34,
+      "Text": "0101",
+      "InputMaxLength": 200
+    },
+    {
+      "Type": "Label",
+      "Name": "点签2",
+      "X": 32,
+      "Y": 210,
+      "Width": 150,
+      "Height": 30,
+      "Text": "起始地址"
+    },
+    {
+      "Type": "TextBox",
+      "Name": "点入2",
+      "X": 188,
+      "Y": 206,
+      "Width": 330,
+      "Height": 34,
+      "Text": "D100",
+      "InputMaxLength": 200
+    },
+    {
+      "Type": "Label",
+      "Name": "点签3",
+      "X": 32,
+      "Y": 256,
+      "Width": 150,
+      "Height": 30,
+      "Text": "读取字数"
+    },
+    {
+      "Type": "TextBox",
+      "Name": "点入3",
+      "X": 188,
+      "Y": 252,
+      "Width": 330,
+      "Height": 34,
+      "Text": "8",
+      "InputMaxLength": 200
+    },
+    {
+      "Type": "Label",
+      "Name": "点结果签",
+      "X": 32,
+      "Y": 308,
+      "Width": 150,
+      "Height": 30,
+      "Text": "运行结果"
+    },
+    {
+      "Type": "MultilineTextBox",
+      "Name": "点输出",
+      "X": 32,
+      "Y": 340,
+      "Width": 928,
+      "Height": 190,
+      "Text": "",
+      "IsReadOnly": true
+    },
+    {
+      "Type": "Button",
+      "Name": "点键0",
+      "X": 32,
+      "Y": 544,
+      "Width": 168,
+      "Height": 40,
+      "Text": "校验节点 ID",
+      "ClickHandler": "点校验节点",
+      "Background": "#FF145DA0",
+      "Foreground": "#FFFFFFFF"
+    },
+    {
+      "Type": "Button",
+      "Name": "点键1",
+      "X": 210,
+      "Y": 544,
+      "Width": 168,
+      "Height": 40,
+      "Text": "解析 FINS 帧",
+      "ClickHandler": "点解析帧",
+      "Background": "#FF145DA0",
+      "Foreground": "#FFFFFFFF"
+    },
+    {
+      "Type": "Button",
+      "Name": "点键2",
+      "X": 388,
+      "Y": 544,
+      "Width": 168,
+      "Height": 40,
+      "Text": "补齐未实现项",
+      "ClickHandler": "点补齐未实现",
+      "Background": "#FF145DA0",
+      "Foreground": "#FFFFFFFF"
+    },
+    {
+      "Type": "Button",
+      "Name": "点键3",
+      "X": 566,
+      "Y": 544,
+      "Width": 168,
+      "Height": 40,
+      "Text": "清空",
+      "ClickHandler": "点清空",
+      "Background": "#FF145DA0",
+      "Foreground": "#FFFFFFFF"
+    },
+    {
+      "Type": "TextBlock",
+      "Name": "点状态",
+      "X": 32,
+      "Y": 660,
+      "Width": 930,
+      "Height": 30,
+      "Text": "就绪",
+      "FontSize": 13,
+      "Foreground": "#FF145DA0",
+      "TextWrapping": "Wrap"
+    },
+    {
+      "Type": "Button",
+      "Name": "点键返",
+      "X": 32,
+      "Y": 620,
+      "Width": 168,
+      "Height": 40,
+      "Text": "返回总览",
+      "ClickHandler": "点返回总览",
+      "Background": "#FF475467",
+      "Foreground": "#FFFFFFFF"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "Name": "MainForm",
+  "Title": "设计器案例：多语言与区域格式",
+  "Width": 560, "Height": 400, "MinWidth": 520, "MinHeight": 360,
+  "ResizeMode": "NoResize", "Background": "#FFF8F9FB",
+  "Controls": [
+    { "Type": "Label", "Name": "标题", "Text": "多语言与区域格式", "X": 24, "Y": 18, "Width": 480, "Height": 36, "FontSize": 20, "IsTabStop": false },
+    { "Type": "TextBlock", "Name": "说明", "Text": "界面文本来自 C# 资源字典，不由设计器硬编码；金额与 UTC 时间按区域格式显示。", "X": 24, "Y": 60, "Width": 500, "Height": 40, "FontSize": 13, "IsTabStop": false },
+    { "Type": "Label", "Name": "语言标签", "Text": "界面语言", "X": 24, "Y": 116, "Width": 100, "Height": 28, "FontSize": 13, "IsTabStop": false },
+    { "Type": "ComboBox", "Name": "语言选择", "Text": "", "Items": "中文|English", "X": 130, "Y": 114, "Width": 160, "Height": 30, "FontSize": 13 },
+    { "Type": "Button", "Name": "应用按钮", "Text": "应用语言", "ClickHandler": "应用语言", "X": 306, "Y": 112, "Width": 120, "Height": 34, "FontSize": 13 },
+    { "Type": "Label", "Name": "金额标签", "Text": "示例金额", "X": 24, "Y": 168, "Width": 100, "Height": 28, "FontSize": 13, "IsTabStop": false },
+    { "Type": "TextBlock", "Name": "金额文本", "Text": "1,234.50 CNY", "X": 130, "Y": 170, "Width": 300, "Height": 28, "FontSize": 14, "IsTabStop": false },
+    { "Type": "Label", "Name": "时间标签", "Text": "UTC 时间", "X": 24, "Y": 210, "Width": 100, "Height": 28, "FontSize": 13, "IsTabStop": false },
+    { "Type": "TextBlock", "Name": "时间文本", "Text": "2026-01-01 00:00:00 UTC", "X": 130, "Y": 212, "Width": 340, "Height": 28, "FontSize": 14, "IsTabStop": false },
+    { "Type": "TextBlock", "Name": "提示", "Text": "数字格式与 UTC 显示由 LocalizationRules 决定；比较 CultureInfo.InvariantCulture 的差异。", "X": 24, "Y": 254, "Width": 500, "Height": 40, "FontSize": 13, "IsTabStop": false },
+    { "Type": "StatusBar", "Name": "状态栏", "Text": "就绪：选择语言后点击应用。", "X": 0, "Y": 336, "Width": 560, "Height": 28, "FontSize": 12, "IsTabStop": false }
+  ]
+}

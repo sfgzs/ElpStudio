@@ -1,0 +1,8 @@
+{
+  "Name": "C# 委托、Lambda 与事件：从语法到设计器按钮",
+  "Version": "1.0.0",
+  "OutputType": "console",
+  "Language": "csharp",
+  "TargetFramework": "net8.0",
+  "EntryFile": "Program.cs"
+}

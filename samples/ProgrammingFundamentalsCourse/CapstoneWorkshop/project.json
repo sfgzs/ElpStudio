@@ -1,0 +1,18 @@
+{
+  "Name": "C# 综合实训：离线维修工单",
+  "Version": "1.0.0",
+  "OutputType": "console",
+  "Language": "csharp",
+  "TargetFramework": "net8.0",
+  "EntryFile": "Program.cs",
+  "NuGetPackages": [
+    {
+      "Id": "Microsoft.Data.Sqlite",
+      "Version": "8.0.34"
+    },
+    {
+      "Id": "Microsoft.Extensions.Hosting",
+      "Version": "10.0.15"
+    }
+  ]
+}

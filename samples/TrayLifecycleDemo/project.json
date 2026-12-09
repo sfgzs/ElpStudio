@@ -1,0 +1,11 @@
+{
+  "Name": "TrayLifecycleDemo",
+  "Version": "1.2.0",
+  "OutputType": "window",
+  "Language": "epl",
+  "EntryFile": "main.e",
+  "FormNames": [
+    "MainForm"
+  ],
+  "MainFormName": "MainForm"
+}

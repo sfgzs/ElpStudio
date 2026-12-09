@@ -1,0 +1,27 @@
+{
+  "Name": "MainForm",
+  "Title": "WebSocket 长连接服务端实训",
+  "Width": 940,
+  "Height": 690,
+  "LoadedHandler": "初始化",
+  "Controls": [
+    { "Type": "Label", "Name": "标题", "Text": "WebSocket 长连接服务端", "X": 28, "Y": 18, "Width": 720, "Height": 42, "FontSize": 26, "FontWeight": "SemiBold", "Foreground": "#FF17324D" },
+    { "Type": "TextBlock", "Name": "说明", "Text": "本案例让服务端和客户端在同一应用中通过 127.0.0.1 回环连接。按 01→05 顺序点击即可观察启动、连接、收发和关闭。网络操作同步执行，会暂时阻塞界面。", "X": 32, "Y": 68, "Width": 870, "Height": 52, "TextWrapping": "Wrap", "Foreground": "#FF526477" },
+    { "Type": "GroupBox", "Name": "服务端区", "Text": "01 · 服务端监听", "X": 24, "Y": 132, "Width": 890, "Height": 142 },
+    { "Type": "TextBlock", "Name": "服务端配置说明", "Text": "选择设计器中的“服务端”组件配置 IPv4 地址、端口与超时。默认只监听 127.0.0.1；绑定 0.0.0.0 会向所有网卡开放。", "X": 44, "Y": 176, "Width": 570, "Height": 54, "TextWrapping": "Wrap" },
+    { "Type": "Button", "Name": "启动服务", "Text": "启动监听", "ClickHandler": "启动服务端", "X": 620, "Y": 178, "Width": 94, "Height": 38, "Background": "#FF176B87", "Foreground": "#FFFFFFFF" },
+    { "Type": "Button", "Name": "处理请求", "Text": "接收并回复", "ClickHandler": "处理请求", "X": 718, "Y": 178, "Width": 104, "Height": 38 },
+    { "Type": "Button", "Name": "停止服务", "Text": "停止", "ClickHandler": "停止服务端", "X": 826, "Y": 178, "Width": 70, "Height": 38 },
+    { "Type": "GroupBox", "Name": "客户端区", "Text": "02 · 客户端连接与消息", "X": 24, "Y": 290, "Width": 890, "Height": 190 },
+    { "Type": "TextBlock", "Name": "客户端说明", "Text": "客户端组件配置为 ws://127.0.0.1:19094/。启动服务端后先连接，再发送消息；服务端接收并回复后，客户端读取回复。", "X": 44, "Y": 332, "Width": 590, "Height": 54, "TextWrapping": "Wrap" },
+    { "Type": "Button", "Name": "连接客户端", "Text": "连接", "ClickHandler": "连接客户端", "X": 680, "Y": 338, "Width": 96, "Height": 36 },
+    { "Type": "Button", "Name": "发送请求", "Text": "发送请求", "ClickHandler": "发送请求", "X": 780, "Y": 338, "Width": 116, "Height": 36 },
+    { "Type": "MultilineTextBox", "Name": "请求内容", "Text": "设备A|温度=23.5", "X": 44, "Y": 398, "Width": 590, "Height": 58, "TextWrapping": "Wrap" },
+    { "Type": "Button", "Name": "读取回复", "Text": "读取回复", "ClickHandler": "读取回复", "X": 680, "Y": 406, "Width": 96, "Height": 36 },
+    { "Type": "Button", "Name": "断开客户端", "Text": "断开", "ClickHandler": "断开客户端", "X": 780, "Y": 406, "Width": 116, "Height": 36 },
+    { "Type": "GroupBox", "Name": "日志区", "Text": "03 · 控制台输出", "X": 24, "Y": 496, "Width": 890, "Height": 138 },
+    { "Type": "MultilineTextBox", "Name": "运行日志", "Text": "尚未启动。", "X": 44, "Y": 536, "Width": 850, "Height": 76, "IsReadOnly": true, "TextWrapping": "Wrap" },
+    { "Type": "WebSocketServer", "Name": "服务端", "WebSocketServerBindAddress": "127.0.0.1", "WebSocketServerPort": 19094, "WebSocketServerTimeoutMs": 5000 },
+    { "Type": "WebSocketClient", "Name": "客户端", "WebSocketUrl": "ws://127.0.0.1:19094/", "WebSocketTimeoutMs": 5000 }
+  ]
+}

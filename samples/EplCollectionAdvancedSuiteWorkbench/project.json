@@ -1,0 +1,15 @@
+{
+  "Name": "EplCollectionAdvancedSuiteWorkbench",
+  "Version": "1.0.0",
+  "OutputType": "window",
+  "Language": "epl",
+  "EntryFile": "main.e",
+  "FormNames": [
+    "MainForm",
+    "自定义排序Lab",
+    "字典遍历与TryGetValueLab",
+    "去重统计Lab",
+    "遍历删除边界Lab"
+  ],
+  "MainFormName": "MainForm"
+}

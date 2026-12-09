@@ -1,0 +1,12 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!-- 语言服务层：词法/语法/AST/转译/编译协议 DTO。纯 net8.0，不依赖 WPF 与 Roslyn（Roslyn 在 CompilerHost 侧）。-->
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <RootNamespace>EplStudio.Language</RootNamespace>
+    <LangVersion>12</LangVersion>
+  </PropertyGroup>
+
+</Project>

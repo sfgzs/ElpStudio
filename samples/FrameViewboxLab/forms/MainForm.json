@@ -1,0 +1,33 @@
+{
+  "Name": "MainForm",
+  "Title": "Frame、Viewbox、Canvas 与 Separator 容器实训",
+  "Width": 1060,
+  "Height": 720,
+  "MinWidth": 940,
+  "MinHeight": 640,
+  "Background": "#FFF3F6FA",
+  "LoadedHandler": "初始化",
+  "Controls": [
+    { "Type": "Label", "Name": "标题", "Text": "内容容器与画布定位实训", "X": 28, "Y": 18, "Width": 760, "Height": 42, "FontSize": 27, "FontWeight": "Bold", "Foreground": "#FF172B45" },
+    { "Type": "TextBlock", "Name": "副标题", "Text": "Frame 承载单页内容，Viewbox 等比缩放子内容，Canvas 用坐标定位，Separator 分隔区域。", "X": 32, "Y": 64, "Width": 980, "Height": 36, "FontSize": 14, "TextWrapping": "Wrap" },
+    { "Type": "TextBlock", "Name": "Frame标题", "Text": "Frame · 单内容容器", "X": 32, "Y": 120, "Width": 440, "Height": 30, "FontSize": 17, "FontWeight": "SemiBold", "Foreground": "#FF2457A6" },
+    { "Type": "Frame", "Name": "说明框架", "X": 32, "Y": 154, "Width": 440, "Height": 160 },
+    { "Type": "StackPanel", "Name": "框架内容", "ParentName": "说明框架", "Width": 410, "Height": 130 },
+    { "Type": "TextBlock", "Name": "框架文字", "Text": "Frame 通过 Content 承载一个根元素；需要多个内容时，把面板作为根元素。", "ParentName": "框架内容", "Width": 390, "Height": 54, "TextWrapping": "Wrap" },
+    { "Type": "Button", "Name": "框架按钮", "Text": "执行框架内命令", "ParentName": "框架内容", "ClickHandler": "框架命令", "Width": 180, "Height": 38 },
+    { "Type": "Separator", "Name": "横向分隔线", "X": 32, "Y": 334, "Width": 970, "Height": 8 },
+    { "Type": "TextBlock", "Name": "缩放标题", "Text": "Viewbox · 等比缩放内容", "X": 32, "Y": 358, "Width": 440, "Height": 30, "FontSize": 17, "FontWeight": "SemiBold", "Foreground": "#FF2457A6" },
+    { "Type": "Viewbox", "Name": "缩放容器", "X": 32, "Y": 394, "Width": 440, "Height": 210, "Background": "#FFFFFFFF" },
+    { "Type": "Border", "Name": "缩放卡片", "ParentName": "缩放容器", "Width": 300, "Height": 130, "BorderThickness": 2, "Foreground": "#FF78A9E8", "Background": "#FFEAF3FB" },
+    { "Type": "StackPanel", "Name": "缩放卡片内容", "ParentName": "缩放卡片", "Width": 270, "Height": 100 },
+    { "Type": "TextBlock", "Name": "缩放卡片标题", "Text": "固定设计尺寸", "ParentName": "缩放卡片内容", "Width": 240, "Height": 34, "FontSize": 18, "FontWeight": "Bold", "Foreground": "#FF2457A6" },
+    { "Type": "TextBlock", "Name": "缩放卡片正文", "Text": "Viewbox 会根据可用空间缩放整个子元素。", "ParentName": "缩放卡片内容", "Width": 240, "Height": 46, "TextWrapping": "Wrap" },
+    { "Type": "TextBlock", "Name": "Canvas标题", "Text": "Canvas · 使用坐标定位子项", "X": 520, "Y": 120, "Width": 460, "Height": 30, "FontSize": 17, "FontWeight": "SemiBold", "Foreground": "#FF2457A6" },
+    { "Type": "Canvas", "Name": "设备示意画布", "X": 520, "Y": 154, "Width": 480, "Height": 450, "Background": "#FFFFFFFF" },
+    { "Type": "Border", "Name": "设备底板", "ParentName": "设备示意画布", "X": 35, "Y": 44, "Width": 380, "Height": 300, "BorderThickness": 2, "Foreground": "#FF98A7B8", "Background": "#FFF8FAFC" },
+    { "Type": "Ellipse", "Name": "运行指示灯", "ParentName": "设备示意画布", "X": 78, "Y": 90, "Width": 64, "Height": 64, "Background": "#FF16A34A", "Foreground": "#FF166534", "ToolTip": "Shape 放置在 Canvas 坐标 78,90" },
+    { "Type": "TextBlock", "Name": "设备名称", "Text": "泵组 P-204", "ParentName": "设备示意画布", "X": 170, "Y": 98, "Width": 210, "Height": 38, "FontSize": 19, "FontWeight": "SemiBold" },
+    { "Type": "TextBlock", "Name": "坐标说明", "Text": "Canvas 子项的位置由 X / Y 坐标决定。", "ParentName": "设备示意画布", "X": 74, "Y": 230, "Width": 300, "Height": 42, "TextWrapping": "Wrap" },
+    { "Type": "TextBlock", "Name": "状态", "Text": "就绪：所有控件为本地界面演示。", "X": 32, "Y": 638, "Width": 970, "Height": 40, "Background": "#FFEAF3FB", "Padding": 8, "TextWrapping": "Wrap" }
+  ]
+}

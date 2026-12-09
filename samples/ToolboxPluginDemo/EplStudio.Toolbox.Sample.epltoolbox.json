@@ -1,0 +1,117 @@
+{
+  "schemaVersion": 1,
+  "id": "eplstudio.toolbox.samples",
+  "name": "星际专注任务控制台插件",
+  "version": "1.1.0",
+  "author": "EplStudio 示例",
+  "description": "用声明式控件预设搭建一个可运行的专注挑战控制台。",
+  "tools": [
+    {
+      "id": "start-focus",
+      "name": "发射专注按钮",
+      "type": "Button",
+      "category": "星际任务 / 操作",
+      "description": "启动或继续专注倒计时。",
+      "glyph": "🚀",
+      "text": "开始专注",
+      "width": 150,
+      "height": 44,
+      "usage": "在 ClickHandler 中绑定“开始专注”，计时器开始推进：\n\n子程序 开始专注() {\n    专注计时器.Start();\n    设置控件文本(\"任务状态\", \"专注推进中……\");\n}"
+    },
+    {
+      "id": "pause-focus",
+      "name": "暂停按钮",
+      "type": "Button",
+      "category": "星际任务 / 操作",
+      "description": "暂停当前专注或休息计时。",
+      "glyph": "Ⅱ",
+      "text": "暂停",
+      "width": 110,
+      "height": 44,
+      "usage": "将 ClickHandler 绑定为“暂停专注”：\n\n子程序 暂停专注() {\n    专注计时器.Stop();\n    设置控件文本(\"任务状态\", \"计时已暂停\");\n}"
+    },
+    {
+      "id": "new-mission",
+      "name": "随机任务按钮",
+      "type": "Button",
+      "category": "星际任务 / 操作",
+      "description": "轮换一条轻量任务提示，让示例更像一个可玩的任务面板。",
+      "glyph": "✦",
+      "text": "换个任务",
+      "width": 130,
+      "height": 44,
+      "usage": "将 ClickHandler 绑定为“切换任务”，在子程序中轮换任务卡文本。"
+    },
+    {
+      "id": "reset-mission",
+      "name": "重置按钮",
+      "type": "Button",
+      "category": "星际任务 / 操作",
+      "description": "停止计时并重新开始本轮挑战。",
+      "glyph": "↺",
+      "text": "重置挑战",
+      "width": 130,
+      "height": 44,
+      "usage": "将 ClickHandler 绑定为“重置挑战”，停止 Timer 并清理当前轮次状态。"
+    },
+    {
+      "id": "mission-card",
+      "name": "任务卡文本",
+      "type": "TextBlock",
+      "category": "星际任务 / 显示",
+      "description": "展示当前抽取到的太空站任务。",
+      "glyph": "✧",
+      "text": "任务：点击“换个任务”领取挑战",
+      "width": 460,
+      "height": 64,
+      "usage": "通过设置控件文本(\"{{name}}\", 任务描述) 更新任务卡。"
+    },
+    {
+      "id": "mission-status",
+      "name": "任务状态文本",
+      "type": "TextBlock",
+      "category": "星际任务 / 显示",
+      "description": "显示当前专注、休息、暂停或待机状态。",
+      "glyph": "◉",
+      "text": "等待指挥官启动任务",
+      "width": 460,
+      "height": 36,
+      "usage": "用设置控件文本(\"{{name}}\", 状态) 更新状态，也可用 控件文本(\"{{name}}\") 读取。"
+    },
+    {
+      "id": "countdown-display",
+      "name": "倒计时文本",
+      "type": "TextBlock",
+      "category": "星际任务 / 显示",
+      "description": "显示专注或休息阶段的剩余秒数。",
+      "glyph": "◷",
+      "text": "30 秒",
+      "width": 220,
+      "height": 72,
+      "usage": "在 Timer TickHandler 中更新：\n设置控件文本(\"{{name}}\", 剩余秒数 + \" 秒\");"
+    },
+    {
+      "id": "round-score",
+      "name": "完成轮数文本",
+      "type": "TextBlock",
+      "category": "星际任务 / 显示",
+      "description": "显示已完成的专注轮数。",
+      "glyph": "★",
+      "text": "已完成 0 轮",
+      "width": 220,
+      "height": 36,
+      "usage": "每完成一轮后更新：\n设置控件文本(\"{{name}}\", \"已完成 \" + 已完成轮数 + \" 轮\");"
+    },
+    {
+      "id": "focus-timer",
+      "name": "专注倒计时定时器",
+      "type": "Timer",
+      "category": "星际任务 / 不可视组件",
+      "description": "每秒推进倒计时；完成专注后自动进入短休息。",
+      "glyph": "◷",
+      "intervalMs": 1000,
+      "usage": "将 TickHandler 绑定为“每秒推进”，在开始按钮中启动、暂停按钮中停止。窗体关闭时由 IDE 自动释放定时器。\n\n{{name}}.Start();\n{{name}}.Stop();",
+      "codeTemplate": "子程序 开始专注() {\\n    {{name}}.Start();\\n}\\n\\n子程序 暂停专注() {\\n    {{name}}.Stop();\\n}\\n\\n子程序 每秒推进() {\\n    ' 更新倒计时和任务状态$\\n}"
+    }
+  ]
+}

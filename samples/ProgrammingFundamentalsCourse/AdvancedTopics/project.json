@@ -1,0 +1,8 @@
+{
+  "Name": "C# 进阶：泛型、LINQ 与异步",
+  "Version": "1.0.0",
+  "OutputType": "console",
+  "Language": "csharp",
+  "TargetFramework": "net8.0",
+  "EntryFile": "Program.cs"
+}
