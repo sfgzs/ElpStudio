@@ -14,3 +14,4 @@ samples/*/bin/
 /session-state/
 *.log
 *.l0g
+/.git.sha1-backup/

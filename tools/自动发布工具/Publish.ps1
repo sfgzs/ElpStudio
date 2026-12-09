@@ -202,7 +202,7 @@ function Set-GitHubConfigInJson {
 }
 
 function Get-GitIgnoreAdditions {
-    return @('/artifacts/', '/bin-verify/', '/.workbuddy/', '/.memsearch/', '/session-state/', '*.log', '*.l0g')
+    return @('/artifacts/', '/bin-verify/', '/.workbuddy/', '/.memsearch/', '/session-state/', '*.log', '*.l0g', '/.git.sha1-backup/')
 }
 
 function Add-GitIgnoreRules {
@@ -285,7 +285,23 @@ function Ensure-LocalGit {
     Invoke-Git @('config', 'user.email', "$Login@users.noreply.github.com") | Out-Null
     Invoke-Git @('config', 'core.autocrlf', 'false') | Out-Null
     Invoke-Git @('remote', 'remove', 'origin') -AllowFailure | Out-Null
-    Invoke-Git @('remote', 'add', 'origin', "https://github.com/$($Context.Owner)/$($Context.Repo).git") | Out-Null
+    $originUrl = "https://github.com/$($Context.Owner)/$($Context.Repo).git"
+    Invoke-Git @('remote', 'add', 'origin', $originUrl) | Out-Null
+
+    # GitHub 仓库可能使用 SHA-256 对象格式；本地默认 SHA-1 会报 mismatched algorithms。
+    $probe = Invoke-Git @('ls-remote', 'origin', 'HEAD') -AllowFailure
+    if ($probe -match 'mismatched algorithms') {
+        Write-Log '检测到远程仓库使用 SHA-256 对象格式，正在重建本地仓库…' 'Warn'
+        $bak = Join-Path $script:RepoRoot '.git.sha1-backup'
+        if (Test-Path -LiteralPath $bak) { Remove-Item -LiteralPath $bak -Recurse -Force }
+        Move-Item -LiteralPath (Join-Path $script:RepoRoot '.git') -Destination $bak
+        Invoke-Git @('init', '--object-format=sha256') | Out-Null
+        Invoke-Git @('config', 'user.name', $Login) | Out-Null
+        Invoke-Git @('config', 'user.email', "$Login@users.noreply.github.com") | Out-Null
+        Invoke-Git @('config', 'core.autocrlf', 'false') | Out-Null
+        Invoke-Git @('remote', 'add', 'origin', $originUrl) | Out-Null
+        Write-Log '已切换到 SHA-256；旧仓库备份在 .git.sha1-backup' 'Ok'
+    }
 
     $ignore = Get-Content -LiteralPath $script:GitIgnore -Raw -Encoding UTF8
     $updated = Add-GitIgnoreRules -Content $ignore
@@ -326,6 +342,11 @@ function Start-FirstSetup {
         Write-Log '工作区没有需要提交的新文件。'
     }
     Invoke-Git @('branch', '-M', 'main') | Out-Null
+    Invoke-Git @('fetch', 'origin', 'main') -AllowFailure | Out-Null
+    $remoteHead = Invoke-Git @('rev-parse', '--verify', 'origin/main') -AllowFailure
+    if ($remoteHead -match '^[0-9a-f]{40,64}$') {
+        Invoke-Git @('merge', 'origin/main', '--allow-unrelated-histories', '-m', 'Merge remote repository content') | Out-Null
+    }
     Invoke-Git @('push', (Get-PushUrl $ctx), 'main') | Out-Null
     Write-Log '===== 首次设置完成！以后只需点【一键发布新版本】 =====' 'Ok'
     [System.Windows.Forms.MessageBox]::Show(
