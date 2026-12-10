@@ -76,36 +76,11 @@ PLC.超时 = 3000;
 结束如果
 ```
 
-## Architecture
-
-EPL is compiled, not interpreted: source → lexer/parser → AST → C# → Roslyn → .NET binary. The compiler runs in a **separate host process**, so broken user code cannot take the IDE down.
-
-| Module | Responsibility |
-| --- | --- |
-| `EplStudio.App` | IDE shell: designer, editor, debugger, property grid, update window (WPF) |
-| `EplStudio.Language` | EPL lexer, parser, AST, C# transpiler, diagnostics |
-| `EplStudio.Runtime` | Runtime library: protocol stacks, database, charts, file and OS helpers |
-| `EplStudio.CompilerHost` | Isolated compiler host process (net11) |
-| `EplStudio.Update` | Self-update: release parsing, SemVer comparison, download verification, install script |
-| `EplStudio.Setup` | Installer: payload packing, extraction, shortcuts, uninstall |
-| `EplStudio.Cli` | Command-line build/diagnostics entry point |
-| `EplStudio.Tests` | Unit and end-to-end tests |
-
-## Build & publish
-
-```bash
-dotnet build src/EplStudio.App/EplStudio.App.csproj -c Release
-dotnet publish src/EplStudio.App/EplStudio.App.csproj -c Release -r win-x64 --self-contained true -o out
-tools/自动发布工具/Publish.ps1 -PublishVersion 0.2.0
-```
-
-`src/Version.props` is the single source of version truth (SemVer 2.0): assembly version, file version, installer version and release tag all follow it.
-
 ## Updating
 
-- Latest version is chosen by **SemVer**, not by publish date: the client fetches the release list and picks the highest stable version.
-- Downloads are verified against the release asset's `sha256:` digest.
-- Releases are created as drafts, assets are uploaded, then the release is published — users never see a release without packages.
+Open **Help → Check for updates**: the app downloads and installs new versions for you, keeping your projects and settings.
+
+Versions follow semantic versioning (e.g. `0.2.0`), and every release title includes its publish date so you can see at a glance which build is newer.
 
 ## License
 
