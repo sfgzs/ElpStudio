@@ -96,7 +96,7 @@ EPL is compiled, not interpreted: source → lexer/parser → AST → C# → Ros
 ```bash
 dotnet build src/EplStudio.App/EplStudio.App.csproj -c Release
 dotnet publish src/EplStudio.App/EplStudio.App.csproj -c Release -r win-x64 --self-contained true -o out
-tools/自动发布工具/Publish.ps1 -PublishVersion 0.1.11
+tools/自动发布工具/Publish.ps1 -PublishVersion 0.2.0
 ```
 
 `src/Version.props` is the single source of version truth (SemVer 2.0): assembly version, file version, installer version and release tag all follow it.
