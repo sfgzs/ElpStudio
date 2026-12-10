@@ -130,7 +130,7 @@ dotnet publish src/EplStudio.App/EplStudio.App.csproj -c Release -r win-x64 --se
 tools/自动发布工具/一键打包安装包.bat
 
 # 一键发布到 GitHub Releases（打包 zip + 安装包并上传）
-tools/自动发布工具/Publish.ps1 -PublishVersion 0.1.11
+tools/自动发布工具/Publish.ps1 -PublishVersion 0.2.0
 ```
 
 - **单一版本源**：`src/Version.props` 的 `EplStudioVersion` 是唯一需要改的版本号，程序集版本、文件版本、安装包版本、Release 标签全部跟随。
