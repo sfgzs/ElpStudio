@@ -94,58 +94,13 @@ PLC.超时 = 3000;
 结束如果
 ```
 
-## 五、架构
+## 五、更新方式
 
-EPL 不是解释执行：源码先经**词法 / 语法分析**转译为 C#，再由 Roslyn 编译，产物是标准 .NET 程序。
+软件内置检查更新：打开 **帮助 → 检查更新**，有新版本时直接下载安装，升级后工程与设置都会保留。
 
-```
-EPL 源码(.e) ──词法/语法分析──► AST ──转译──► C# 源码 ──Roslyn 编译──► EXE / DLL
-                                                          ▲
-                                                  独立编译器宿主进程
-```
+版本号遵循语义化版本（如 `0.2.0`），每个 Release 的标题都带发布日期，一眼能看出哪个版本更新、什么时候发布。
 
-| 模块 | 职责 | 关键点 |
-| --- | --- | --- |
-| `EplStudio.App` | IDE 主体：设计器、编辑器、调试器、属性面板、更新窗口 | WPF；属性/事件驱动；布局可持久化 |
-| `EplStudio.Language` | EPL 词法、语法、AST、C# 转译、诊断 | 中文关键字与标识符；错误定位到行列 |
-| `EplStudio.Runtime` | 程序运行时：通讯协议栈、数据库、图表、文件、系统能力 | 纯库，不依赖 IDE，编译产物直接引用 |
-| `EplStudio.CompilerHost` | 独立编译器宿主进程（net11 目标） | 与 IDE 隔离，编译崩溃不影响编辑器 |
-| `EplStudio.Update` | 自更新：Release 解析、SemVer 比较、下载校验、安装脚本 | 见第七节 |
-| `EplStudio.Setup` | exe 安装器：负载打包、解压安装、快捷方式、卸载 | 单文件、免管理员 |
-| `EplStudio.Cli` | 命令行构建 / 诊断入口 | 便于 CI 与批处理 |
-| `EplStudio.Tests` | 单元与端到端测试 | 转译契约、通讯回环、更新链路 |
-
-**设计取舍**：编译器宿主独立进程，避免用户代码把 IDE 带崩；更新用「退出后脚本替换」而非热加载，避开 DLL 占用；通讯组件统一「属性 + 代码」双通道配置，保证界面所见即代码所得。
-
-## 六、编译与发布
-
-```bash
-# 编译 IDE
-dotnet build src/EplStudio.App/EplStudio.App.csproj -c Release
-
-# 发布自包含 win-x64（含编译器宿主）
-dotnet publish src/EplStudio.App/EplStudio.App.csproj -c Release -r win-x64 --self-contained true -o out
-
-# 一键打包安装包
-tools/自动发布工具/一键打包安装包.bat
-
-# 一键发布到 GitHub Releases（打包 zip + 安装包并上传）
-tools/自动发布工具/Publish.ps1 -PublishVersion 0.2.0
-```
-
-- **单一版本源**：`src/Version.props` 的 `EplStudioVersion` 是唯一需要改的版本号，程序集版本、文件版本、安装包版本、Release 标签全部跟随。
-- **发布工具**：构建 → 捆绑编译器宿主并做启动冒烟测试 → 压缩 zip → 生成安装包（校验文件版本）→ 建 Release → 传两个附件 → 写更新说明。
-- 发布**只上传可运行程序，不上传源码**。
-
-## 七、更新与版本管理
-
-- **版本号**：SemVer 2.0（`MAJOR.MINOR.PATCH[-pre][+build]`），预发布优先级低于同名正式版，构建元数据不参与比较。
-- **取最新版**：客户端拉取 Release **列表**后按版本号取最高正式版，而不是用 `/releases/latest`——后者按创建时间返回“最近发布”，补发旧版本或 draft 先建后发时会指错版本。
-- **完整性**：优先用 Release 资源自带的 `sha256:` digest 校验下载包，不匹配就拒绝安装。
-- **安装方式**：下载到 `%LOCALAPPDATA%\EplStudio\Updates` → 生成脚本等待 IDE 退出 → 解压覆盖 → 重启，避开 DLL 占用。
-- **发布顺序**：先建草稿，传完 zip 与安装包后再写入完整说明并正式发布——用户不会看到缺附件的半成品 Release。
-
-## 八、教学案例（112 个）
+## 六、教学案例（112 个）
 
 按能力分层组织，可在「帮助 → 学习案例」直接打开运行：
 
@@ -160,14 +115,14 @@ tools/自动发布工具/Publish.ps1 -PublishVersion 0.2.0
 
 案例同时是「元案例」：可以在 IDE 里看到它们的源码、窗体布局与运行效果，改完即跑。
 
-## 九、许可与第三方组件
+## 七、许可与第三方组件
 
 EplStudio 免费供个人与商业使用：可以用它开发并发布你自己的软件，**程序产出归你所有**；不允许反向工程、转售本软件或移除版权声明。软件按「现状」提供，不附带担保。
 
 - 协议全文：`LICENSE.txt`（安装目录内也有，安装时会先展示）
 - 第三方组件：`THIRD-PARTY-NOTICES.txt`（AvalonEdit、NetSparkleUpdater、WebView2、NModbus、OPC UA、OpenCvSharp 等按各自许可授权）
 
-## 十、常见问题
+## 八、常见问题
 
 **首次运行提示「Windows 已保护你的电脑」？**
 安装包没有数字签名，点「更多信息 → 仍要运行」即可。这是 SmartScreen 对未签名程序的通用提示。
@@ -181,6 +136,6 @@ EplStudio 免费供个人与商业使用：可以用它开发并发布你自己�
 **通讯连不上设备？**
 先用内置示例验证链路：Modbus 用「Modbus 多传输协议测试台」，S7 / OPC UA 用对应案例；确认地址、端口、站号 / NodeId 与防火墙。写操作默认关闭，需确认设备安全后显式启用。
 
-## 十一、反馈
+## 九、反馈
 
 遇到问题请到 [Issues](https://github.com/sfgzs/ElpStudio/issues) 描述：**版本号 + 操作步骤 + 现象 + 截图/日志**（「帮助 → 生成诊断包」可导出脱敏日志）。功能建议同样欢迎。
