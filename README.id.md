@@ -76,36 +76,11 @@ PLC.超时 = 3000;
 结束如果
 ```
 
-## Arsitektur
-
-EPL dikompilasi, bukan diinterpretasi: sumber → lekser/parser → AST → C# → Roslyn → biner .NET. Kompilator berjalan di **proses host terpisah**, sehingga kode pengguna yang bermasalah tidak menjatuhkan IDE.
-
-| Modul | Tanggung jawab |
-| --- | --- |
-| `EplStudio.App` | Kerangka IDE: desainer, editor, debugger, panel properti, jendela pembaruan (WPF) |
-| `EplStudio.Language` | Lekser, parser, AST, transpiler C#, diagnostik |
-| `EplStudio.Runtime` | Pustaka runtime: protokol komunikasi, basis data, grafik, berkas dan OS |
-| `EplStudio.CompilerHost` | Proses host kompilator terisolasi (net11) |
-| `EplStudio.Update` | Pembaruan mandiri: parsing rilis, perbandingan SemVer, verifikasi unduhan, skrip pemasangan |
-| `EplStudio.Setup` | Pemasang: pengemasan payload, ekstraksi, pintasan, uninstall |
-| `EplStudio.Cli` | Antarmuka build/diagnostik baris perintah |
-| `EplStudio.Tests` | Tes unit dan end-to-end |
-
-## Build & terbitkan
-
-```bash
-dotnet build src/EplStudio.App/EplStudio.App.csproj -c Release
-dotnet publish src/EplStudio.App/EplStudio.App.csproj -c Release -r win-x64 --self-contained true -o out
-tools/自动发布工具/Publish.ps1 -PublishVersion 0.2.0
-```
-
-`src/Version.props` adalah satu-satunya sumber versi (SemVer 2.0): versi assembly, versi berkas, versi pemasang, dan tag rilis mengikutinya.
-
 ## Pembaruan
 
-- Versi terbaru dipilih berdasarkan **SemVer**, bukan tanggal terbit: klien mengambil daftar rilis dan memilih versi stabil tertinggi.
-- Unduhan diverifikasi dengan `sha256:` dari aset rilis.
-- Rilis dibuat sebagai draf, aset diunggah, lalu dipublikasikan — pengguna tidak pernah melihat rilis tanpa paket.
+Buka **Bantuan → Periksa pembaruan**: aplikasi mengunduh dan memasang versi baru untuk Anda, proyek dan pengaturan tetap tersimpan.
+
+Versi mengikuti semantic versioning (mis. `0.2.0`), dan setiap judul rilis menyertakan tanggal terbit sehingga mudah melihat versi mana yang lebih baru.
 
 ## Lisensi
 
