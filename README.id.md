@@ -96,7 +96,7 @@ EPL dikompilasi, bukan diinterpretasi: sumber → lekser/parser → AST → C# �
 ```bash
 dotnet build src/EplStudio.App/EplStudio.App.csproj -c Release
 dotnet publish src/EplStudio.App/EplStudio.App.csproj -c Release -r win-x64 --self-contained true -o out
-tools/自动发布工具/Publish.ps1 -PublishVersion 0.1.11
+tools/自动发布工具/Publish.ps1 -PublishVersion 0.2.0
 ```
 
 `src/Version.props` adalah satu-satunya sumber versi (SemVer 2.0): versi assembly, versi berkas, versi pemasang, dan tag rilis mengikutinya.
